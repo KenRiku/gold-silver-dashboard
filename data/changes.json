@@ -1,44 +1,44 @@
 [
   {
     "n": 1,
-    "text": "Stocks closed sharply higher in Friday's shortened session: the Nasdaq rose 2.3% and the S&P 500 1.6%, capping their best week in over a year. QQQ ended at $650.99, TQQQ up 7.9% and SQQQ down 7.7%.",
-    "source": "JBizNews",
-    "url": "https://jbiznews.com/u-s-stocks-close-sharply-higher-in-shortened-black-friday-session-and-post-big-weekly-gains-dow-jones-industrial-average-up-1-18-sp-500-up-1-60-nasdaq-composite-up-2-31/"
+    "text": "US stock futures rose before Monday's open, extending last week's rebound: Nasdaq 100 futures were up about 0.9% and S&P 500 futures about 0.5% at 8:10 AM ET, led by memory-chip stocks, while Nvidia slipped ahead of its CEO's testimony to Congress.",
+    "source": "Bloomberg",
+    "url": "https://bloomberg.com/news/articles/2026-11-30/futures-climb-as-bulls-buy-tech-stocks-holiday-shopping-surges"
   },
   {
     "n": 2,
-    "text": "Gold held its rebound into the close, ending near $3,653, up $87.50, for its first weekly gain in three weeks.",
-    "source": "Kitco",
-    "url": "https://www.kitco.com/charts/gold"
+    "text": "Gold edged up overnight to about $3,666, roughly $13 above Friday's close, holding onto last week's rebound from a 15-month low.",
+    "source": "JM Bullion",
+    "url": "https://www.jmbullion.com/charts/gold-price/"
   },
   {
     "n": 3,
-    "text": "Silver finished near $43.62, up about 5.3%, and the gold/silver ratio fell to about 83.8 from 86.1. SLV closed up 6.2% at $39.40 and AGQ about 12% at $32.79.",
-    "source": "Kitco",
-    "url": "https://www.kitco.com/charts/silver"
+    "text": "Silver traded near $43.74 at 7:45 AM ET, slightly above Friday's close after giving back an earlier rise toward $44; the gold/silver ratio held near 83.8.",
+    "source": "Fortune",
+    "url": "https://fortune.com/article/current-price-of-silver-11-30-2026/"
   },
   {
     "n": 4,
-    "text": "Gold miners surged: GDX closed up 7.2% at $79.18 and GDXJ up 8.2% at $94.82.",
-    "source": "Yahoo Finance",
-    "url": "https://finance.yahoo.com/quote/GDX/"
+    "text": "OPEC+ on Sunday kept its first-quarter output targets and pushed its 2027 production decision to June after Iraq disputed a capacity review. Brent prices are muddled today because the January contract expires.",
+    "source": "Invezz",
+    "url": "https://invezz.com/ie/news/2026/11/30/oil-price-today-brent-rises-as-opec-delays-2027-output-decision/"
   },
   {
     "n": 5,
-    "text": "Treasury yields rose across the board as money moved out of safe assets: the 10-year closed at 4.94% (+9 bp) and the 2-year at 4.69% (+8 bp).",
-    "source": "U.S. Treasury",
-    "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202611"
+    "text": "The dollar index rose about 0.3% to 104.29, near a 20-month high, as traders priced a December 9 Fed rate hike as all but certain.",
+    "source": "El Fondo",
+    "url": "https://www.el-fondo.com/en/news/dxy-index-rises-027-to-10429-on-fed-rate-expectations"
   },
   {
     "n": 6,
-    "text": "Brent gave back an early climb to $98 and settled at $95.44, down 1.2% on the day but up about 3% on the week, ahead of Sunday's OPEC+ meeting.",
-    "source": "MLQ.ai (citing Reuters)",
-    "url": "https://mlq.ai/news/brent-settles-12-lower-at-9544-but-logs-a-weekly-gain-before-opec/"
+    "text": "The yen hovered near 159.7 per dollar, just under 160, even after Bank of Japan Governor Ueda's comments pointed to a December rate rise.",
+    "source": "FXStreet",
+    "url": "https://fxstreet.com/news/japanese-yen-nears-the-key-16000-level-despite-hawkish-comments-by-bojs-ueda-202611300919"
   },
   {
     "n": 7,
-    "text": "The VIX closed at 23.81, back below 25, and the yen ended near 159.5 per dollar.",
-    "source": "Yahoo Finance",
-    "url": "https://finance.yahoo.com/quote/%5EVIX/"
+    "text": "Treasury yields were mixed: the 10-year was flat near 4.93% and the 2-year up about 1 bp near 4.72%, ahead of Friday's jobs report.",
+    "source": "CNBC",
+    "url": "https://www.cnbc.com/2026/11/30/us-treasurys-bonds-yields.html"
   }
 ]
