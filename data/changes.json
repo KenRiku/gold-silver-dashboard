@@ -1,44 +1,38 @@
 [
   {
     "n": 1,
-    "text": "US stock futures rose before Monday's open, extending last week's rebound: Nasdaq 100 futures were up about 0.9% and S&P 500 futures about 0.5% at 8:10 AM ET, led by memory-chip stocks, while Nvidia slipped ahead of its CEO's testimony to Congress.",
-    "source": "Bloomberg",
-    "url": "https://bloomberg.com/news/articles/2026-11-30/futures-climb-as-bulls-buy-tech-stocks-holiday-shopping-surges"
+    "text": "Gold ended Monday down about 0.7% near $3,626 and silver down about 1.7% near $42.86, finishing November with monthly losses as a firmer dollar and Fed hike bets weighed. Miners fell with them: GDX and GDXJ each lost about 1.5%.",
+    "source": "Kitco",
+    "url": "https://www.kitco.com/news/article/2026-11-30/gold-silver-end-november-lower-despite-hormuz-tensions-technology-led-stock"
   },
   {
     "n": 2,
-    "text": "Gold edged up overnight to about $3,666, roughly $13 above Friday's close, holding onto last week's rebound from a 15-month low.",
-    "source": "JM Bullion",
-    "url": "https://www.jmbullion.com/charts/gold-price/"
+    "text": "Stocks rose on the last day of November: the Nasdaq Composite gained 1.45% and the S&P 500 0.65%, led by a 7.35% jump in Alphabet. QQQ closed up 1.1% at $658.15, but both indexes still had their worst November since 2008.",
+    "source": "Motley Fool",
+    "url": "https://www.fool.com/coverage/stock-market-today/2026/11/30/stock-market-today-nov-30-ai-stocks-rebound-but-s-and-p-500-and-nasdaq-post-worst-november-since-2008/"
   },
   {
     "n": 3,
-    "text": "Silver traded near $43.74 at 7:45 AM ET, slightly above Friday's close after giving back an earlier rise toward $44; the gold/silver ratio held near 83.8.",
-    "source": "Fortune",
-    "url": "https://fortune.com/article/current-price-of-silver-11-30-2026/"
+    "text": "The dollar index rose about 0.4% to near 104.44 and the yen ended near 159.6 per dollar, just under 160, with markets fully pricing a December 9 Fed hike.",
+    "source": "Babypips",
+    "url": "https://www.babypips.com/news/daily-financial-forex-market-recap-2026-11-30"
   },
   {
     "n": 4,
-    "text": "OPEC+ on Sunday kept its first-quarter output targets and pushed its 2027 production decision to June after Iraq disputed a capacity review. Brent prices are muddled today because the January contract expires.",
-    "source": "Invezz",
-    "url": "https://invezz.com/ie/news/2026/11/30/oil-price-today-brent-rises-as-opec-delays-2027-output-decision/"
+    "text": "Treasury yields were mixed: the 10-year was little changed near 4.93% and the 2-year rose about 2 bp to around 4.73%, ahead of Friday's jobs report.",
+    "source": "CNBC",
+    "url": "https://www.cnbc.com/amp/2026/11/30/us-treasurys-bonds-yields.html"
   },
   {
     "n": 5,
-    "text": "The dollar index rose about 0.3% to 104.29, near a 20-month high, as traders priced a December 9 Fed rate hike as all but certain.",
-    "source": "El Fondo",
-    "url": "https://www.el-fondo.com/en/news/dxy-index-rises-027-to-10429-on-fed-rate-expectations"
+    "text": "Brent's expiring January contract settled at $95.66, while the more active February contract settled at $90.44. Oil fell just under 19% in November, its first monthly loss since June.",
+    "source": "Reuters via Yahoo Finance",
+    "url": "https://finance.yahoo.com/markets/commodities/articles/oil-heads-first-monthly-loss-041909534.html"
   },
   {
     "n": 6,
-    "text": "The yen hovered near 159.7 per dollar, just under 160, even after Bank of Japan Governor Ueda's comments pointed to a December rate rise.",
-    "source": "FXStreet",
-    "url": "https://fxstreet.com/news/japanese-yen-nears-the-key-16000-level-despite-hawkish-comments-by-bojs-ueda-202611300919"
-  },
-  {
-    "n": 7,
-    "text": "Treasury yields were mixed: the 10-year was flat near 4.93% and the 2-year up about 1 bp near 4.72%, ahead of Friday's jobs report.",
-    "source": "CNBC",
-    "url": "https://www.cnbc.com/2026/11/30/us-treasurys-bonds-yields.html"
+    "text": "Bitcoin slipped below $60,000 to near $58,800, ending November down about 23%.",
+    "source": "Bitcoin Magazine",
+    "url": "https://bitcoinmagazine.com/markets/bitcoin-price-trades-november-closes"
   }
 ]
