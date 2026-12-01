@@ -1,38 +1,38 @@
 [
   {
     "n": 1,
-    "text": "Gold ended Monday down about 0.7% near $3,626 and silver down about 1.7% near $42.86, finishing November with monthly losses as a firmer dollar and Fed hike bets weighed. Miners fell with them: GDX and GDXJ each lost about 1.5%.",
+    "text": "Gold rebounded about 0.9% to near $3,660 and silver jumped about 3.2% to $44.22 by early Tuesday morning in New York, after both ended November with monthly losses.",
     "source": "Kitco",
-    "url": "https://www.kitco.com/news/article/2026-11-30/gold-silver-end-november-lower-despite-hormuz-tensions-technology-led-stock"
+    "url": "https://www.kitco.com/price/precious-metals"
   },
   {
     "n": 2,
-    "text": "Stocks rose on the last day of November: the Nasdaq Composite gained 1.45% and the S&P 500 0.65%, led by a 7.35% jump in Alphabet. QQQ closed up 1.1% at $658.15, but both indexes still had their worst November since 2008.",
-    "source": "Motley Fool",
-    "url": "https://www.fool.com/coverage/stock-market-today/2026/11/30/stock-market-today-nov-30-ai-stocks-rebound-but-s-and-p-500-and-nasdaq-post-worst-november-since-2008/"
+    "text": "The 10-year Treasury yield rose about 4 bp to near 4.97% early Tuesday and the 2-year about 2.5 bp to 4.76%, with a later CNBC update showing the 10-year back above 5%, ahead of Friday's jobs report.",
+    "source": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/01/treasury-yields-bonds-fed.html"
   },
   {
     "n": 3,
-    "text": "The dollar index rose about 0.4% to near 104.44 and the yen ended near 159.6 per dollar, just under 160, with markets fully pricing a December 9 Fed hike.",
-    "source": "Babypips",
-    "url": "https://www.babypips.com/news/daily-financial-forex-market-recap-2026-11-30"
+    "text": "The dollar index held near 104.4, just below Monday's 20-month high, and the yen stayed near 159.6 per dollar, close to the 160 level where Japan has stepped in before.",
+    "source": "Business Recorder (Reuters)",
+    "url": "https://www.brecorder.com/news/40451497/asia-stocks-pause-dollar-supported-as-ai-fed-risks-in-focus"
   },
   {
     "n": 4,
-    "text": "Treasury yields were mixed: the 10-year was little changed near 4.93% and the 2-year rose about 2 bp to around 4.73%, ahead of Friday's jobs report.",
-    "source": "CNBC",
-    "url": "https://www.cnbc.com/amp/2026/11/30/us-treasurys-bonds-yields.html"
+    "text": "Brent rose about 1.7% to near $92 after more tanker attacks near the Strait of Hormuz. The headline price is lower than Monday's $95.66 because quotes moved from the expired January contract to February.",
+    "source": "Trading and Investment News (Reuters)",
+    "url": "https://www.tradingandinvestmentnews.co.uk/oil-price-hormuz-attacks-rebound/"
   },
   {
     "n": 5,
-    "text": "Brent's expiring January contract settled at $95.66, while the more active February contract settled at $90.44. Oil fell just under 19% in November, its first monthly loss since June.",
-    "source": "Reuters via Yahoo Finance",
-    "url": "https://finance.yahoo.com/markets/commodities/articles/oil-heads-first-monthly-loss-041909534.html"
+    "text": "US stock futures rose before the open, with Nasdaq 100 futures up about 0.9% and S&P 500 futures up about 0.6% as Nvidia climbed ahead of CEO Jensen Huang's appearance before Congress.",
+    "source": "Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-01/us-futures-rally-as-nvidia-s-surge-ripples-across-the-ai-complex"
   },
   {
     "n": 6,
-    "text": "Bitcoin slipped below $60,000 to near $58,800, ending November down about 23%.",
-    "source": "Bitcoin Magazine",
-    "url": "https://bitcoinmagazine.com/markets/bitcoin-price-trades-november-closes"
+    "text": "Bitcoin bounced back above $61,000, up about 3.4% over 24 hours, after dipping near $57,800 overnight.",
+    "source": "The Company Chronicle",
+    "url": "https://thecompanychronicle.com/story/crypto-prices-today-december-1-2026"
   }
 ]
