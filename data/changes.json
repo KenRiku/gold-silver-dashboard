@@ -1,38 +1,44 @@
 [
   {
     "n": 1,
-    "text": "Gold rebounded about 0.9% to near $3,660 and silver jumped about 3.2% to $44.22 by early Tuesday morning in New York, after both ended November with monthly losses.",
+    "text": "Gold fell about 0.6% to near $3,605, giving up a morning gain after job-openings data pointed to a healthy labor market. Silver ended up about 0.4% at $43.04 after trading as high as $44.62.",
     "source": "Kitco",
-    "url": "https://www.kitco.com/price/precious-metals"
+    "url": "https://www.kitco.com/news/article/2026-12-01/gold-retreats-toward-3600-yields-rise-silver-holds-gains-amid-wall-street"
   },
   {
     "n": 2,
-    "text": "The 10-year Treasury yield rose about 4 bp to near 4.97% early Tuesday and the 2-year about 2.5 bp to 4.76%, with a later CNBC update showing the 10-year back above 5%, ahead of Friday's jobs report.",
+    "text": "The 10-year Treasury yield rose about 13 bp to close near 5.06%, its highest since Nov 20, and the 2-year rose about 11 bp to around 4.85%.",
     "source": "CNBC",
     "url": "https://www.cnbc.com/2026/12/01/treasury-yields-bonds-fed.html"
   },
   {
     "n": 3,
-    "text": "The dollar index held near 104.4, just below Monday's 20-month high, and the yen stayed near 159.6 per dollar, close to the 160 level where Japan has stepped in before.",
-    "source": "Business Recorder (Reuters)",
-    "url": "https://www.brecorder.com/news/40451497/asia-stocks-pause-dollar-supported-as-ai-fed-risks-in-focus"
+    "text": "The dollar index rose 0.3% to 104.76, its highest since March 2025, and the yen weakened past 160 per dollar to 160.87, a level where Japan has stepped in before.",
+    "source": "Babypips",
+    "url": "https://www.babypips.com/news/daily-financial-forex-market-recap-2026-12-01"
   },
   {
     "n": 4,
-    "text": "Brent rose about 1.7% to near $92 after more tanker attacks near the Strait of Hormuz. The headline price is lower than Monday's $95.66 because quotes moved from the expired January contract to February.",
-    "source": "Trading and Investment News (Reuters)",
-    "url": "https://www.tradingandinvestmentnews.co.uk/oil-price-hormuz-attacks-rebound/"
+    "text": "Brent settled up 4.8% at $94.79 after Iran's Revolutionary Guards said tankers hit mines while leaving the Strait of Hormuz.",
+    "source": "BigGo Finance",
+    "url": "https://finance.biggo.com/news/08db528a-8479-451f-b629-f851b93995ac"
   },
   {
     "n": 5,
-    "text": "US stock futures rose before the open, with Nasdaq 100 futures up about 0.9% and S&P 500 futures up about 0.6% as Nvidia climbed ahead of CEO Jensen Huang's appearance before Congress.",
-    "source": "Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-01/us-futures-rally-as-nvidia-s-surge-ripples-across-the-ai-complex"
+    "text": "Stocks rose for a third day: the Nasdaq gained 1.31% to 24,800.05 and the S&P 500 0.81% to 7,404.20, led by chipmakers including AMD, Broadcom and Nvidia. QQQ rose 1.8% and TQQQ 5.5%.",
+    "source": "CNBC",
+    "url": "https://cnbc.com/2026/12/01/stock-market-today-live-updates.html"
   },
   {
     "n": 6,
-    "text": "Bitcoin bounced back above $61,000, up about 3.4% over 24 hours, after dipping near $57,800 overnight.",
-    "source": "The Company Chronicle",
-    "url": "https://thecompanychronicle.com/story/crypto-prices-today-december-1-2026"
+    "text": "The VIX fell about 12% to 19.39, back below 20 as stocks rallied.",
+    "source": "Ad-hoc-news",
+    "url": "https://www.ad-hoc-news.de/boerse/news/marktberichte/vix-closes-at-19-39-as-ai-rally-eases-volatility/70573773"
+  },
+  {
+    "n": 7,
+    "text": "GDX edged up 0.2% to $78.14 even as gold fell, and SLV rose 0.5% to $39.01 in line with silver.",
+    "source": "Yahoo Finance",
+    "url": "https://finance.yahoo.com/quote/GDX/history/"
   }
 ]
