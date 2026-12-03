@@ -1,44 +1,44 @@
 [
   {
     "n": 1,
-    "text": "Gold rose about 1% to $3,642.70 and silver about 1.6% to $43.72 by 8:16 AM ET, recovering after gold briefly dipped below $3,600 in Asian trading.",
+    "text": "Gold closed the US session up about $54 (1.5%) near $3,660 and silver up 3.2% at $44.40, reversing Tuesday's dip; the gold/silver ratio eased toward 82.",
     "source": "Kitco",
-    "url": "https://www.kitco.com/price/precious-metals"
+    "url": "https://www.kitco.com/news/article/2026-12-02/gold-gains-54-silver-jumps-over-3-despite-rising-yields-hawkish-fed"
   },
   {
     "n": 2,
-    "text": "ADP said private employers added 76,000 jobs in November, a bit below the 80,000 expected; the 10-year yield barely moved at about 5.05%.",
-    "source": "FXEmpire",
-    "url": "https://www.fxempire.com/forecasts/article/adp-jobs-report-private-payrolls-rise-76000-as-october-gain-revised-lower-1649197"
+    "text": "ADP said private employers added 76,000 jobs in November, a little under the 80,000 expected, yet the 10-year yield still edged up to about 5.08% and the 2-year to 4.87%.",
+    "source": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/02/treasury-yields-bonds-fed.html"
   },
   {
     "n": 3,
-    "text": "The yen weakened to 161.46 per dollar, a four-month low, and the dollar index touched an almost 21-month high of 104.81; Japan's finance minister said authorities are ready to act if needed.",
-    "source": "FinScans",
-    "url": "https://finscans.com/news/2026/12/02/usdjpy-hits-16146-as-fed-rate-hike-bets-drive-dollar-to-21"
+    "text": "Gold miners outpaced the metal: GDX rose 1.8% to $79.58 and GDXJ 2.1% to $95.81, while SLV gained 3.2% to $40.25.",
+    "source": "Stock Analysis",
+    "url": "https://stockanalysis.com/etf/gdx/"
   },
   {
     "n": 4,
-    "text": "Brent rose about 1.4% to around $96 a barrel, extending Tuesday's jump after reports of tankers hitting mines near the Strait of Hormuz.",
-    "source": "Arbiterz",
-    "url": "https://arbiterz.com/oil-prices-today-brent-climbs-to-96-13-wti-hits-87-48"
+    "text": "The yen touched about 161.5 per dollar, then recovered to around 160.8 after a report that Japanese and US finance officials will talk about its weakness; the dollar index rose to 104.84.",
+    "source": "TMGM",
+    "url": "https://www.tmgm.com/eng/analysis/market-news/article/forex-today-us-dollar-climbs-to-fresh-21-month-high-ahead-of-key-data-releases-202612030733"
   },
   {
     "n": 5,
-    "text": "Nasdaq-100 futures fell about 0.5% before the open as chip stocks slipped, while S&P 500 futures were roughly flat.",
-    "source": "Quartz",
-    "url": "https://qz.com/nasdaq-100-futures-slide-chip-stocks-nvidia-120226"
+    "text": "The Nasdaq fell 0.45% and the S&P 500 was nearly flat as Nvidia dropped about 3% after lawmakers criticised its CEO; the Dow rose for a seventh day.",
+    "source": "N Globe News",
+    "url": "https://nglobenews.com/en/article/us-stocks-close-dec2-dow-nasdaq-split-2026-12-02"
   },
   {
     "n": 6,
-    "text": "Bitcoin slipped about 1.4% to near $59,800 by 6:45 AM ET, giving back part of Tuesday's rebound above $60,000.",
-    "source": "Fortune",
-    "url": "https://fortune.com/article/price-of-bitcoin-12-02-2026/"
+    "text": "Brent settled up 0.6% at $95.43 a barrel after new attacks on ships near the Strait of Hormuz.",
+    "source": "Yahoo Finance (Reuters)",
+    "url": "https://finance.yahoo.com/energy/articles/oil-prices-extend-gains-shipping-022130117.html"
   },
   {
     "n": 7,
-    "text": "GDXJ closed Tuesday up 0.5% at $93.87, in line with GDX's small gain even as gold fell that day.",
-    "source": "Gotrade",
-    "url": "https://www.heygotrade.com/en/us-stock/gdxj/"
+    "text": "The VIX fell 4.5% to 18.39, its lowest close in weeks, while bitcoin slipped about 2% to near $59,250 by the evening.",
+    "source": "Ad-hoc-news",
+    "url": "https://www.ad-hoc-news.de/boerse/news/marktberichte/vix-closes-at-18-39-as-volatility-retreats-4-52-prozent/70590806"
   }
 ]
