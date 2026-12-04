@@ -1,44 +1,50 @@
 [
   {
     "n": 1,
-    "text": "Bitcoin ended Thursday down about 12% near $52,000, its worst day since February, after US agencies warned AI could weaken the encryption crypto relies on.",
-    "source": "CoinDesk",
-    "url": "https://www.coindesk.com/markets/2026/12/03/live-updates-bitcoin-nosedives-below-usd53-000-as-quantum-fears-grip-crypto"
+    "text": "US employers cut 6,000 jobs in November, well short of the roughly 80,000–90,000 gain expected; unemployment eased to 4.0% and October was revised down to 144,000.",
+    "source": "Unusual Whales",
+    "url": "https://unusualwhales.com/news/november-jobs-report-payrolls-fall-below-forecast-2026-12-04"
   },
   {
     "n": 2,
-    "text": "Gold finished up about 2% at $3,733 and silver up about 3.2% at $45.81, both off their morning highs; the gold/silver ratio eased to about 81.5.",
-    "source": "Kitco",
-    "url": "https://www.kitco.com/news/article/2026-12-03/gold-and-silver-rally-weak-services-hiring-offsets-resilient-us-growth"
+    "text": "Before the report, gold fell about 1.8% to near $3,666 as the dollar firmed and traders priced a Fed hike next week, giving back much of Thursday's rally.",
+    "source": "Yahoo Finance",
+    "url": "https://finance.yahoo.com/markets/commodities/articles/gold-falls-1-8-federal-095007893.html"
   },
   {
     "n": 3,
-    "text": "Gold miners followed: GDX closed up 1.9% at $81.07 and the 2x silver fund AGQ rose about 6%.",
-    "source": "Finviz",
-    "url": "https://finviz.com/stock?t=GDX"
+    "text": "Silver dropped about 5% to $43.42, and the gold/silver ratio jumped to about 83.9 from 81.5, a sign of extra stress in silver (SLV, AGQ).",
+    "source": "Fortune",
+    "url": "https://fortune.com/article/current-price-of-silver-12-4-2026/"
   },
   {
     "n": 4,
-    "text": "Stocks recovered from an early slide to close mixed: the S&P 500 edged up 0.06% and the Nasdaq rose 0.34% as Nvidia swung during CEO Jensen Huang's Senate hearing; QQQ gained 0.9% and TQQQ 2.7%.",
-    "source": "WTOP (AP)",
-    "url": "https://wtop.com/national/2026/12/how-major-us-stock-indexes-fared-thursday-12-3-2026"
+    "text": "Tech futures slid after a report that OpenAI's revenue stalled about 20% below its internal target; QQQ was down about 1.6% before the open and Nvidia about 4%, which weighs on QQQ and TQQQ and lifts SQQQ.",
+    "source": "Investing.com",
+    "url": "https://www.investing.com/news/stock-market-news/why-is-invesco-qqq-trust-sliding-today-93CH-5067183"
   },
   {
     "n": 5,
-    "text": "The 10-year Treasury yield dipped to about 5.01% during the selloff but ended back near 5.08%, little changed on the day.",
-    "source": "Investing.com",
-    "url": "https://www.investing.com/rates-bonds/u.s.-10-year-bond-yield-historical-data"
+    "text": "The dollar index touched 105.23, its highest in 21 months, and USD/JPY hovered near 161 amid Japanese intervention warnings.",
+    "source": "FinScans",
+    "url": "https://finscans.com/news/2026/12/04/usdjpy-trades-near-16100-as-us-dollar-hits-21-month-high"
   },
   {
     "n": 6,
-    "text": "Brent settled down 2.5% at $92.94 as record US output and rising stockpiles outweighed attacks on tankers near Hormuz.",
-    "source": "New Straits Times",
-    "url": "https://nst.com.my/business/economy/2026/12/1591947/oil-settles-us2-barrel-lower-market-weighs-mounting-supply-and"
+    "text": "The 10-year Treasury yield eased about 1 bp to 5.07% before the jobs data, with the 2-year flat at 4.86%.",
+    "source": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/04/treasury-yields-bonds-fed.html"
   },
   {
     "n": 7,
-    "text": "The dollar index closed near 105.05, its highest since March 2025, as markets priced in a Fed rate hike next week.",
-    "source": "The Library (Forex day close report)",
-    "url": "https://thelibraryestate.com/forex-day-close-report-dollar-holds-above-105-as-risk-aversion-and-yen-warnings-shape-trading-dec-3-2026/"
+    "text": "Bitcoin slipped further to about $51,100 after briefly touching $50,000, its lowest since August 2024.",
+    "source": "CoinDesk",
+    "url": "https://www.coindesk.com/price/1"
+  },
+  {
+    "n": 8,
+    "text": "Brent eased about 0.9% to $92.13 on rising US stockpiles, a headwind for NRGU.",
+    "source": "Trading Economics",
+    "url": "https://tradingeconomics.com/commodity/brent-crude-oil"
   }
 ]

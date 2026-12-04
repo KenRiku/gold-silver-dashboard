@@ -1,13 +1,6 @@
 [
   {
     "date": "2026-12-04",
-    "when": "Fri Dec 4, 5:30 AM PT",
-    "event": "US jobs report (November)",
-    "why": "The last major data before the Dec 9 Fed decision; a strong report can firm hike bets and push up yields and the dollar, which has tended to weigh on gold and tech",
-    "url": "https://www.usbank.com/corporate-and-commercial-banking/insights/economy/outlook/weekly.html"
-  },
-  {
-    "date": "2026-12-04",
     "when": "Fri Dec 4, 12:30 PM PT",
     "event": "CFTC positioning report (weekly)",
     "why": "Shows how speculators are positioned in gold and silver after the slide to 15-month lows",
@@ -26,5 +19,12 @@
     "event": "US consumer price inflation (November CPI)",
     "why": "Inflation data the day after the Fed can shift expectations for further hikes, moving yields, the dollar, gold and tech",
     "url": "https://www.bls.gov/schedule/2026/12_sched_list.htm"
+  },
+  {
+    "date": "2026-12-11",
+    "when": "Fri Dec 11, 12:30 PM PT",
+    "event": "CFTC positioning report (weekly)",
+    "why": "First positioning snapshot that includes the Fed decision week, showing whether speculators added to or cut gold and silver bets",
+    "url": "https://www.cftc.gov/MarketReports/CommitmentsofTraders/index.htm"
   }
 ]
