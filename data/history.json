@@ -682,5 +682,29 @@
     "brent": 95.43,
     "nasdaq": 24689.01,
     "spx": 7401.26
+  },
+  {
+    "date": "2026-12-03",
+    "gold": 3732.7,
+    "silver": 45.81,
+    "gs_ratio": 81.48,
+    "gdx": 81.07,
+    "gdxj": null,
+    "gdxu": null,
+    "slv": null,
+    "agq": 36.23,
+    "qqq": 672.16,
+    "tqqq": 53.67,
+    "sqqq": 41.4,
+    "nrgu": null,
+    "us10y": 5.076,
+    "us2y": null,
+    "usdjpy": null,
+    "dxy": 105.05,
+    "vix": 18.46,
+    "btc": 52020,
+    "brent": 92.94,
+    "nasdaq": 24773.02,
+    "spx": 7405.98
   }
 ]

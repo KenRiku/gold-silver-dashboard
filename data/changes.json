@@ -1,44 +1,44 @@
 [
   {
     "n": 1,
-    "text": "Bitcoin fell about 13% to near $51,400, its lowest since August 2024, after US agencies and big tech firms warned about AI-found weaknesses in encryption; crypto stocks such as Coinbase and Strategy dropped sharply before the open.",
-    "source": "CNBC",
-    "url": "https://www.cnbc.com/2026/12/03/bitcoin-btc-crypto-quantum-security-risks.html"
+    "text": "Bitcoin ended Thursday down about 12% near $52,000, its worst day since February, after US agencies warned AI could weaken the encryption crypto relies on.",
+    "source": "CoinDesk",
+    "url": "https://www.coindesk.com/markets/2026/12/03/live-updates-bitcoin-nosedives-below-usd53-000-as-quantum-fears-grip-crypto"
   },
   {
     "n": 2,
-    "text": "Gold rose about 2.5% to near $3,750 and silver about 3.4% to $45.90 as money moved toward havens; the gold/silver ratio eased to about 81.7.",
-    "source": "investingLive",
-    "url": "https://investinglive.com/technical-analysis/north-american-kickstart-bitcoin-plunges-13-gold-breaks-higher-and-stock-futures-slide/"
+    "text": "Gold finished up about 2% at $3,733 and silver up about 3.2% at $45.81, both off their morning highs; the gold/silver ratio eased to about 81.5.",
+    "source": "Kitco",
+    "url": "https://www.kitco.com/news/article/2026-12-03/gold-and-silver-rally-weak-services-hiring-offsets-resilient-us-growth"
   },
   {
     "n": 3,
-    "text": "Treasuries rallied: the 10-year yield fell about 6 basis points to 5.02%, its first notable drop this week.",
-    "source": "MarketScreener (Reuters)",
-    "url": "https://www.marketscreener.com/news/stocks-fall-and-bitcoin-tumbles-as-security-and-nvidia-fears-weigh-ce7851dddd80f120"
+    "text": "Gold miners followed: GDX closed up 1.9% at $81.07 and the 2x silver fund AGQ rose about 6%.",
+    "source": "Finviz",
+    "url": "https://finviz.com/stock?t=GDX"
   },
   {
     "n": 4,
-    "text": "S&P 500 and Nasdaq-100 futures were down about 1.2–1.3%, with Nvidia off about 4% ahead of CEO Jensen Huang's Senate hearing.",
-    "source": "Yahoo Finance",
-    "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-3-dow-sp-500-nasdaq-091840533.html"
+    "text": "Stocks recovered from an early slide to close mixed: the S&P 500 edged up 0.06% and the Nasdaq rose 0.34% as Nvidia swung during CEO Jensen Huang's Senate hearing; QQQ gained 0.9% and TQQQ 2.7%.",
+    "source": "WTOP (AP)",
+    "url": "https://wtop.com/national/2026/12/how-major-us-stock-indexes-fared-thursday-12-3-2026"
   },
   {
     "n": 5,
-    "text": "Gold miners were up about 3% in premarket trading, with GDXJ quoted near $99 versus Wednesday's $95.81.",
-    "source": "Yahoo Finance",
-    "url": "https://finance.yahoo.com/quote/GDXJ/"
+    "text": "The 10-year Treasury yield dipped to about 5.01% during the selloff but ended back near 5.08%, little changed on the day.",
+    "source": "Investing.com",
+    "url": "https://www.investing.com/rates-bonds/u.s.-10-year-bond-yield-historical-data"
   },
   {
     "n": 6,
-    "text": "The yen firmed to about 160.4 per dollar ahead of a call between Japan's finance minister and the US Treasury secretary; the dollar index touched 105.10, a 21-month high, before settling near 104.90.",
-    "source": "FXStreet",
-    "url": "https://www.fxstreet.com/news/japanese-yen-gains-ground-ahead-of-katayama-bessent-talks-202612031236"
+    "text": "Brent settled down 2.5% at $92.94 as record US output and rising stockpiles outweighed attacks on tankers near Hormuz.",
+    "source": "New Straits Times",
+    "url": "https://nst.com.my/business/economy/2026/12/1591947/oil-settles-us2-barrel-lower-market-weighs-mounting-supply-and"
   },
   {
     "n": 7,
-    "text": "Brent slipped about 0.7% to near $94.70 as higher US stockpiles offset new attacks on shipping near the Strait of Hormuz.",
-    "source": "Archynewsy",
-    "url": "https://www.archynewsy.com/brent-crude-falls-0-68-to-94-68-as-traders-weigh-hormuz-attacks-u-s-inventories/"
+    "text": "The dollar index closed near 105.05, its highest since March 2025, as markets priced in a Fed rate hike next week.",
+    "source": "The Library (Forex day close report)",
+    "url": "https://thelibraryestate.com/forex-day-close-report-dollar-holds-above-105-as-risk-aversion-and-yen-warnings-shape-trading-dec-3-2026/"
   }
 ]
