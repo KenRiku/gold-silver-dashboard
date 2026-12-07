@@ -1,50 +1,44 @@
 [
   {
     "n": 1,
-    "text": "US employers cut 6,000 jobs in November against expectations of about 90,000 added, and earlier months were revised down; traders scaled back bets on further Fed hikes next year.",
-    "source": "CNBC",
-    "url": "https://www.cnbc.com/2026/12/04/treasury-yields-bonds-fed.html"
+    "text": "Gold eased about 0.5% to $3,770.91 on Monday after touching its highest level since Nov 18, as a firm dollar and a near-certain Fed hike weighed (GDX, GDXJ, GDXU drivers).",
+    "source": "MarketScreener (Reuters)",
+    "url": "https://www.marketscreener.com/news/gold-steadies-after-touching-two-week-high-fed-meeting-in-spotlight-ce7851d3d881f127"
   },
   {
     "n": 2,
-    "text": "Gold reversed its morning drop and closed near $3,793, up about 1.6%, with silver back above $46; GDX rose 2.2% and GDXJ 1.9%.",
-    "source": "Kitco",
-    "url": "https://www.kitco.com/news/article/2026-12-04/gold-climbs-toward-3800-silver-gains-weak-us-jobs-data-lifts-metals-kitco"
+    "text": "Silver slipped below $46, down roughly 1% from Friday's late level (SLV and AGQ drivers).",
+    "source": "Benzinga",
+    "url": "https://www.benzinga.com/markets/commodities/26/12/63903025/gold-silver-prices-falling-today-fed-rate-action-2026"
   },
   {
     "n": 3,
-    "text": "An AI selloff after a report that OpenAI's revenue stalled sent the Nasdaq down 2.37% and the S&P 500 down 1.47%; QQQ fell 2.6% and TQQQ about 8%, while SQQQ gained.",
-    "source": "Portfolio Terminal",
-    "url": "https://portfolio-terminal.com/markets/stock-market-close/december-4-2026"
+    "text": "Nasdaq 100 futures were down about 0.2–0.3% early Monday while S&P 500 futures were flat, as doubts about the AI trade lingered after Friday's selloff (QQQ, TQQQ, SQQQ).",
+    "source": "Seeking Alpha",
+    "url": "https://seekingalpha.com/news/4679875-sp500-nasdaq-dow-jones-outlook-stock-market?feed_item_type=news"
   },
   {
     "n": 4,
-    "text": "The 10-year Treasury yield fell about 5 bp to 5.03% and the 2-year about 7 bp to 4.79%.",
-    "source": "CNBC",
-    "url": "https://www.cnbc.com/2026/12/04/treasury-yields-bonds-fed.html"
+    "text": "Brent rose about 1.8% to $93.29 after fresh tanker attacks near the UAE, recovering part of last week's drop (NRGU driver).",
+    "source": "Kotak Neo (Reuters)",
+    "url": "https://www.kotakneo.com/news/commodities/brent-crude-oil-price-rises-as-fresh-tanker-attacks-renew-concerns-over-middle-east-oil-supplies/"
   },
   {
     "n": 5,
-    "text": "The VIX jumped about 17% to 21.67 as tech shares sold off.",
-    "source": "Yahoo Finance",
-    "url": "https://finance.yahoo.com/quote/%5EVIX/"
+    "text": "Treasury yields were little changed, with the 10-year near 5.0%, ahead of the Fed and $119 billion of Treasury auctions this week.",
+    "source": "TokenPost",
+    "url": "https://www.tokenpost.com/news/investing/70339"
   },
   {
     "n": 6,
-    "text": "Bitcoin broke below $50,000 for the first time since August 2024 and was near $45,900 by Friday evening.",
-    "source": "CoinDesk",
-    "url": "https://www.coindesk.com/tech/2026/12/04/live-news-bitcoin-tests-usd50-000-as-openai-revenue-report-sparks-global-tech-selloff"
+    "text": "USD/JPY held around 160.4–161 with Japan's warnings about stepping in capping the dollar; OCBC sees intervention risk rising sharply at 162–163.",
+    "source": "FXStreet",
+    "url": "https://www.fxstreet.com/news/japanese-yen-weakens-ahead-of-fed-rate-decision-intervention-risks-in-focus-202612070636"
   },
   {
     "n": 7,
-    "text": "Brent settled down 1.4% at $91.63 on rising US supply and the weak jobs data, a headwind for NRGU.",
-    "source": "EnergyNow",
-    "url": "https://energynow.com/2026/12/oil-prices-fall-friday-as-u-s-job-losses-and-rising-inventories-fuel-oversupply-concerns-wti-closes-at-83-15-brent-at-91-63/"
-  },
-  {
-    "n": 8,
-    "text": "The dollar slipped from a 21-month high after the jobs report, and USD/JPY eased to around 160.5–160.9 (SLV, AGQ, QQQ drivers).",
-    "source": "TipRanks",
-    "url": "https://www.tipranks.com/news/dollar-retreats-after-surprise-u-s-job-losses-lift-the-euro-and-pound-while-easing-yen-pressure"
+    "text": "Bitcoin bounced back above $48,000 after falling to about $40,800 on Saturday, its lowest since January 2024.",
+    "source": "CoinDesk",
+    "url": "https://www.coindesk.com/price/bitcoin"
   }
 ]
