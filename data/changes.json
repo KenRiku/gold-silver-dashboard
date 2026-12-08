@@ -1,44 +1,44 @@
 [
   {
     "n": 1,
-    "text": "Gold ended Monday down 0.35% at $3,780.90 after touching its highest level since Nov 18 overnight, as markets waited on Wednesday's Fed decision (GDX, GDXJ, GDXU drivers).",
-    "source": "Kitco News",
-    "url": "https://x.com/KitcoNewsNOW/status/2130045264832667714"
+    "text": "Gold was flat at about $3,781 by 6:00 AM ET, pausing after a three-day winning streak as the Fed meeting began (GDX, GDXJ, GDXU drivers).",
+    "source": "AOL",
+    "url": "https://aol.com/articles/gold-price-today-december-08-110921000.html"
   },
   {
     "n": 2,
-    "text": "Silver fell 2.19% to $45.23, lagging gold and pushing the gold/silver ratio up toward 84 (SLV and AGQ drivers).",
-    "source": "Kitco News",
-    "url": "https://www.kitco.com/news/article/2026-12-07/gold-retreats-below-3800-silver-slides-wall-street-selloff-deepens-kitco-pm"
+    "text": "Silver rose to $45.54 by 7:03 AM ET, up about 0.7% from Monday's close, and the gold/silver ratio eased to about 83 (SLV and AGQ drivers).",
+    "source": "Kitco",
+    "url": "https://www.kitco.com/charts/silver"
   },
   {
     "n": 3,
-    "text": "The Nasdaq fell 1.49% to 23,826.04 and the S&P 500 1.02% to 7,222.54, led by Nvidia (−5.7%) and Tesla (about −10%) (QQQ, TQQQ, SQQQ).",
-    "source": "The Herald Review (AP)",
-    "url": "https://www.theheraldreview.com/business/article/how-major-us-stock-indexes-fared-monday-12-7-2026-22569494.php"
+    "text": "Nasdaq-100 futures were up about 0.8% and S&P 500 futures about 0.5% at 7:22 AM ET as chipmakers rebounded from Monday's selloff (QQQ, TQQQ, SQQQ).",
+    "source": "Swingfolio",
+    "url": "https://swingfolio.com/daily/us/2026-12-08/morning"
   },
   {
     "n": 4,
-    "text": "QQQ closed down 1.57% at $644.16; TQQQ fell 4.80% to $47.02 and SQQQ rose 4.87% to $46.92.",
-    "source": "MarketAlleys",
-    "url": "https://www.marketalleys.com/post/marketalleys-closing-tape-2026-12-07"
+    "text": "Treasury yields held steady before Wednesday's Fed decision and today's $39 billion 10-year auction, with the 2-year near 4.81%.",
+    "source": "Morningbeat",
+    "url": "https://morningbeat.net/article/finance/4699596/treasury-yields-hold-steady-ahead-of-fed-decision-and-119-billion-in-auctions"
   },
   {
     "n": 5,
-    "text": "The VIX rose 7.3% to 23.26, its third straight daily gain.",
-    "source": "Nacionale",
-    "url": "https://www.nacionale.com/en/articles/why-is-stock-market-down-today-december-7-2026-nvidia-tesla-vix-sp-500"
+    "text": "Brent slipped about 0.5% to near $89.40, a fourth straight drop, as supply-glut worries outweighed Strait of Hormuz tensions (NRGU driver).",
+    "source": "HDFC Sky",
+    "url": "https://hdfcsky.com/news/brent-crude-oil-price-today-december-8-2026-brent-slips-below-90-as-supply-glut-looms"
   },
   {
     "n": 6,
-    "text": "Brent settled down 1.9% at $89.89, a third straight drop, giving back an early move above $93 on tanker attacks (NRGU driver).",
-    "source": "Longbridge (Reuters)",
-    "url": "https://longbridge.com/en/news/307996841"
+    "text": "USD/JPY edged up about 0.2% to near 160.69, keeping Japan's intervention warnings in view.",
+    "source": "Trading Economics",
+    "url": "https://tradingeconomics.com/japan/currency"
   },
   {
     "n": 7,
-    "text": "The dollar index eased 0.29% to 104.66 from Friday's 21-month high, and USD/JPY slipped about 0.2% to near 160.35 with Japan's intervention warnings in focus.",
-    "source": "Babypips",
-    "url": "https://www.babypips.com/news/daily-financial-forex-market-recap-2026-12-07"
+    "text": "GDX's Monday close came in at $82.20, down 0.8%, SLV closed Monday at $40.89, down about 2%.",
+    "source": "The Motley Fool",
+    "url": "https://www.fool.com/investing/stock-market/market-sectors/materials/gold-stocks/gold-etfs/"
   }
 ]
