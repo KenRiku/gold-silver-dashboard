@@ -26,5 +26,19 @@
     "event": "CFTC positioning report (weekly)",
     "why": "First positioning snapshot that includes the Fed decision week, showing whether speculators added to or cut gold and silver bets",
     "url": "https://www.cftc.gov/MarketReports/CommitmentsofTraders/index.htm"
+  },
+  {
+    "date": "2026-12-16",
+    "when": "Wed Dec 16, 5:30 AM PT",
+    "event": "US retail sales (November)",
+    "why": "A read on consumer spending after a weak jobs report; a surprise can shift Fed expectations, moving yields, the dollar, gold and tech",
+    "url": "https://fedratecalc.com/us-economic-calendar/december-2026/"
+  },
+  {
+    "date": "2026-12-18",
+    "when": "Fri Dec 18 (Tokyo), overnight Thu Dec 17 PT",
+    "event": "Bank of Japan rate decision",
+    "why": "A hike is widely expected; a surprise either way can move the yen sharply, which matters for USD/JPY, gold and leveraged tech",
+    "url": "https://www.boj.or.jp/en/mopo/mpmsche_minu/index.htm"
   }
 ]

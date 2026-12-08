@@ -1,44 +1,44 @@
 [
   {
     "n": 1,
-    "text": "Gold eased about 0.5% to $3,770.91 on Monday after touching its highest level since Nov 18, as a firm dollar and a near-certain Fed hike weighed (GDX, GDXJ, GDXU drivers).",
-    "source": "MarketScreener (Reuters)",
-    "url": "https://www.marketscreener.com/news/gold-steadies-after-touching-two-week-high-fed-meeting-in-spotlight-ce7851d3d881f127"
+    "text": "Gold ended Monday down 0.35% at $3,780.90 after touching its highest level since Nov 18 overnight, as markets waited on Wednesday's Fed decision (GDX, GDXJ, GDXU drivers).",
+    "source": "Kitco News",
+    "url": "https://x.com/KitcoNewsNOW/status/2130045264832667714"
   },
   {
     "n": 2,
-    "text": "Silver slipped below $46, down roughly 1% from Friday's late level (SLV and AGQ drivers).",
-    "source": "Benzinga",
-    "url": "https://www.benzinga.com/markets/commodities/26/12/63903025/gold-silver-prices-falling-today-fed-rate-action-2026"
+    "text": "Silver fell 2.19% to $45.23, lagging gold and pushing the gold/silver ratio up toward 84 (SLV and AGQ drivers).",
+    "source": "Kitco News",
+    "url": "https://www.kitco.com/news/article/2026-12-07/gold-retreats-below-3800-silver-slides-wall-street-selloff-deepens-kitco-pm"
   },
   {
     "n": 3,
-    "text": "Nasdaq 100 futures were down about 0.2–0.3% early Monday while S&P 500 futures were flat, as doubts about the AI trade lingered after Friday's selloff (QQQ, TQQQ, SQQQ).",
-    "source": "Seeking Alpha",
-    "url": "https://seekingalpha.com/news/4679875-sp500-nasdaq-dow-jones-outlook-stock-market?feed_item_type=news"
+    "text": "The Nasdaq fell 1.49% to 23,826.04 and the S&P 500 1.02% to 7,222.54, led by Nvidia (−5.7%) and Tesla (about −10%) (QQQ, TQQQ, SQQQ).",
+    "source": "The Herald Review (AP)",
+    "url": "https://www.theheraldreview.com/business/article/how-major-us-stock-indexes-fared-monday-12-7-2026-22569494.php"
   },
   {
     "n": 4,
-    "text": "Brent rose about 1.8% to $93.29 after fresh tanker attacks near the UAE, recovering part of last week's drop (NRGU driver).",
-    "source": "Kotak Neo (Reuters)",
-    "url": "https://www.kotakneo.com/news/commodities/brent-crude-oil-price-rises-as-fresh-tanker-attacks-renew-concerns-over-middle-east-oil-supplies/"
+    "text": "QQQ closed down 1.57% at $644.16; TQQQ fell 4.80% to $47.02 and SQQQ rose 4.87% to $46.92.",
+    "source": "MarketAlleys",
+    "url": "https://www.marketalleys.com/post/marketalleys-closing-tape-2026-12-07"
   },
   {
     "n": 5,
-    "text": "Treasury yields were little changed, with the 10-year near 5.0%, ahead of the Fed and $119 billion of Treasury auctions this week.",
-    "source": "TokenPost",
-    "url": "https://www.tokenpost.com/news/investing/70339"
+    "text": "The VIX rose 7.3% to 23.26, its third straight daily gain.",
+    "source": "Nacionale",
+    "url": "https://www.nacionale.com/en/articles/why-is-stock-market-down-today-december-7-2026-nvidia-tesla-vix-sp-500"
   },
   {
     "n": 6,
-    "text": "USD/JPY held around 160.4–161 with Japan's warnings about stepping in capping the dollar; OCBC sees intervention risk rising sharply at 162–163.",
-    "source": "FXStreet",
-    "url": "https://www.fxstreet.com/news/japanese-yen-weakens-ahead-of-fed-rate-decision-intervention-risks-in-focus-202612070636"
+    "text": "Brent settled down 1.9% at $89.89, a third straight drop, giving back an early move above $93 on tanker attacks (NRGU driver).",
+    "source": "Longbridge (Reuters)",
+    "url": "https://longbridge.com/en/news/307996841"
   },
   {
     "n": 7,
-    "text": "Bitcoin bounced back above $48,000 after falling to about $40,800 on Saturday, its lowest since January 2024.",
-    "source": "CoinDesk",
-    "url": "https://www.coindesk.com/price/bitcoin"
+    "text": "The dollar index eased 0.29% to 104.66 from Friday's 21-month high, and USD/JPY slipped about 0.2% to near 160.35 with Japan's intervention warnings in focus.",
+    "source": "Babypips",
+    "url": "https://www.babypips.com/news/daily-financial-forex-market-recap-2026-12-07"
   }
 ]
