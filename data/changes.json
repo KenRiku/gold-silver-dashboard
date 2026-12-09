@@ -1,50 +1,44 @@
 [
   {
     "n": 1,
-    "text": "Gold slipped 0.64% to about $3,756 in late US trading as metals eased ahead of Wednesday's Fed decision (GDX, GDXJ, GDXU driver).",
-    "source": "Kitco",
-    "url": "https://www.kitco.com/news/article/2026-12-08/gold-silver-retreat-ahead-fed-decision-wall-street-rebounds-kitco-pm-report"
+    "text": "Gold rose about 0.6% overnight to $3,777 by 11:41 GMT as the dollar paused ahead of the Fed decision (GDX, GDXJ, GDXU driver).",
+    "source": "MarketScreener (Reuters)",
+    "url": "https://www.marketscreener.com/news/gold-rises-as-dollar-pauses-ahead-of-fed-rate-decision-ce7850dbd988f623"
   },
   {
     "n": 2,
-    "text": "Silver fell 0.59% to about $44.93, and the gold/silver ratio held near 83.6; SLV closed at $40.72, down 0.42% (SLV and AGQ drivers).",
-    "source": "Finviz",
-    "url": "https://finviz.com/stock?t=SLV"
+    "text": "Silver firmed about 0.65% to $45.22, leaving the gold/silver ratio little changed near 83.5 (SLV, AGQ driver).",
+    "source": "MarketScreener (Reuters)",
+    "url": "https://www.marketscreener.com/news/gold-rises-as-dollar-pauses-ahead-of-fed-rate-decision-ce7850dbd988f623"
   },
   {
     "n": 3,
-    "text": "Miners lagged gold: GDX closed down 0.86% at $81.49 and GDXJ down 1.01% at $98.32.",
-    "source": "ETF.com",
-    "url": "https://www.etf.com/GDX"
+    "text": "Stock futures fell before the open, with Nasdaq-100 futures down about 1.1% and S&P 500 futures about 0.65%, as Nvidia slipped on a delayed filing and Broadcom reports after the close (QQQ, TQQQ, SQQQ).",
+    "source": "Premarket Daily",
+    "url": "https://premarketdaily.com/2026/12/09/fed-rate-decision-and-broadcom-earnings-put-markets-on-edge/"
   },
   {
     "n": 4,
-    "text": "Stocks ended a two-day slide: the Nasdaq rose 0.84% and the S&P 500 0.48%, led by software and Microsoft while chipmakers fell; QQQ closed at $649.69 (QQQ, TQQQ, SQQQ).",
-    "source": "Gotrade",
-    "url": "https://www.heygotrade.com/en/news/stock-market-today-dec-8-2026-close/"
+    "text": "Treasury yields eased, with the 10-year back under 5% at about 4.99% and the 2-year down 3 bp to 4.79%.",
+    "source": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/09/treasury-yields-bonds-fed.html"
   },
   {
     "n": 5,
-    "text": "The VIX fell about 6% to 21.83 after three straight daily rises.",
-    "source": "Swingfolio",
-    "url": "https://swingfolio.com/daily/us/2026-12-08/afternoon"
+    "text": "USD/JPY rose about 0.3% to near 161.25, keeping Japan's intervention warnings in focus.",
+    "source": "FXStreet",
+    "url": "https://www.fxstreet.com/news/japanese-yen-weakens-despite-subdued-us-dollar-fed-rate-decision-looms-202612091213"
   },
   {
     "n": 6,
-    "text": "Treasury yields edged up, with the 2-year up about 3 bp to 4.83%; the $39 billion 10-year auction cleared at 4.977%.",
-    "source": "CNBC",
-    "url": "https://www.cnbc.com/2026/12/08/treasury-yields-fed-rate-decision-december.html"
+    "text": "Brent slipped about 0.2% to near $90.5 after an industry report showed US crude stocks rose 2.23 million barrels, more than expected (NRGU driver).",
+    "source": "Business Recorder (Reuters)",
+    "url": "https://www.brecorder.com/news/40452762/oil-edges-lower-as-us-crude-and-fuel-inventories-rise"
   },
   {
     "n": 7,
-    "text": "Brent rose 0.96% to settle at $90.75, ending three days of losses after a drone strike on a Saudi gas facility (NRGU driver).",
-    "source": "Nation Thailand",
-    "url": "https://www.nationthailand.com/news/world/40074425"
-  },
-  {
-    "n": 8,
-    "text": "USD/JPY edged up about 0.2% to near 160.7 while the dollar index held flat around 104.70.",
-    "source": "FXStreet",
-    "url": "https://www.fxstreet.com/news/forex-today-us-dollar-flat-as-feds-2027-rate-path-takes-center-stage-202612082117"
+    "text": "Bitcoin climbed back above $48,000 ahead of the Fed, about 18% above its weekend low.",
+    "source": "CoinDesk",
+    "url": "https://www.coindesk.com/markets/2026/12/09/with-u-s-rate-increase-priced-in-crypto-markets-brace-for-fed-s-2027-outlook"
   }
 ]
