@@ -1,10 +1,50 @@
 [
-  {"n":1,"text":"The Fed raised its rate range a quarter point to 4.00–4.25% in a unanimous vote and signaled two more hikes in 2027; markets had expected the move.","source":"Stock Titan","url":"https://www.stocktitan.net/articles/stock-market-today-live-december-9-2026"},
-  {"n":2,"text":"Gold dipped to about $3,718 right after the decision, then rallied during Warsh's press conference to end near $3,832, up about 2% and at a three-week high (GDX, GDXJ, GDXU driver).","source":"Kitco","url":"https://www.kitco.com/news/article/2026-12-09/gold-jumps-nearly-2-silver-surges-over-4-after-fed-rate-hike-kitco-pm"},
-  {"n":3,"text":"Silver jumped over 4% to about $46.85, pulling the gold/silver ratio down to about 81.8 from 83.6; SLV closed up 4.4% (SLV, AGQ driver).","source":"Kitco","url":"https://www.kitco.com/news/article/2026-12-09/gold-jumps-nearly-2-silver-surges-over-4-after-fed-rate-hike-kitco-pm"},
-  {"n":4,"text":"Gold miners followed metals higher: GDX closed up 3.4% at $84.27 and the 3x GDXU up 10.8% at $72.08.","source":"Stock Analysis","url":"https://stockanalysis.com/etf/gdxu/"},
-  {"n":5,"text":"The 2-year yield swung between about 4.77% and 4.86% before ending near 4.80%, down 3 bp, and the 10-year eased to just under 5%.","source":"TheStreet Pro","url":"https://pro.thestreet.com/stock-market-today/2026-12-09#update-wp:37792"},
-  {"n":6,"text":"Stocks fell about 1.5% after the 2:00 PM ET statement but recovered to finish flat; the Nasdaq rose 0.16% as chipmakers led (Micron +11%) and the VIX fell 5% to 20.73 (QQQ, TQQQ, SQQQ).","source":"Stock Titan","url":"https://www.stocktitan.net/articles/stock-market-today-live-december-9-2026"},
-  {"n":7,"text":"Broadcom beat forecasts after the close (revenue $35.4 billion, AI chip revenue up 245%) and gave a stronger outlook; its shares rose after hours, a possible early read for Nasdaq-100 funds.","source":"Benzinga","url":"https://www.benzinga.com/markets/earnings/26/12/64018871/broadcom-posts-q4-double-beat-strong-outlook-as-ai-revenue-soars"},
-  {"n":8,"text":"Brent fell about 1.2% to settle at $89.70, its lowest close in over two weeks, as a larger-than-expected US crude build outweighed tanker attacks near Hormuz (NRGU driver).","source":"Nation Thailand","url":"https://www.nationthailand.com/news/world/40074465"}
+  {
+    "n": 1,
+    "text": "November consumer prices fell 0.1% for the month and were up 3.7% from a year earlier, as forecast; core prices rose 0.2%, a little softer than some forecasts, as gasoline dropped 8.6%.",
+    "source": "The Hill",
+    "url": "https://thehill.com/business/6269913-november-cpi-inflation-data-fed-rate-hike/"
+  },
+  {
+    "n": 2,
+    "text": "Gold slipped from about $3,805 just before the CPI report to about $3,773 right after it, down about 1.6% from Wednesday's close and erasing most of the post-Fed bounce (GDX, GDXJ, GDXU driver).",
+    "source": "FXEmpire",
+    "url": "https://www.fxempire.com/forecasts/article/november-cpi-falls-0-1-as-core-inflation-cools-gold-drops-and-dollar-rises-1651252"
+  },
+  {
+    "n": 3,
+    "text": "Silver fell harder overnight, to about $45.09 (down nearly 4% from Wednesday's close), lifting the gold/silver ratio back toward 84 from 81.8 (SLV, AGQ driver).",
+    "source": "FXStreet",
+    "url": "https://www.fxstreet.com/news/silver-price-today-silver-falls-according-to-fxstreet-data-202612100936"
+  },
+  {
+    "n": 4,
+    "text": "Stock futures fell ahead of the open as investors digested the Fed's signal of more hikes in 2027: Nasdaq-100 futures were down about 1.2% and S&P 500 futures about 0.8% before the CPI release (QQQ, TQQQ, SQQQ).",
+    "source": "FXStreet",
+    "url": "https://www.fxstreet.com/news/dow-jones-futures-dip-ahead-of-us-cpi-report-202612100855"
+  },
+  {
+    "n": 5,
+    "text": "Broadcom shares were up roughly 1–2% before the open after its stronger-than-expected results and outlook, a partial offset for Nasdaq-100 funds.",
+    "source": "TradingKey",
+    "url": "https://www.tradingkey.com/analysis/stocks/us-stocks/262343732-stock-cpi-fomc-avgo-mu-nvda-adbe-tradingkey"
+  },
+  {
+    "n": 6,
+    "text": "Treasury yields were flat before the CPI report, with the 10-year near 4.94% and the 2-year near 4.78%; USD/JPY held near 161 after touching 161.68, its highest since July.",
+    "source": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/10/treasury-yields-bonds-fed.html"
+  },
+  {
+    "n": 7,
+    "text": "Bitcoin slid to about $48,200, roughly 3% lower over 24 hours, in the post-Fed selloff.",
+    "source": "CoinDesk",
+    "url": "https://www.coindesk.com/daybook-us/2026/12/10/bitcoin-traders-still-have-their-seat-belts-on"
+  },
+  {
+    "n": 8,
+    "text": "Brent was little changed near $89.90 after Wednesday's drop, with Middle East shipping risks balancing the bigger US crude build (NRGU driver).",
+    "source": "OilPriceAPI",
+    "url": "https://www.oilpriceapi.com/oil-prices-today"
+  }
 ]

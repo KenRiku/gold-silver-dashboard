@@ -1,8 +1,37 @@
 [
-  {"date":"2026-12-10","when":"Thu Dec 10, 5:30 AM PT","event":"US consumer price inflation (November CPI)","why":"The first inflation reading after the Fed hike; a surprise can shift bets on the 2027 hikes the Fed signaled, moving yields, the dollar, gold and tech","url":"https://www.bls.gov/schedule/2026/12_sched_list.htm"},
-  {"date":"2026-12-11","when":"Fri Dec 11, 12:30 PM PT","event":"CFTC positioning report (weekly)","why":"Shows whether speculators added to or cut gold and silver bets in the run-up to the Fed decision","url":"https://www.cftc.gov/MarketReports/CommitmentsofTraders/index.htm"},
-  {"date":"2026-12-15","when":"Tue Dec 15, 5:30 AM PT","event":"US producer prices (November PPI)","why":"Another inflation gauge that can move rate-hike expectations, yields and the dollar","url":"https://helious.io/calendar/2026-12"},
-  {"date":"2026-12-16","when":"Wed Dec 16, 5:30 AM PT","event":"US retail sales (November)","why":"A read on consumer spending after a weak jobs report; a surprise can shift Fed expectations, moving yields, the dollar, gold and tech","url":"https://fedratecalc.com/us-economic-calendar/december-2026/"},
-  {"date":"2026-12-18","when":"Fri Dec 18 (Tokyo), overnight Thu Dec 17 PT","event":"Bank of Japan rate decision","why":"A hike is widely expected; with USD/JPY near 161, a surprise either way can move the yen sharply, which matters for gold and leveraged tech","url":"https://www.boj.or.jp/en/mopo/mpmsche_minu/index.htm"},
-  {"date":"2026-12-18","when":"Fri Dec 18, US trading day","event":"Quarterly options expiry (triple witching)","why":"Large option and futures expiries can add volume and swings in QQQ, TQQQ, SQQQ and the leveraged funds","url":"https://www.litefinance.org/blog/analysts-opinions/weekly-economic-calendar-for-14122026-20122026/"}
+  {
+    "date": "2026-12-11",
+    "when": "Fri Dec 11, 12:30 PM PT",
+    "event": "CFTC positioning report (weekly)",
+    "why": "Shows whether speculators added to or cut gold and silver bets in the run-up to the Fed decision",
+    "url": "https://www.cftc.gov/MarketReports/CommitmentsofTraders/index.htm"
+  },
+  {
+    "date": "2026-12-15",
+    "when": "Tue Dec 15, 5:30 AM PT",
+    "event": "US producer prices (November PPI)",
+    "why": "Another inflation gauge that can move rate-hike expectations, yields and the dollar",
+    "url": "https://helious.io/calendar/2026-12"
+  },
+  {
+    "date": "2026-12-16",
+    "when": "Wed Dec 16, 5:30 AM PT",
+    "event": "US retail sales (November)",
+    "why": "A read on consumer spending after a weak jobs report; a surprise can shift Fed expectations, moving yields, the dollar, gold and tech",
+    "url": "https://fedratecalc.com/us-economic-calendar/december-2026/"
+  },
+  {
+    "date": "2026-12-18",
+    "when": "Fri Dec 18 (Tokyo), overnight Thu Dec 17 PT",
+    "event": "Bank of Japan rate decision",
+    "why": "A hike is widely expected; with USD/JPY near 161, a surprise either way can move the yen sharply, which matters for gold and leveraged tech",
+    "url": "https://www.boj.or.jp/en/mopo/mpmsche_minu/index.htm"
+  },
+  {
+    "date": "2026-12-18",
+    "when": "Fri Dec 18, US trading day",
+    "event": "Quarterly options expiry (triple witching)",
+    "why": "Large option and futures expiries can add volume and swings in QQQ, TQQQ, SQQQ and the leveraged funds",
+    "url": "https://www.litefinance.org/blog/analysts-opinions/weekly-economic-calendar-for-14122026-20122026/"
+  }
 ]
