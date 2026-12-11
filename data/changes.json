@@ -1,50 +1,50 @@
 [
   {
     "n": 1,
-    "text": "November consumer prices fell 0.1% for the month and were up 3.7% from a year earlier, as forecast; core prices rose 0.2%, a little softer than some forecasts, as gasoline dropped 8.6%.",
+    "text": "Stocks sold off hard after the CPI report: the S&P 500 fell 2.91%, the Nasdaq 3.03% and the Dow 1,587 points, as the Fed's hike outlook and AI funding worries weighed (QQQ −3.2%, TQQQ −9.7%, SQQQ +9.7%).",
+    "source": "Vista Partners",
+    "url": "https://vistapglobal.com/stock-market-today-december-10-2026-dow-falls-1587-points-as-sticky-cpi-a-hawkish-fed-and-ai-funding-worries-rattle-wall-street-aapl-ant-avgo-bmy-cat-cost-eprx-googl-modd-nvda-psky/"
+  },
+  {
+    "n": 2,
+    "text": "Gold dropped about 3.9% to near $3,682, and silver about 8% to near $43.14, giving back the post-Fed bounce and more as the dollar surged (GDX, GDXJ, SLV, AGQ driver).",
+    "source": "Kitco",
+    "url": "https://www.kitco.com/news/article/2026-12-10/gold-plunges-nearly-4-silver-drops-8-amid-fed-fears-and-equity-selloff"
+  },
+  {
+    "n": 3,
+    "text": "Gold miners fell further than gold: GDX closed down 6.9% at $78.49 and SLV down 7.6% at $39.27.",
+    "source": "Fidelity",
+    "url": "https://digital.fidelity.com/prgw/digital/research/quote/dashboard/summary?symbol=GDX"
+  },
+  {
+    "n": 4,
+    "text": "The dollar index rose about 1.1% to 105.76, above 105.50 for the first time since March 2025, and USD/JPY edged up to about 161.7.",
+    "source": "Babypips",
+    "url": "https://www.babypips.com/news/daily-financial-forex-market-recap-2026-12-10"
+  },
+  {
+    "n": 5,
+    "text": "The VIX fear gauge jumped about 26.5% to 26.23, its highest level in recent weeks, as chipmakers led the decline.",
+    "source": "Vista Partners",
+    "url": "https://vistapglobal.com/stock-market-today-december-10-2026-dow-falls-1587-points-as-sticky-cpi-a-hawkish-fed-and-ai-funding-worries-rattle-wall-street-aapl-ant-avgo-bmy-cat-cost-eprx-googl-modd-nvda-psky/"
+  },
+  {
+    "n": 6,
+    "text": "Treasury yields slipped as money moved into bonds: the 10-year closed near 4.91% and the 2-year near 4.75%, both down about 4 bp.",
+    "source": "Longbridge",
+    "url": "https://longbridge.com/en/news/308399915"
+  },
+  {
+    "n": 7,
+    "text": "November CPI fell 0.1% for the month and was up 3.7% from a year earlier, as forecast, with core prices up 0.2%; markets focused on the Fed's path instead.",
     "source": "The Hill",
     "url": "https://thehill.com/business/6269913-november-cpi-inflation-data-fed-rate-hike/"
   },
   {
-    "n": 2,
-    "text": "Gold slipped from about $3,805 just before the CPI report to about $3,773 right after it, down about 1.6% from Wednesday's close and erasing most of the post-Fed bounce (GDX, GDXJ, GDXU driver).",
-    "source": "FXEmpire",
-    "url": "https://www.fxempire.com/forecasts/article/november-cpi-falls-0-1-as-core-inflation-cools-gold-drops-and-dollar-rises-1651252"
-  },
-  {
-    "n": 3,
-    "text": "Silver fell harder overnight, to about $45.09 (down nearly 4% from Wednesday's close), lifting the gold/silver ratio back toward 84 from 81.8 (SLV, AGQ driver).",
-    "source": "FXStreet",
-    "url": "https://www.fxstreet.com/news/silver-price-today-silver-falls-according-to-fxstreet-data-202612100936"
-  },
-  {
-    "n": 4,
-    "text": "Stock futures fell ahead of the open as investors digested the Fed's signal of more hikes in 2027: Nasdaq-100 futures were down about 1.2% and S&P 500 futures about 0.8% before the CPI release (QQQ, TQQQ, SQQQ).",
-    "source": "FXStreet",
-    "url": "https://www.fxstreet.com/news/dow-jones-futures-dip-ahead-of-us-cpi-report-202612100855"
-  },
-  {
-    "n": 5,
-    "text": "Broadcom shares were up roughly 1–2% before the open after its stronger-than-expected results and outlook, a partial offset for Nasdaq-100 funds.",
-    "source": "TradingKey",
-    "url": "https://www.tradingkey.com/analysis/stocks/us-stocks/262343732-stock-cpi-fomc-avgo-mu-nvda-adbe-tradingkey"
-  },
-  {
-    "n": 6,
-    "text": "Treasury yields were flat before the CPI report, with the 10-year near 4.94% and the 2-year near 4.78%; USD/JPY held near 161 after touching 161.68, its highest since July.",
-    "source": "CNBC",
-    "url": "https://www.cnbc.com/2026/12/10/treasury-yields-bonds-fed.html"
-  },
-  {
-    "n": 7,
-    "text": "Bitcoin slid to about $48,200, roughly 3% lower over 24 hours, in the post-Fed selloff.",
-    "source": "CoinDesk",
-    "url": "https://www.coindesk.com/daybook-us/2026/12/10/bitcoin-traders-still-have-their-seat-belts-on"
-  },
-  {
     "n": 8,
-    "text": "Brent was little changed near $89.90 after Wednesday's drop, with Middle East shipping risks balancing the bigger US crude build (NRGU driver).",
-    "source": "OilPriceAPI",
-    "url": "https://www.oilpriceapi.com/oil-prices-today"
+    "text": "Bitcoin slid to about $47,400 Thursday evening, down roughly 6% over 24 hours, alongside the stock selloff.",
+    "source": "CoinDesk",
+    "url": "https://www.coindesk.com/business/2026/12/10/live-updates-bitcoin-slips-under-usd48-000-as-traders-brace-for-cpi-after-fed-hike"
   }
 ]
