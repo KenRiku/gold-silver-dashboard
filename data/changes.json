@@ -1,38 +1,44 @@
 [
   {
     "n": 1,
-    "text": "Gold rebounded about 1.1% to near $3,722 after touching a one-week low around $3,641 overnight, and silver rose about 1.4% to near $43.72 (GDX, GDXJ, SLV, AGQ driver). Gold is still on track for a weekly loss of nearly 2%.",
-    "source": "The Whistler (wire report)",
-    "url": "https://thewhistler.ng/gold-rebounds-1-after-hitting-one-week-low/"
+    "text": "Nasdaq rose 1.09% and the S&P 500 0.28% as chipmakers rebounded about 4%, though the Dow slipped 0.31% and all three posted weekly losses (QQQ +1.26%, TQQQ +3.47%; SQQQ driver).",
+    "source": "Yahoo Finance",
+    "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-212529439.html"
   },
   {
     "n": 2,
-    "text": "The dollar index eased about 0.45% to 105.21, pulling back from Thursday's 21-month high of 105.76, and USD/JPY slipped to about 161.6 as Tokyo repeated warnings about stepping in to support the yen.",
-    "source": "Investing.com",
-    "url": "https://uk.investing.com/news/forex-news/where-is-the-us-dollar-headed-after-the-latest-fed-and-inflation-signals-93CH-5032425"
+    "text": "Brent settled 6% lower at $84.77, its lowest since August, after a US House vote to curb the Iran war and Israel's change of government stripped out supply worries (NRGU driver).",
+    "source": "Stock Titan",
+    "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-11-2026"
   },
   {
     "n": 3,
-    "text": "Stock futures pointed lower before the open after Nvidia-backed Nscale paused building a large West Virginia data center while it seeks financing, reviving AI funding worries (QQQ, TQQQ, SQQQ driver).",
-    "source": "Premarket Daily",
-    "url": "https://premarketdaily.com/2026/12/11/nscale-halts-ai-data-centre-build-as-nasdaq-futures-slide-1/"
+    "text": "The VIX fell about 11% to 23.29 from Thursday's 26.23 as stocks steadied (GDXU, AGQ, TQQQ, SQQQ driver).",
+    "source": "ad-hoc-news",
+    "url": "https://www.ad-hoc-news.de/boerse/news/marktberichte/vix-closes-friday-at-23-29-down-11-21-prozent-as-oil-eases/70666719"
   },
   {
     "n": 4,
-    "text": "Treasury yields kept falling as investors sought safety: the 10-year was near 4.88% and the 2-year near 4.71%, a third straight day of bond gains.",
-    "source": "CNBC",
-    "url": "https://cnbc.com/2026/12/11/treasury-yields-bonds-fed.html"
+    "text": "Gold closed near $3,720, about 1% above Thursday, and gold miners edged up (GDX +0.47%, GDXJ +0.41%); gold still fell about 1.7% on the week.",
+    "source": "Golddealer",
+    "url": "https://www.golddealer.com/gold-turning-resilient/"
   },
   {
     "n": 5,
-    "text": "Brent crude fell about 2.6% to near $87.82 after briefly dropping below $85, its lowest since August, as Netanyahu left office and a US House vote to curb the Iran war eased supply worries (NRGU driver).",
-    "source": "The National",
-    "url": "https://www.thenationalnews.com/business/energy/2026/12/11/oil-prices-slide-4-after-netanyahu-departs-as-israeli-pm/"
+    "text": "Silver lagged gold and the gold/silver ratio climbed to about 86; SLV closed nearly flat at $39.32 (+0.13%).",
+    "source": "USAGold",
+    "url": "https://www.usagold.com/daily-precious-metals-market-report-december-11-2026/"
   },
   {
     "n": 6,
-    "text": "Bitcoin slipped further to about $46,635 early Friday, down about 3% over 24 hours.",
-    "source": "The Company Chronicle",
-    "url": "https://thecompanychronicle.com/story/crypto-prices-today-december-11-2026"
+    "text": "The 10-year Treasury yield slipped about 3 bp to 4.88%, down about 13 bp for the week, while the 2-year held near 4.75%.",
+    "source": "Longbridge",
+    "url": "https://longbridge.com/en/news/308519406"
+  },
+  {
+    "n": 7,
+    "text": "The dollar index eased 0.15% to about 105.5 and USD/JPY dipped to 161.40 after Japan's finance minister warned against fast yen moves.",
+    "source": "investingLive",
+    "url": "https://investinglive.com/news/investinglive-americas-fx-news-wrap-11-dec-it-s-a-wrap-fed-talks-hikes-as-oil-slides-6/"
   }
 ]
