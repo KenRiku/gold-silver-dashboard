@@ -1,44 +1,50 @@
 [
   {
     "n": 1,
-    "text": "Gold eased about 0.8% overnight to $3,691 as the dollar firmed ahead of this week's inflation data and central bank decisions (GDX, GDXJ, GDXU driver).",
+    "text": "Gold fell about 1.8% to roughly $3,664 as the dollar rallied ahead of Tuesday's producer price data; GDXJ closed 3.8% lower and GDXU 11.3% lower (GDX, GDXJ, GDXU driver).",
     "source": "Kitco",
-    "url": "https://www.kitco.com/charts/gold"
+    "url": "https://www.kitco.com/news/article/2026-12-14/gold-and-silver-prices-slide-us-dollar-rallies-ahead-ppi-kitco-pm-report"
   },
   {
     "n": 2,
-    "text": "Silver fell more steeply to about $42.68, roughly 2.3–2.9% below Friday, and the gold/silver ratio rose to about 86.5 (SLV, AGQ driver).",
-    "source": "Yahoo Finance",
-    "url": "https://finance.yahoo.com/markets/commodities/articles/silver-price-today-silver-falls-110954868.html"
+    "text": "Silver broke below $42, falling about 4% and lifting the gold/silver ratio above 87; SLV closed 4.0% lower and AGQ 8.0% lower (SLV, AGQ driver).",
+    "source": "Rio Times",
+    "url": "https://www.riotimesonline.com/gold-silver-precious-metals-monday-december-14-2026"
   },
   {
     "n": 3,
-    "text": "The 10-year Treasury yield rose about 1 bp to 4.90% and the 2-year about 2 bp to 4.78% as traders weighed more Fed hikes in 2027 (QQQ, TQQQ, SLV driver).",
-    "source": "CNBC",
-    "url": "https://www.cnbc.com/2026/12/13/stock-market-today-live-updates.html"
+    "text": "Stocks gave up an early rally: the S&P 500 fell 1.15% to 6,984.58 and the Nasdaq 1.18% as chipmakers, big tech and banks slid; QQQ closed 1.37% lower, TQQQ −4.05%, SQQQ +4.05% (QQQ, TQQQ, SQQQ driver).",
+    "source": "Yahoo Finance",
+    "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-212215163.html"
   },
   {
     "n": 4,
-    "text": "Stock futures pointed modestly higher after last week's losses, with Oracle reporting after Monday's close; Nasdaq futures were mixed overnight before turning up (QQQ, TQQQ, SQQQ driver).",
-    "source": "CNBC",
-    "url": "https://www.cnbc.com/2026/12/13/stock-market-today-live-updates.html"
+    "text": "Oracle beat revenue and earnings estimates after the close and its shares rose about 3–4% after hours, though negative free cash flow drew attention (QQQ, TQQQ, SQQQ driver).",
+    "source": "Swingfolio",
+    "url": "https://swingfolio.com/daily/us/2026-12-14/afternoon"
   },
   {
     "n": 5,
-    "text": "Brent bounced about 0.7% to around $85.36 after Iran's Revolutionary Guards claimed tankers struck mines, a claim US Central Command denied (NRGU driver).",
-    "source": "OneValor",
-    "url": "https://www.onevalor.com/oil-gas-prices/"
+    "text": "The VIX rose about 5.8% to 24.61 (GDXU, AGQ, TQQQ, SQQQ driver).",
+    "source": "Yahoo Finance",
+    "url": "https://finance.yahoo.com/quote/%5EVIX/options/"
   },
   {
     "n": 6,
-    "text": "The dollar index held near 105.5, close to a 21-month high, and USD/JPY was flat near 161.4 as traders watch for Japanese intervention.",
-    "source": "Reuters (via Investing.com)",
-    "url": "https://www.investing.com/news/economy-news/dollar-firms-as-traders-await-slew-of-key-central-bank-decisions-5084174"
+    "text": "Treasury yields eased about 3 bp as money moved into bonds during the selloff, leaving the 10-year near 4.86% and the 2-year near 4.72% (QQQ, TQQQ, SLV driver).",
+    "source": "Tokenpost",
+    "url": "https://www.tokenpost.com/news/investing/75234"
   },
   {
     "n": 7,
-    "text": "The VIX ticked up about 1.6% to 23.63 before the open (GDXU, AGQ, TQQQ, SQQQ driver).",
-    "source": "Swingfolio",
-    "url": "https://swingfolio.com/daily/us/2026-12-14/morning"
+    "text": "The dollar index rose 0.38% to 105.91, near a 21-month high, and USD/JPY climbed to 161.80 ahead of Friday's BoJ decision.",
+    "source": "Longbridge",
+    "url": "https://longbridge.com/en/news/308711364"
+  },
+  {
+    "n": 8,
+    "text": "Brent settled flat at $84.78, near four-month lows, despite tanker fires in the Strait of Hormuz; NRGU slipped about 1.4% (NRGU driver).",
+    "source": "The Nation (Thailand)",
+    "url": "https://www.nationthailand.com/news/world/40074640"
   }
 ]

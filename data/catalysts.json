@@ -1,12 +1,5 @@
 [
   {
-    "date": "2026-12-14",
-    "when": "Mon Dec 14, after the close (call 2 PM PT)",
-    "event": "Oracle earnings",
-    "why": "A major AI spender; its results can swing the AI trade and move QQQ, TQQQ and SQQQ",
-    "url": "https://www.heygotrade.com/en/news/weekly-economic-outlook-2026-12-14/"
-  },
-  {
     "date": "2026-12-15",
     "when": "Tue Dec 15, 5:30 AM PT",
     "event": "US producer prices (November PPI)",
@@ -54,5 +47,19 @@
     "event": "CFTC positioning report (weekly)",
     "why": "Shows whether speculators added to or cut gold and silver bets after this week's selloff",
     "url": "https://www.cftc.gov/MarketReports/CommitmentsofTraders/index.htm"
+  },
+  {
+    "date": "2026-12-23",
+    "when": "Wed Dec 23, 5:30 AM PT",
+    "event": "US PCE inflation (November) and Q3 GDP (third estimate)",
+    "why": "The Fed's preferred inflation gauge; a surprise can shift hike expectations, moving yields, the dollar, gold and tech",
+    "url": "https://www.marketsunpacked.com/2026/11/december-2026-economic-calendar-dates.html"
+  },
+  {
+    "date": "2026-12-24",
+    "when": "Thu Dec 24, stocks close 10 AM PT",
+    "event": "Christmas Eve early close (weekly jobless claims at 5:30 AM PT)",
+    "why": "Thin holiday trading can exaggerate moves in the leveraged funds; markets are closed Friday Dec 25",
+    "url": "https://www.thetrading.tools/economic-calendar"
   }
 ]
