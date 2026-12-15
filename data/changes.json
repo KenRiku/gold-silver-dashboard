@@ -1,50 +1,44 @@
 [
   {
     "n": 1,
-    "text": "Gold fell about 1.8% to roughly $3,664 as the dollar rallied ahead of Tuesday's producer price data; GDXJ closed 3.8% lower and GDXU 11.3% lower (GDX, GDXJ, GDXU driver).",
-    "source": "Kitco",
-    "url": "https://www.kitco.com/news/article/2026-12-14/gold-and-silver-prices-slide-us-dollar-rallies-ahead-ppi-kitco-pm-report"
+    "text": "Gold rebounded about 1.2% overnight to roughly $3,709 after Monday's slide, as yields eased before the inflation data (GDX, GDXJ, GDXU driver).",
+    "source": "The Company Chronicle",
+    "url": "https://thecompanychronicle.com/story/gold-silver-rebound-after-sharp-fall-ppi-due-december-15-2026"
   },
   {
     "n": 2,
-    "text": "Silver broke below $42, falling about 4% and lifting the gold/silver ratio above 87; SLV closed 4.0% lower and AGQ 8.0% lower (SLV, AGQ driver).",
-    "source": "Rio Times",
-    "url": "https://www.riotimesonline.com/gold-silver-precious-metals-monday-december-14-2026"
+    "text": "Silver bounced about 2.7% to $43.07, more than gold, pulling the gold/silver ratio down to about 86 from 87.4 (SLV, AGQ, GDXJ driver).",
+    "source": "The Company Chronicle",
+    "url": "https://thecompanychronicle.com/story/gold-silver-rebound-after-sharp-fall-ppi-due-december-15-2026"
   },
   {
     "n": 3,
-    "text": "Stocks gave up an early rally: the S&P 500 fell 1.15% to 6,984.58 and the Nasdaq 1.18% as chipmakers, big tech and banks slid; QQQ closed 1.37% lower, TQQQ −4.05%, SQQQ +4.05% (QQQ, TQQQ, SQQQ driver).",
-    "source": "Yahoo Finance",
-    "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-212215163.html"
+    "text": "November producer prices fell 0.1% overall on cheaper gasoline, but core prices rose 0.4%, twice the 0.2% expected, which can firm up rate-hike bets (all tickers).",
+    "source": "Premarket Daily",
+    "url": "https://premarketdaily.com/2026/12/15/november-ppi-falls-0-1-as-gasoline-slides-but-core-producer-prices-rise-0-4/"
   },
   {
     "n": 4,
-    "text": "Oracle beat revenue and earnings estimates after the close and its shares rose about 3–4% after hours, though negative free cash flow drew attention (QQQ, TQQQ, SQQQ driver).",
-    "source": "Swingfolio",
-    "url": "https://swingfolio.com/daily/us/2026-12-14/afternoon"
+    "text": "Stock futures rose about 0.2–0.7% before the open as Oracle's earnings beat lifted tech after Monday's 1%+ drop (QQQ, TQQQ, SQQQ driver).",
+    "source": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/14/stock-market-today-live-updates.html"
   },
   {
     "n": 5,
-    "text": "The VIX rose about 5.8% to 24.61 (GDXU, AGQ, TQQQ, SQQQ driver).",
-    "source": "Yahoo Finance",
-    "url": "https://finance.yahoo.com/quote/%5EVIX/options/"
+    "text": "Treasury yields held roughly flat before the report, with the 10-year near 4.86% and the 2-year near 4.73% (QQQ, TQQQ, SLV, GDX driver).",
+    "source": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/15/treasury-yields-wholesale-inflation-data.html"
   },
   {
     "n": 6,
-    "text": "Treasury yields eased about 3 bp as money moved into bonds during the selloff, leaving the 10-year near 4.86% and the 2-year near 4.72% (QQQ, TQQQ, SLV driver).",
-    "source": "Tokenpost",
-    "url": "https://www.tokenpost.com/news/investing/75234"
+    "text": "The dollar index held near 105.96, close to a 21-month high, and USD/JPY was little changed near 161.8 ahead of Friday's BoJ decision.",
+    "source": "Yahoo Finance",
+    "url": "https://finance.yahoo.com/quote/DX-Y.NYB/"
   },
   {
     "n": 7,
-    "text": "The dollar index rose 0.38% to 105.91, near a 21-month high, and USD/JPY climbed to 161.80 ahead of Friday's BoJ decision.",
-    "source": "Longbridge",
-    "url": "https://longbridge.com/en/news/308711364"
-  },
-  {
-    "n": 8,
-    "text": "Brent settled flat at $84.78, near four-month lows, despite tanker fires in the Strait of Hormuz; NRGU slipped about 1.4% (NRGU driver).",
-    "source": "The Nation (Thailand)",
-    "url": "https://www.nationthailand.com/news/world/40074640"
+    "text": "Bitcoin slipped about 1.4% to around $45,800, after dipping below $45,000 overnight.",
+    "source": "Twelve Data",
+    "url": "https://twelvedata.com/markets/499377/crypto/coinbase-pro/btc-usd/historical-data"
   }
 ]
