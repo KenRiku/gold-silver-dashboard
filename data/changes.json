@@ -1,50 +1,50 @@
 [
   {
     "n": 1,
-    "text": "Gold rose about 1% to roughly $3,703 and silver about 2% to $42.65, holding their gains despite the hot core inflation reading; the gold/silver ratio eased to about 86.8 (GDX, GDXJ, SLV, AGQ driver).",
-    "source": "Kitco",
-    "url": "https://www.kitco.com/news/article/2026-12-15/gold-reclaims-3700-silver-gains-nearly-2-falling-oil-prices-offset"
+    "text": "Gold fell about 1.4% to roughly $3,651 and silver about 1.7% to $41.91 by 6 AM ET, giving back most of Tuesday's gains; the gold/silver ratio edged up to about 87.1 (GDX, GDXJ, GDXU, SLV, AGQ driver).",
+    "source": "Yahoo Finance",
+    "url": "https://finance.yahoo.com/markets/commodities/articles/gold-price-today-december-16-110925837.html"
   },
   {
     "n": 2,
-    "text": "Gold miners recovered part of Monday's drop: GDX rose about 0.9%, GDXJ about 1.0% and GDXU about 2.2%.",
-    "source": "Morningstar",
-    "url": "https://www.morningstar.com/etfs/arcx/gdxj/quote"
+    "text": "The dollar index rose about 0.5% to 106.35, above 106 for the first time since March 2025, as markets lean toward more Fed hikes (gold, silver driver).",
+    "source": "ChainCatcher",
+    "url": "https://chaincatcher.com/en/article/2313437"
   },
   {
     "n": 3,
-    "text": "The S&P 500 fell 1.3% to its lowest close since April and the Nasdaq 0.9%; QQQ lost 0.8%, TQQQ 2.5% and SQQQ gained 2.6%, as chipmakers fell even though Oracle jumped about 10%.",
-    "source": "Yahoo Finance",
-    "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-211621873.html"
+    "text": "Nasdaq 100 futures were up about 1.15% and S&P 500 futures about 0.6% before the open as chipmakers rebounded after Tuesday's selloff (QQQ, TQQQ, SQQQ driver).",
+    "source": "TipRanks",
+    "url": "https://www.tipranks.com/news/stock-market-today-dec-16-futures-rise-as-chip-stocks-rally-ahead-of-retail-sales"
   },
   {
     "n": 4,
-    "text": "The VIX fear gauge closed at 25.40, up 3.2%, its highest close in this stretch (QQQ, TQQQ, SQQQ, AGQ driver).",
-    "source": "Ad-hoc News",
-    "url": "https://www.ad-hoc-news.de/boerse/news/marktberichte/vix-closes-tuesday-at-25-40-up-3-21-prozent-on-market-pressure/70676076"
+    "text": "November retail sales were flat, matching forecasts, with lower gas prices dragging on the total (all tickers).",
+    "source": "StockAnalysis",
+    "url": "https://stockanalysis.com/news/us-retail-sales-november-2026/"
   },
   {
     "n": 5,
-    "text": "Treasury yields eased as investors moved into bonds during the stock selloff: the 2-year fell to about 4.69% and the 10-year to about 4.83%, even as markets priced roughly an 85% chance of a January Fed hike (all tickers).",
-    "source": "Longbridge",
-    "url": "https://longbridge.com/en/news/308842030"
+    "text": "Treasury yields held steady overnight: the 10-year near 4.84% and the 2-year near 4.69% (QQQ, TQQQ, GDX, SLV driver).",
+    "source": "TokenPost",
+    "url": "https://tokenpost.com/news/investing/76410"
   },
   {
     "n": 6,
-    "text": "Brent crude fell 1.9% to $83.17, a four-month low, on worries about slowing demand (NRGU driver).",
-    "source": "The Nation (Thailand)",
-    "url": "https://www.nationthailand.com/news/world/40074689"
+    "text": "Bitcoin slid about 2.9% to near $43,957, its overnight low near $43,350.",
+    "source": "Fortune",
+    "url": "https://fortune.com/article/price-of-bitcoin-12-16-2026/"
   },
   {
     "n": 7,
-    "text": "The dollar index touched a 21-month high of 106.11 early, then ended slightly lower near 105.8; USD/JPY edged up to about 162.",
-    "source": "Yahoo Finance",
-    "url": "https://finance.yahoo.com/quote/DX-Y.NYB/history/"
+    "text": "Brent crude edged up about 0.5% to $83.58 but stayed near four-month lows (NRGU, GDX driver).",
+    "source": "Kotak Neo",
+    "url": "https://kotakneo.com/news/commodities/brent-crude-oil-price-steadies-near-83-as-west-asia-supplies-recover-despite-tanker-attacks"
   },
   {
     "n": 8,
-    "text": "Bitcoin slid about 2.5% from Monday's US close to around $45,300, after dipping to about $43,655 during the day.",
-    "source": "Nasdaq",
-    "url": "https://www.nasdaq.com/articles/crypto-prices-today-dec-15-bitcoin-slides-toward-45000-sticky-inflation-fuels-rate-hike"
+    "text": "USD/JPY hovered around 161.7–162.0 as Japan warned of action near 162 ahead of Friday's expected BoJ hike; sources disagree on the exact level, so the dashboard leaves it blank (GDX, SLV, QQQ driver).",
+    "source": "FinScans",
+    "url": "https://finscans.com/news/2026/12/16/usdjpy-slips-to-16170-as-markets-brace-for-boj-rate-hike"
   }
 ]
