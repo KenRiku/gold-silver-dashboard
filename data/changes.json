@@ -1,44 +1,44 @@
 [
   {
     "n": 1,
-    "text": "Gold closed about 1.1% lower near $3,661 and silver 0.6% lower at $42.38 as the dollar firmed; the gold/silver ratio eased to about 86.4 (GDX, GDXJ, GDXU, SLV driver).",
-    "source": "StatMuse",
-    "url": "https://www.statmuse.com/money/ask/gold-price-chart-2026"
+    "text": "Gold rose about 0.4% to near $3,676 overnight after Wednesday's drop, as the dollar eased (GDX, GDXJ, GDXU driver).",
+    "source": "Yahoo Finance",
+    "url": "https://finance.yahoo.com/markets/commodities/articles/gold-price-today-december-17-110904457.html"
   },
   {
     "n": 2,
-    "text": "Gold miners slipped with the metal: GDX fell 0.9% to $75.78, GDXJ 1.1% and GDXU 2.7% (GDX, GDXJ, GDXU).",
-    "source": "Morningstar",
-    "url": "https://www.morningstar.com/etfs/arcx/gdx/quote"
+    "text": "Silver gained about 2% to $43.25, outpacing gold, so the gold/silver ratio fell to about 85 (SLV, AGQ, GDXJ driver).",
+    "source": "FXStreet",
+    "url": "https://www.fxstreet.com/news/silver-price-today-silver-rises-according-to-fxstreet-data-202612170931"
   },
   {
     "n": 3,
-    "text": "Stocks rebounded: the Nasdaq rose 1.5% and the S&P 500 1.2%, led by chipmakers; QQQ gained about 2%, TQQQ 5.9% and SQQQ fell about 6% (QQQ, TQQQ, SQQQ).",
-    "source": "Yahoo Finance",
-    "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-212030028.html"
+    "text": "The dollar index slipped about 0.3% to near 106.2 after Wednesday's 21-month high, ahead of expected ECB and Bank of England hikes (gold, silver driver).",
+    "source": "FXStreet",
+    "url": "https://www.fxstreet.com/news/united-states-dollar-index-corrects-to-near-10620-outlook-remains-firm-202612171135"
   },
   {
     "n": 4,
-    "text": "Brent crude jumped 3.6% to $86.18 after tanker attacks in the Gulf and a surprise drop in US crude stocks (NRGU, GDX driver).",
-    "source": "Yahoo Finance",
-    "url": "https://finance.yahoo.com/energy/articles/oil-prices-edge-higher-us-020410136.html"
+    "text": "Brent crude rose another 1.8% to about $87.75 after fresh tanker attacks in the Strait of Hormuz (NRGU, GDX, GDXJ driver).",
+    "source": "Sunday Guardian",
+    "url": "https://sundayguardianlive.com/world/brent-crude-oil-price-today-17-december-2026-brent-crude-nears-88-after-fresh-tanker-attacks-in-the-strait-of-hormuz-will-prices-cross-100-per-barrel-check-goldman-sachs-latest-forecast-337370"
   },
   {
     "n": 5,
-    "text": "The dollar index rose about 0.8% to 106.6, a 21-month high, and USD/JPY moved above 162 ahead of Friday's Bank of Japan decision (gold, silver, QQQ driver).",
-    "source": "Trading Economics",
-    "url": "https://tradingeconomics.com/dxy:cur"
+    "text": "The 10-year Treasury yield rose about 5 bp to 4.94% and the 2-year to about 4.75% (QQQ, TQQQ, GDX, SLV driver).",
+    "source": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/17/treasury-yields-bonds-fed.html"
   },
   {
     "n": 6,
-    "text": "The 10-year Treasury yield rose about 6 bp to 4.90% and the 2-year about 2 bp to 4.71% (QQQ, TQQQ, GDX, SLV driver).",
-    "source": "Portfolio Terminal",
-    "url": "https://portfolio-terminal.com/markets/stock-market-close/december-16-2026"
+    "text": "Stock futures pointed higher, with Nasdaq futures up about 1.9% as chipmakers kept rebounding ahead of Micron earnings tonight (QQQ, TQQQ, SQQQ).",
+    "source": "Longbridge",
+    "url": "https://longbridge.com/en/topics/45835062"
   },
   {
     "n": 7,
-    "text": "The VIX fell 6.4% to 23.77 as stocks rallied, moving back under 25 (GDXU, AGQ, TQQQ, SQQQ driver).",
-    "source": "Portfolio Terminal",
-    "url": "https://portfolio-terminal.com/markets/stock-market-close/december-16-2026"
+    "text": "USD/JPY held near 162.15 as the yen firmed slightly on intervention worries before Friday's Bank of Japan decision (QQQ, SLV, AGQ driver).",
+    "source": "FinScans",
+    "url": "https://finscans.com/news/2026/12/17/usdjpy-slips-to-16215-as-intervention-fears-mount-ahead-of"
   }
 ]
