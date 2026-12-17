@@ -1,50 +1,44 @@
 [
   {
     "n": 1,
-    "text": "Gold fell about 1.4% to roughly $3,651 and silver about 1.7% to $41.91 by 6 AM ET, giving back most of Tuesday's gains; the gold/silver ratio edged up to about 87.1 (GDX, GDXJ, GDXU, SLV, AGQ driver).",
-    "source": "Yahoo Finance",
-    "url": "https://finance.yahoo.com/markets/commodities/articles/gold-price-today-december-16-110925837.html"
+    "text": "Gold closed about 1.1% lower near $3,661 and silver 0.6% lower at $42.38 as the dollar firmed; the gold/silver ratio eased to about 86.4 (GDX, GDXJ, GDXU, SLV driver).",
+    "source": "StatMuse",
+    "url": "https://www.statmuse.com/money/ask/gold-price-chart-2026"
   },
   {
     "n": 2,
-    "text": "The dollar index rose about 0.5% to 106.35, above 106 for the first time since March 2025, as markets lean toward more Fed hikes (gold, silver driver).",
-    "source": "ChainCatcher",
-    "url": "https://chaincatcher.com/en/article/2313437"
+    "text": "Gold miners slipped with the metal: GDX fell 0.9% to $75.78, GDXJ 1.1% and GDXU 2.7% (GDX, GDXJ, GDXU).",
+    "source": "Morningstar",
+    "url": "https://www.morningstar.com/etfs/arcx/gdx/quote"
   },
   {
     "n": 3,
-    "text": "Nasdaq 100 futures were up about 1.15% and S&P 500 futures about 0.6% before the open as chipmakers rebounded after Tuesday's selloff (QQQ, TQQQ, SQQQ driver).",
-    "source": "TipRanks",
-    "url": "https://www.tipranks.com/news/stock-market-today-dec-16-futures-rise-as-chip-stocks-rally-ahead-of-retail-sales"
+    "text": "Stocks rebounded: the Nasdaq rose 1.5% and the S&P 500 1.2%, led by chipmakers; QQQ gained about 2%, TQQQ 5.9% and SQQQ fell about 6% (QQQ, TQQQ, SQQQ).",
+    "source": "Yahoo Finance",
+    "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-212030028.html"
   },
   {
     "n": 4,
-    "text": "November retail sales were flat, matching forecasts, with lower gas prices dragging on the total (all tickers).",
-    "source": "StockAnalysis",
-    "url": "https://stockanalysis.com/news/us-retail-sales-november-2026/"
+    "text": "Brent crude jumped 3.6% to $86.18 after tanker attacks in the Gulf and a surprise drop in US crude stocks (NRGU, GDX driver).",
+    "source": "Yahoo Finance",
+    "url": "https://finance.yahoo.com/energy/articles/oil-prices-edge-higher-us-020410136.html"
   },
   {
     "n": 5,
-    "text": "Treasury yields held steady overnight: the 10-year near 4.84% and the 2-year near 4.69% (QQQ, TQQQ, GDX, SLV driver).",
-    "source": "TokenPost",
-    "url": "https://tokenpost.com/news/investing/76410"
+    "text": "The dollar index rose about 0.8% to 106.6, a 21-month high, and USD/JPY moved above 162 ahead of Friday's Bank of Japan decision (gold, silver, QQQ driver).",
+    "source": "Trading Economics",
+    "url": "https://tradingeconomics.com/dxy:cur"
   },
   {
     "n": 6,
-    "text": "Bitcoin slid about 2.9% to near $43,957, its overnight low near $43,350.",
-    "source": "Fortune",
-    "url": "https://fortune.com/article/price-of-bitcoin-12-16-2026/"
+    "text": "The 10-year Treasury yield rose about 6 bp to 4.90% and the 2-year about 2 bp to 4.71% (QQQ, TQQQ, GDX, SLV driver).",
+    "source": "Portfolio Terminal",
+    "url": "https://portfolio-terminal.com/markets/stock-market-close/december-16-2026"
   },
   {
     "n": 7,
-    "text": "Brent crude edged up about 0.5% to $83.58 but stayed near four-month lows (NRGU, GDX driver).",
-    "source": "Kotak Neo",
-    "url": "https://kotakneo.com/news/commodities/brent-crude-oil-price-steadies-near-83-as-west-asia-supplies-recover-despite-tanker-attacks"
-  },
-  {
-    "n": 8,
-    "text": "USD/JPY hovered around 161.7–162.0 as Japan warned of action near 162 ahead of Friday's expected BoJ hike; sources disagree on the exact level, so the dashboard leaves it blank (GDX, SLV, QQQ driver).",
-    "source": "FinScans",
-    "url": "https://finscans.com/news/2026/12/16/usdjpy-slips-to-16170-as-markets-brace-for-boj-rate-hike"
+    "text": "The VIX fell 6.4% to 23.77 as stocks rallied, moving back under 25 (GDXU, AGQ, TQQQ, SQQQ driver).",
+    "source": "Portfolio Terminal",
+    "url": "https://portfolio-terminal.com/markets/stock-market-close/december-16-2026"
   }
 ]
