@@ -1,44 +1,50 @@
 [
   {
     "n": 1,
-    "text": "The Nasdaq jumped about 4.1% and the S&P 500 about 3.2%, led by Nvidia (+11.75%) and other chipmakers; QQQ rose 4.45%, TQQQ about 13% and SQQQ fell about 13%.",
+    "text": "Gold fell about 1% to near $3,652 by 6 AM ET, giving back most of Thursday's gain (GDX, GDXJ, GDXU driver).",
     "source": "Yahoo Finance",
-    "url": "https://finance.yahoo.com/markets/stocks/articles/major-us-stock-indexes-fared-214033744.html"
+    "url": "https://finance.yahoo.com/markets/commodities/articles/gold-price-today-december-18-110926001.html"
   },
   {
     "n": 2,
-    "text": "The VIX fear gauge fell about 14% to 20.38 as stocks rallied (TQQQ, SQQQ, GDXU, AGQ driver).",
-    "source": "Ad-Hoc-News",
-    "url": "https://www.ad-hoc-news.de/boerse/news/marktberichte/vix-closes-thursday-14-26-prozent-lower-at-20-38-amid-tech-buying/70683973"
+    "text": "Silver dropped about 1.5% to $42.61, nudging the gold/silver ratio back up to about 85.7 (SLV, AGQ driver).",
+    "source": "Yahoo Finance",
+    "url": "https://finance.yahoo.com/markets/commodities/articles/silver-price-today-silver-falls-110921236.html"
   },
   {
     "n": 3,
-    "text": "Gold rose about 1.3% to near $3,707 from a two-week low as the dollar weakened; GDX gained about 2% and GDXJ about 2.7%.",
-    "source": "Nation Thailand",
-    "url": "https://www.nationthailand.com/business/trading-investment/40074765"
+    "text": "The Bank of Japan raised its rate to 1.5%, the highest since 1995, by a 7–2 vote; the yen firmed only briefly and the dollar stayed near 161 yen (QQQ, SLV, AGQ driver).",
+    "source": "FXStreet",
+    "url": "https://www.fxstreet.com/news/japanese-yen-faces-pressure-against-us-dollar-as-boj-raises-rates-by-25-bps-to-15-202612180300"
   },
   {
     "n": 4,
-    "text": "Silver closed about 2% higher at $43.26 and SLV rose 2.7%, nudging the gold/silver ratio down to about 85.7 (SLV, AGQ driver).",
-    "source": "StatMuse",
-    "url": "https://www.statmuse.com/money/ask/silver-price-per-ounce-2026-chart"
+    "text": "Nasdaq-100 futures were down about 0.5% and S&P 500 futures about 0.2% before the open as Micron fell around 5–6% on a weaker outlook despite beating estimates (QQQ, TQQQ, SQQQ driver).",
+    "source": "TipRanks",
+    "url": "https://www.tipranks.com/news/stock-market-today-dec-18-micron-mu-slides-despite-q1-earnings-beat-weighing-on-futures-after-tech-rally"
   },
   {
     "n": 5,
-    "text": "Brent crude settled up about 4% at $89.66 after more tanker attacks in the Middle East (NRGU, GDX, GDXJ driver).",
-    "source": "Euronext (Reuters)",
-    "url": "https://live.euronext.com/en/financial-news/oil-prices-settle-4-middle-east-tanker-attacks-fan-supply-concerns"
+    "text": "Brent crude eased about 0.4% to $89.30 after Thursday's 4% jump, still up more than 5% on the week (NRGU, GDX, GDXJ driver).",
+    "source": "Databoks (Katadata)",
+    "url": "https://databoks.katadata.co.id/en/market/statistics/20d82160e8400e7/global-oil-price-drops-to-us-8930-per-barrel-friday-18-december-2026"
   },
   {
     "n": 6,
-    "text": "Treasury yields rose for a second day: the 10-year to about 4.98% and the 2-year to about 4.80% (QQQ, TQQQ, GDX, SLV driver).",
-    "source": "Longbridge",
-    "url": "https://longbridge.com/en/news/309095356"
+    "text": "The dollar index slipped about 0.2% to near 105.8, a second day of easing from Wednesday's 21-month high.",
+    "source": "FXStreet",
+    "url": "https://www.fxstreet.com/news/us-dollar-index-price-forecast-dxy-flirts-with-382-fibo-support-near-10580-202612180708"
   },
   {
     "n": 7,
-    "text": "The Bank of Japan raised its rate to 1.5% overnight as expected; the yen had its biggest gain in a month on Thursday and USD/JPY traded near 161 afterward (QQQ, SLV, AGQ driver).",
-    "source": "FXStreet",
-    "url": "https://www.fxstreet.com/news/bank-of-japan-set-to-raise-interest-rates-to-a-31-year-high-as-focus-shifts-to-2027-202612172200"
+    "text": "The 10-year Treasury yield held near 4.97%, little changed after two days of gains (QQQ, TQQQ, GDX driver).",
+    "source": "Pomegra",
+    "url": "https://pomegra.io/news/10-year-treasury-yield-at-497-as-rate-hike-bets-build"
+  },
+  {
+    "n": 8,
+    "text": "Bitcoin traded near $44,400, about $1,200 below Thursday morning, with crypto sentiment at extreme fear.",
+    "source": "Fortune",
+    "url": "https://fortune.com/article/price-of-bitcoin-12-18-2026/"
   }
 ]

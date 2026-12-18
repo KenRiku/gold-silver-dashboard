@@ -1,47 +1,47 @@
 {
-  "asOf": "2026-12-17T16:00:00-05:00",
+  "asOf": "2026-12-18T06:30:00-05:00",
   "readings": [
     {
       "key": "gold",
       "group": "Metals",
       "label": "Gold (spot)",
-      "value": 3706.7,
-      "chg_pct": 1.3,
+      "value": 3652.12,
+      "chg_pct": -1.04,
       "chg_bp": null,
-      "chg_1m_pct": -3.7,
-      "shown": "$3,707",
-      "change_shown": "+1.3%",
-      "note": "Thursday New York spot, up about 1.3% from a two-week low as the dollar eased; Trading Economics had $3,708.27 (+1.41%). 1-month change vs the $3,849.21 close on Nov 17 (MetalCharts)",
-      "source": "Nation Thailand",
-      "url": "https://www.nationthailand.com/business/trading-investment/40074765"
+      "chg_1m_pct": -5.1,
+      "shown": "$3,652",
+      "change_shown": "−1.0%",
+      "note": "Spot at 6:00 AM ET Friday, down $38.42 from Yahoo's prior close of $3,690.54, giving back most of Thursday's bounce after the Bank of Japan hike; other early quotes ran $3,649–3,702 depending on the time. 1-month change vs the $3,849.21 close on Nov 17 (MetalCharts)",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/commodities/articles/gold-price-today-december-18-110926001.html"
     },
     {
       "key": "silver",
       "group": "Metals",
       "label": "Silver (spot)",
-      "value": 43.26,
-      "chg_pct": 2.08,
+      "value": 42.61,
+      "chg_pct": -1.52,
       "chg_bp": null,
       "chg_1m_pct": null,
-      "shown": "$43.26",
-      "change_shown": "+2.1%",
-      "note": "Thursday daily close, up from Wednesday's $42.38; Kitco showed $43.31 late in the day",
-      "source": "StatMuse",
-      "url": "https://www.statmuse.com/money/ask/silver-price-per-ounce-2026-chart"
+      "shown": "$42.61",
+      "change_shown": "−1.5%",
+      "note": "Spot at 6:00 AM ET Friday, down $0.66 from the prior close of $43.27; Fortune showed the same $42.61 at 6:30 AM ET",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/commodities/articles/silver-price-today-silver-falls-110921236.html"
     },
     {
       "key": "gs_ratio",
       "group": "Metals",
       "label": "Gold/silver ratio",
       "value": 85.7,
-      "chg_pct": -0.81,
+      "chg_pct": 0.49,
       "chg_bp": null,
       "chg_1m_pct": null,
       "shown": "85.7",
-      "change_shown": "−0.8%",
-      "note": "Worked out from Thursday's gold ($3,706.70, Nation Thailand) and silver ($43.26) closes; down from 86.4 as silver outpaced gold, still above 80",
-      "source": "StatMuse",
-      "url": "https://www.statmuse.com/money/ask/silver-price-per-ounce-2026-chart"
+      "change_shown": "+0.5%",
+      "note": "Worked out from Yahoo's 6:00 AM ET gold ($3,652.12) and silver ($42.61) prices, vs 85.3 on the same source's prior closes; still above 80",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/commodities/articles/silver-price-today-silver-falls-110921236.html"
     },
     {
       "key": "gdx",
@@ -53,7 +53,7 @@
       "chg_1m_pct": null,
       "shown": "$77.26",
       "change_shown": "+1.95%",
-      "note": "Thursday 4:00 PM ET close, up $1.48 from $75.78; StockAnalysis shows the same close",
+      "note": "Latest available: thursday 4:00 PM ET close, up $1.48 from $75.78; StockAnalysis shows the same close. No pre-market trade checked",
       "source": "Morningstar",
       "url": "https://www.morningstar.com/etfs/arcx/gdx/quote"
     },
@@ -67,7 +67,7 @@
       "chg_1m_pct": null,
       "shown": "$93.84",
       "change_shown": "+2.7%",
-      "note": "Thursday 4:00 PM ET close, up $2.49",
+      "note": "Latest available: thursday 4:00 PM ET close, up $2.49. No pre-market trade checked",
       "source": "ETF.com",
       "url": "https://www.etf.com/GDXJ"
     },
@@ -81,7 +81,7 @@
       "chg_1m_pct": null,
       "shown": "—",
       "change_shown": "—",
-      "note": "No confirmed Thursday close found; the newest dated pages still showed Wednesday's $50.70 close, and an after-hours $52.91 quote could not be matched to the 4 PM close",
+      "note": "No confirmed Thursday close found; dated pages still showed $50.70, which one site labels Dec 16 and another Dec 17, and only intraday Thursday quotes ($51.87–52.76) turned up",
       "source": "",
       "url": ""
     },
@@ -95,7 +95,7 @@
       "chg_1m_pct": null,
       "shown": "$39.29",
       "change_shown": "+2.7%",
-      "note": "Thursday closing price from the fund issuer, up from $38.25; Morningstar shows the same",
+      "note": "Latest available: thursday closing price from the fund issuer, up from $38.25; Morningstar shows the same. No pre-market trade checked",
       "source": "iShares",
       "url": "https://www.ishares.com/us/products/239855/ishares-silver-trust"
     },
@@ -109,7 +109,7 @@
       "chg_1m_pct": null,
       "shown": "—",
       "change_shown": "—",
-      "note": "No Thursday close found; the newest dated quote found was from Dec 16",
+      "note": "No Thursday close found; the newest dated quote found was from Dec 15 ($31.99 intraday)",
       "source": "",
       "url": ""
     },
@@ -123,7 +123,7 @@
       "chg_1m_pct": null,
       "shown": "$667.39",
       "change_shown": "+4.45%",
-      "note": "Thursday close, up $28.45 as Nvidia and other chipmakers jumped; Market Chameleon shows the same close",
+      "note": "Latest available: thursday close, up $28.45 as Nvidia and other chipmakers jumped; Market Chameleon shows the same close. No pre-market trade checked; Nasdaq-100 futures were down about 0.5% at 6:28 AM ET after Micron's guidance",
       "source": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/QQQ/"
     },
@@ -137,7 +137,7 @@
       "chg_1m_pct": null,
       "shown": "$51.51",
       "change_shown": "+13.3%",
-      "note": "Thursday close (delayed), up from $45.45, in line with three times QQQ's gain; afternoon quotes elsewhere were $51.23–51.29",
+      "note": "Latest available: thursday close (delayed), up from $45.45, in line with three times QQQ's gain; afternoon quotes elsewhere were $51.23–51.29. No pre-market trade checked",
       "source": "Morningstar",
       "url": "https://www.morningstar.com/etfs/xnas/tqqq/quote"
     },
@@ -151,7 +151,7 @@
       "chg_1m_pct": null,
       "shown": "$41.35",
       "change_shown": "−13.2%",
-      "note": "Thursday 4:00 PM ET close, down $6.31 from an official Wednesday close of $47.66 (our Wednesday row had $47.52 from a pre-close quote); Fidelity shows the same close",
+      "note": "Latest available: thursday 4:00 PM ET close, down $6.31 from an official Wednesday close of $47.66 (our Wednesday row had $47.52 from a pre-close quote); Fidelity shows the same close. No pre-market trade checked",
       "source": "moomoo",
       "url": "https://www.moomoo.com/etfs/SQQQ-US"
     },
@@ -165,7 +165,7 @@
       "chg_1m_pct": null,
       "shown": "—",
       "change_shown": "—",
-      "note": "No Thursday close found; the only page dated Dec 17 repeated the Dec 14 price ($37.69), so it looks stale",
+      "note": "No Thursday close found; the only price found is from Dec 14 ($37.69), so it would be stale",
       "source": "",
       "url": ""
     },
@@ -173,15 +173,15 @@
       "key": "us10y",
       "group": "Rates",
       "label": "US 10Y yield",
-      "value": 4.977,
+      "value": 4.974,
       "chg_pct": null,
-      "chg_bp": 7,
+      "chg_bp": 0,
       "chg_1m_pct": null,
-      "shown": "4.98%",
-      "change_shown": "+7 bp",
-      "note": "New York close, up 7.4 bp for a second daily rise as stocks and oil climbed; Trading Economics shows 4.98%. FRED could not be reached from this run",
-      "source": "Longbridge",
-      "url": "https://longbridge.com/en/news/309095356"
+      "shown": "4.97%",
+      "change_shown": "0 bp",
+      "note": "Friday morning, little changed from Thursday's 4.977% New York close and within 3 bp of 5%. FRED could not be reached from this run",
+      "source": "Pomegra",
+      "url": "https://pomegra.io/news/10-year-treasury-yield-at-497-as-rate-hike-bets-build"
     },
     {
       "key": "us2y",
@@ -189,11 +189,11 @@
       "label": "US 2Y yield",
       "value": 4.796,
       "chg_pct": null,
-      "chg_bp": 9,
+      "chg_bp": null,
       "chg_1m_pct": null,
       "shown": "4.80%",
-      "change_shown": "+9 bp",
-      "note": "New York close, up 8.5 bp; Trading Economics shows 4.81%. FRED could not be reached from this run",
+      "change_shown": "—",
+      "note": "Thursday's New York close (it rose 8.5 bp that day); no fresher Friday figure found and FRED could not be reached from this run, so no overnight change is shown",
       "source": "Longbridge",
       "url": "https://longbridge.com/en/news/309095356"
     },
@@ -207,7 +207,7 @@
       "chg_1m_pct": null,
       "shown": "—",
       "change_shown": "—",
-      "note": "No confirmed New York close; Thursday reports ranged from 161.05 to 161.55 (yen's biggest gain in a month ahead of the Bank of Japan), which is more than a rounding gap. The BoJ then raised rates to 1.5% overnight and the pair traded near 161 in Asia",
+      "note": "No reliable figure: Friday-morning reports after the Bank of Japan raised rates to 1.5% ranged from 160.90 to 161.40, and there is no confirmed Thursday New York close to measure the change against",
       "source": "",
       "url": ""
     },
@@ -215,15 +215,15 @@
       "key": "dxy",
       "group": "FX",
       "label": "Dollar index (DXY)",
-      "value": 106.04,
-      "chg_pct": -0.51,
+      "value": 105.83,
+      "chg_pct": -0.2,
       "chg_bp": null,
       "chg_1m_pct": null,
-      "shown": "106.04",
-      "change_shown": "−0.5%",
-      "note": "Thursday, retreating from Wednesday's 21-month high as stocks rallied; Trading Economics had 106.03 (−0.55%)",
-      "source": "Babypips",
-      "url": "https://www.babypips.com/news/daily-financial-forex-market-recap-2026-12-17"
+      "shown": "105.83",
+      "change_shown": "−0.2%",
+      "note": "European morning, down about 0.2% for a second daily drop and testing support near 105.84; FinScans had 105.90 in Asian trading",
+      "source": "FXStreet",
+      "url": "https://www.fxstreet.com/news/us-dollar-index-price-forecast-dxy-flirts-with-382-fibo-support-near-10580-202612180708"
     },
     {
       "key": "vix",
@@ -235,7 +235,7 @@
       "chg_1m_pct": null,
       "shown": "20.4",
       "change_shown": "−14.3%",
-      "note": "Thursday close, down 3.39 from 23.77 as tech stocks surged; MarketWatch shows the same close",
+      "note": "Latest available: Thursday close, down 3.39 from 23.77 as tech stocks surged; it updates after the 6:30 AM PT open",
       "source": "Ad-Hoc-News",
       "url": "https://www.ad-hoc-news.de/boerse/news/marktberichte/vix-closes-thursday-14-26-prozent-lower-at-20-38-amid-tech-buying/70683973"
     },
@@ -243,29 +243,29 @@
       "key": "btc",
       "group": "Risk",
       "label": "Bitcoin",
-      "value": null,
+      "value": 44442,
       "chg_pct": null,
       "chg_bp": null,
       "chg_1m_pct": null,
-      "shown": "—",
+      "shown": "$44,442",
       "change_shown": "—",
-      "note": "No price at the 4 PM ET close found; Thursday quotes ranged from about $44,100 to $45,800 across sources",
-      "source": "",
-      "url": ""
+      "note": "6:30 AM ET Friday, down $1,193 from Thursday morning; no price at Thursday's 4 PM ET close was found, so no change vs the US close is shown. Other morning quotes $44,220–44,822",
+      "source": "Fortune",
+      "url": "https://fortune.com/article/price-of-bitcoin-12-18-2026/"
     },
     {
       "key": "brent",
       "group": "Energy",
       "label": "Brent crude",
-      "value": 89.66,
-      "chg_pct": 4.04,
+      "value": 89.3,
+      "chg_pct": -0.4,
       "chg_bp": null,
       "chg_1m_pct": null,
-      "shown": "$89.66",
-      "change_shown": "+4.0%",
-      "note": "Thursday futures settlement, up $3.48 (Reuters) after more tanker attacks in the Middle East. FRED could not be reached from this run",
-      "source": "Euronext (Reuters)",
-      "url": "https://live.euronext.com/en/financial-news/oil-prices-settle-4-middle-east-tanker-attacks-fan-supply-concerns"
+      "shown": "$89.30",
+      "change_shown": "−0.4%",
+      "note": "Friday morning, down from Thursday's $89.66 settlement but still up more than 5% on the week after tanker attacks; Report.az had $89.41. FRED could not be reached from this run",
+      "source": "Databoks (Katadata)",
+      "url": "https://databoks.katadata.co.id/en/market/statistics/20d82160e8400e7/global-oil-price-drops-to-us-8930-per-barrel-friday-18-december-2026"
     },
     {
       "key": "nasdaq",
@@ -277,7 +277,7 @@
       "chg_1m_pct": null,
       "shown": "24,420",
       "change_shown": "+4.1%",
-      "note": "Thursday close, up 971.68 points led by Nvidia (+11.75%) and other chipmakers",
+      "note": "Latest available: Thursday close, up 971.68 points led by Nvidia; Nasdaq-100 futures were down about 0.5% at 6:28 AM ET Friday after Micron's results",
       "source": "Yahoo Finance",
       "url": "https://finance.yahoo.com/markets/stocks/articles/major-us-stock-indexes-fared-214033744.html"
     },
@@ -291,7 +291,7 @@
       "chg_1m_pct": null,
       "shown": "7,197",
       "change_shown": "+3.2%",
-      "note": "Thursday close, up 222.52 points, its biggest one-day gain since Nov 23",
+      "note": "Latest available: Thursday close, up 222.52 points; S&P 500 futures were down about 0.2% at 6:28 AM ET Friday",
       "source": "Yahoo Finance",
       "url": "https://finance.yahoo.com/markets/stocks/articles/major-us-stock-indexes-fared-214033744.html"
     }
