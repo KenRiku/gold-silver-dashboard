@@ -1,19 +1,5 @@
 [
   {
-    "date": "2026-12-17",
-    "when": "Thu Dec 17, after the close",
-    "event": "Micron earnings",
-    "why": "A big chipmaker; its outlook can move the Nasdaq and the leveraged tech funds",
-    "url": "https://www.heygotrade.com/en/news/weekly-economic-outlook-2026-12-14/"
-  },
-  {
-    "date": "2026-12-18",
-    "when": "Fri Dec 18 (Tokyo), overnight Thu Dec 17 PT",
-    "event": "Bank of Japan rate decision",
-    "why": "A hike is widely expected; with USD/JPY near 162, a surprise either way can move the yen sharply, which matters for gold and leveraged tech",
-    "url": "https://www.litefinance.org/blog/analysts-opinions/weekly-economic-calendar-for-14122026-20122026/"
-  },
-  {
     "date": "2026-12-18",
     "when": "Fri Dec 18, US trading day",
     "event": "Quarterly options expiry (triple witching)",
