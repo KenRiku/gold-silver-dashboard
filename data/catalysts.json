@@ -1,37 +1,30 @@
 [
   {
-    "date": "2026-12-18",
-    "when": "Fri Dec 18, US trading day",
-    "event": "Quarterly options expiry (triple witching)",
-    "why": "Large option and futures expiries can add volume and swings in QQQ, TQQQ, SQQQ and the leveraged funds",
-    "url": "https://www.schaeffersresearch.com/content/news/2026/12/10/the-week-ahead-inflation-data-final-triple-witching-of-2026"
-  },
-  {
-    "date": "2026-12-18",
-    "when": "Fri Dec 18, 7:00 AM PT",
-    "event": "University of Michigan consumer sentiment (final December)",
-    "why": "A weak reading can feed growth worries, moving yields, the dollar and tech stocks",
-    "url": "https://www.kiplinger.com/investing/economy/this-weeks-economic-calendar"
-  },
-  {
-    "date": "2026-12-18",
-    "when": "Fri Dec 18, 12:30 PM PT",
-    "event": "CFTC positioning report (weekly)",
-    "why": "Shows whether speculators added to or cut gold and silver bets after this week's selloff",
-    "url": "https://www.cftc.gov/MarketReports/CommitmentsofTraders/index.htm"
+    "date": "2026-12-22",
+    "when": "Tue Dec 22, 7:00 AM PT",
+    "event": "Conference Board consumer confidence (December)",
+    "why": "A weak reading can add to growth worries, moving yields, the dollar and tech stocks",
+    "url": "https://www.schaeffersresearch.com/content/news/2026/12/17/the-week-ahead-inflation-gdp-data-close-out-christmas-week"
   },
   {
     "date": "2026-12-23",
     "when": "Wed Dec 23, 5:30 AM PT",
-    "event": "US PCE inflation (November) and Q3 GDP (third estimate)",
+    "event": "US PCE inflation (November), Q3 GDP (third estimate) and durable goods",
     "why": "The Fed's preferred inflation gauge; a surprise can shift hike expectations, moving yields, the dollar, gold and tech",
-    "url": "https://www.marketsunpacked.com/2026/11/december-2026-economic-calendar-dates.html"
+    "url": "https://www.schaeffersresearch.com/content/news/2026/12/17/the-week-ahead-inflation-gdp-data-close-out-christmas-week"
   },
   {
     "date": "2026-12-24",
     "when": "Thu Dec 24, stocks close 10 AM PT",
     "event": "Christmas Eve early close (weekly jobless claims at 5:30 AM PT)",
-    "why": "Thin holiday trading can exaggerate moves in the leveraged funds; markets are closed Friday Dec 25",
-    "url": "https://www.thetrading.tools/economic-calendar"
+    "why": "Thin holiday trading can exaggerate moves in the leveraged funds; US markets are closed Friday Dec 25",
+    "url": "https://features.financialjuice.com/2026/12/18/week-ahead-economic-indicators-21st-25th-december-us"
+  },
+  {
+    "date": "2026-12-24",
+    "when": "Thu Dec 24, afternoon PT (Fri morning in Tokyo)",
+    "event": "Tokyo consumer prices (December)",
+    "why": "Japanese inflation feeds expectations for further Bank of Japan hikes, which can move the yen and, through it, QQQ, SLV and AGQ",
+    "url": "https://www.newsquawk.com/headlines/week-in-focus--21st-24th-december-2026-highlights-include-us-pce-chinese-lpr-tokyo-cpi-minutes-from-rba-and-boc"
   }
 ]
