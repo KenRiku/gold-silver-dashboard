@@ -1,50 +1,38 @@
 [
   {
     "n": 1,
-    "text": "Gold fell about 1.1% to $3,618 by Monday's US close, near a three-week low, as the 10-year yield moved back above 5% (GDX, GDXJ, GDXU driver).",
-    "source": "Kitco",
-    "url": "https://www.kitco.com/news/article/2026-12-21/gold-falls-toward-3600-silver-loses-nearly-2-treasury-yields-breach-5-wall"
+    "text": "Gold slipped below $3,600 overnight, about 0.6% under Monday's US close and near a three-week low, as the 10-year yield held above 5% (GDX, GDXJ, GDXU driver).",
+    "source": "Financefeeds",
+    "url": "https://financefeeds.com/gold-price-today-3596-tuesday-below-3600-as-10-year-yield-tops-5-percent-before-pce-bull-3745-bear-3515/"
   },
   {
     "n": 2,
-    "text": "Silver dropped about 2% to $41.92, nearly twice gold's fall, lifting the gold/silver ratio to about 86; SLV closed at $37.90, down 1.6% (SLV, AGQ driver).",
-    "source": "Kitco",
-    "url": "https://www.kitco.com/news/article/2026-12-21/gold-falls-toward-3600-silver-loses-nearly-2-treasury-yields-breach-5-wall"
+    "text": "Silver eased about 1% to roughly $41.47, and the gold/silver ratio edged up to about 86.7 (SLV, AGQ driver).",
+    "source": "FXStreet",
+    "url": "https://www.fxstreet.com/news/silver-price-today-silver-falls-according-to-fxstreet-data-202612220930"
   },
   {
     "n": 3,
-    "text": "The 10-year Treasury yield closed at about 5.01% and the 2-year at about 4.85%, both up 3–4 bp, ahead of Wednesday's PCE report (QQQ, TQQQ, GDX driver).",
-    "source": "Quartz",
-    "url": "https://qz.com/how-the-10-year-treasury-yield-rose-from-4-15-to-back-above-5"
+    "text": "Nasdaq 100 futures fell about 1% after the House passed a chip export-control bill; Nvidia was down about 5% before the open (QQQ, TQQQ, SQQQ driver).",
+    "source": "Reuters via Yahoo Finance",
+    "url": "https://finance.yahoo.com/technology/ai/articles/p-500-nasdaq-futures-slip-101249536.html"
   },
   {
     "n": 4,
-    "text": "GDX closed at $76.47 on its ex-dividend day, little changed once the $0.81 payout is set aside, while GDXJ edged up 0.2% to $93.34 despite gold's drop (GDX, GDXJ).",
-    "source": "Fidelity",
-    "url": "https://digital.fidelity.com/prgw/digital/research/quote/dashboard/summary?symbol=GDX"
+    "text": "The 10-year Treasury yield hovered just above 5% early Tuesday after its first close above that level since early December (QQQ, TQQQ, GDX driver).",
+    "source": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/21/treasury-yields-holiday-shortened-week.html"
   },
   {
     "n": 5,
-    "text": "The S&P 500 rose 0.7% to 7,349 and the Nasdaq 0.5% to 25,017 for a fourth straight gain, while the VIX slipped to 17.0 (QQQ, TQQQ, SQQQ driver).",
-    "source": "Stockmarketwatch",
-    "url": "https://stockmarketwatch.com/digest/2026-12-21"
+    "text": "Traders are focused on Wednesday's core PCE inflation report, which could shift expectations for a January Fed rate hike (all tickers).",
+    "source": "FX Leaders",
+    "url": "https://www.fxleaders.com/news/2026/12/22/gold-price-forecast-xauusd-treasury-yields-pce-inflation/"
   },
   {
     "n": 6,
-    "text": "Brent settled up 0.7% at $90.61 as tanker attacks kept supply worries alive (NRGU, GDX, GDXJ driver).",
-    "source": "Rigzone (Bloomberg)",
-    "url": "https://rigzone.com/news/wire/oil_extends_gains_as_supply_risks_mount-21-dec-2026-185368-article"
-  },
-  {
-    "n": 7,
-    "text": "The dollar index eased about 0.2% to 106.2, while the dollar held near 161.7 yen even as the Bank of Japan's rate hike took effect (SLV, AGQ, QQQ driver).",
-    "source": "Babypips",
-    "url": "https://www.babypips.com/news/daily-financial-forex-market-recap-2026-12-21"
-  },
-  {
-    "n": 8,
-    "text": "Bitcoin slid to about $44,760, down roughly 4% over 24 hours.",
-    "source": "MetaMask",
-    "url": "https://metamask.com/price/bitcoin"
+    "text": "Brent was flat near $90.60 as shipping attacks kept supply worries alive while higher Saudi exports offset them (NRGU, GDX, GDXJ driver).",
+    "source": "HDFC Sky",
+    "url": "https://hdfcsky.com/news/brent-crude-oil-price-today-december-22-2026-brent-flatlines-at-90-6-wti-edges-down-0-1percent-to-81-6"
   }
 ]
