@@ -1,12 +1,5 @@
 [
   {
-    "date": "2026-12-22",
-    "when": "Tue Dec 22, 7:00 AM PT",
-    "event": "Conference Board consumer confidence (December)",
-    "why": "A weak reading can add to growth worries, moving yields, the dollar and tech stocks",
-    "url": "https://www.schaeffersresearch.com/content/news/2026/12/17/the-week-ahead-inflation-gdp-data-close-out-christmas-week"
-  },
-  {
     "date": "2026-12-23",
     "when": "Wed Dec 23, 5:30 AM PT",
     "event": "US PCE inflation (November), Q3 GDP (third estimate) and durable goods",
@@ -26,6 +19,13 @@
     "event": "Tokyo consumer prices (December)",
     "why": "Japanese inflation feeds expectations for further Bank of Japan hikes, which can move the yen and, through it, QQQ, SLV and AGQ",
     "url": "https://www.newsquawk.com/headlines/week-in-focus--21st-24th-december-2026-highlights-include-us-pce-chinese-lpr-tokyo-cpi-minutes-from-rba-and-boc"
+  },
+  {
+    "date": "2026-12-28",
+    "when": "Mon Dec 28, 12:30 PM PT",
+    "event": "CFTC Commitments of Traders report (delayed by the Christmas holiday)",
+    "why": "Shows how speculators are positioned in gold, silver, oil and Nasdaq futures; crowded positions can unwind fast",
+    "url": "https://cftc.gov/MarketReports/CommitmentsofTraders/ReleaseSchedule/index.htm"
   },
   {
     "date": "2026-12-30",

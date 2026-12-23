@@ -1,38 +1,44 @@
 [
   {
     "n": 1,
-    "text": "Gold slipped below $3,600 overnight, about 0.6% under Monday's US close and near a three-week low, as the 10-year yield held above 5% (GDX, GDXJ, GDXU driver).",
-    "source": "Financefeeds",
-    "url": "https://financefeeds.com/gold-price-today-3596-tuesday-below-3600-as-10-year-yield-tops-5-percent-before-pce-bull-3745-bear-3515/"
+    "text": "Brent crude settled up 3.6% at $93.90 after reports of more tanker attacks near the Strait of Hormuz, about 13% higher over five sessions (NRGU driver; also raises miners' fuel costs for GDX, GDXJ, GDXU).",
+    "source": "Oil & Gas Middle East",
+    "url": "https://www.oilandgasmiddleeast.com/news/brent-crude-93-90-tanker-attacks"
   },
   {
     "n": 2,
-    "text": "Silver eased about 1% to roughly $41.47, and the gold/silver ratio edged up to about 86.7 (SLV, AGQ driver).",
-    "source": "FXStreet",
-    "url": "https://www.fxstreet.com/news/silver-price-today-silver-falls-according-to-fxstreet-data-202612220930"
+    "text": "The Nasdaq fell 1.1% and the S&P 500 0.4%, ending a four-day rally, after Congress sent a chip export-control bill to the President and Nvidia's credit rating was cut (QQQ, TQQQ, SQQQ driver).",
+    "source": "CEO Economy",
+    "url": "https://ceoeconomy.com/article/nyse-market-close-2026-12-22"
   },
   {
     "n": 3,
-    "text": "Nasdaq 100 futures fell about 1% after the House passed a chip export-control bill; Nvidia was down about 5% before the open (QQQ, TQQQ, SQQQ driver).",
-    "source": "Reuters via Yahoo Finance",
-    "url": "https://finance.yahoo.com/technology/ai/articles/p-500-nasdaq-futures-slip-101249536.html"
+    "text": "Gold fell for a third session to about $3,599 at the New York close, down 0.5%, as traders waited for Wednesday's PCE report (GDX, GDXJ, GDXU driver).",
+    "source": "Kitco",
+    "url": "https://www.kitco.com/news/article/2026-12-22/gold-and-silver-prices-decline-third-straight-session-investors-brace-key"
   },
   {
     "n": 4,
-    "text": "The 10-year Treasury yield hovered just above 5% early Tuesday after its first close above that level since early December (QQQ, TQQQ, GDX driver).",
-    "source": "CNBC",
-    "url": "https://www.cnbc.com/2026/12/21/treasury-yields-holiday-shortened-week.html"
+    "text": "Silver dropped 1.1% to about $41.46, and the gold/silver ratio rose to about 86.8 (SLV, AGQ driver).",
+    "source": "Kitco",
+    "url": "https://www.kitco.com/charts/silver"
   },
   {
     "n": 5,
-    "text": "Traders are focused on Wednesday's core PCE inflation report, which could shift expectations for a January Fed rate hike (all tickers).",
-    "source": "FX Leaders",
-    "url": "https://www.fxleaders.com/news/2026/12/22/gold-price-forecast-xauusd-treasury-yields-pce-inflation/"
+    "text": "GDX slipped 0.5% to $76.05, in step with gold, while GDXJ fell 0.7% to $92.67.",
+    "source": "StockAnalysis",
+    "url": "https://stockanalysis.com/etf/gdx/"
   },
   {
     "n": 6,
-    "text": "Brent was flat near $90.60 as shipping attacks kept supply worries alive while higher Saudi exports offset them (NRGU, GDX, GDXJ driver).",
-    "source": "HDFC Sky",
-    "url": "https://hdfcsky.com/news/brent-crude-oil-price-today-december-22-2026-brent-flatlines-at-90-6-wti-edges-down-0-1percent-to-81-6"
+    "text": "The 10-year Treasury yield held just above 5% and the 2-year was flat near 4.85%, with markets still leaning toward a January Fed hike (driver for GDX, SLV, QQQ, TQQQ).",
+    "source": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/22/us-treasury-yields-investors-key-inflation-gauge.html"
+  },
+  {
+    "n": 7,
+    "text": "Bitcoin rose about 5% to roughly $47,250 by the close and kept climbing after hours to around $48,300.",
+    "source": "Motley Fool",
+    "url": "https://www.fool.com/coverage/stock-market-today/2026/12/22/crypto-market-today-dec-22-bitcoin-climbs-10-zcash-surges-nearly-20-as-anthropic-releases-new-crypto-security-research/"
   }
 ]
