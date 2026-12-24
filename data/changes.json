@@ -1,50 +1,44 @@
 [
   {
     "n": 1,
-    "text": "Stocks rebounded: the Nasdaq rose 1.1% to 25,029 and the S&P 500 0.8% to 7,378 as chip stocks recovered, and the Dow closed above 50,000 for the first time (QQQ, TQQQ, SQQQ driver).",
-    "source": "News Daily About eQuities",
-    "url": "https://ndaq.com/market-close-wednesday-december-23-2026/"
+    "text": "Gold rose overnight to about $3,647 at 6 AM ET, up 0.8% from Wednesday's close, extending the afternoon rebound (GDX, GDXJ, GDXU driver).",
+    "source": "Yahoo Finance (USA Today)",
+    "url": "https://finance.yahoo.com/markets/commodities/articles/gold-price-today-december-24-110915832.html"
   },
   {
     "n": 2,
-    "text": "The VIX fell 9.6% to 15.68, its lowest close since Oct 13, well below the 20 level the site watches (TQQQ, SQQQ, GDXU, AGQ driver).",
-    "source": "Swingfolio",
-    "url": "https://swingfolio.com/daily/us/2026-12-23/afternoon"
+    "text": "Silver gained about 0.7% to $42.27, and the gold/silver ratio eased further to about 85.8 (SLV, AGQ driver).",
+    "source": "Kitco",
+    "url": "https://www.kitco.com/charts/silver"
   },
   {
     "n": 3,
-    "text": "Brent settled 3.5% lower at $90.65 after President Trump said there was no immediate plan to attack Iran and US crude stocks rose unexpectedly, ending a five-day rally (NRGU driver; lowers fuel costs for GDX, GDXJ, GDXU).",
-    "source": "CNBC",
-    "url": "https://www.cnbc.com/2026/12/23/oil-price-today-wti-brent-hormuz.html"
+    "text": "Brent slipped below $90 to about $89.90 (−0.8%) after President Trump announced a Russia-Ukraine Christmas ceasefire through Dec 26, adding to Wednesday's 3.5% drop (NRGU driver; lower fuel costs for miners).",
+    "source": "Free Press Journal",
+    "url": "https://www.freepressjournal.in/business/crude-oil-prices-fall-after-trump-announces-russia-ukraine-christmas-ceasefire-brent-slips-below-90"
   },
   {
     "n": 4,
-    "text": "Gold recovered to about $3,621 (+0.6%) and silver to $41.91 (+1.1%) in the afternoon after dipping earlier, pulling the gold/silver ratio down to about 86.4 (GDX, GDXJ, SLV, AGQ driver).",
-    "source": "Kitco",
-    "url": "https://www.kitco.com/news/article/2026-12-23/precious-metals-recover-wall-street-rallies-investors-weigh-mixed-us"
+    "text": "Stock futures edged up about 0.2–0.3% as Washington and Beijing extended their trade truce by six months; stocks close early at 10 AM PT today (QQQ, TQQQ, SQQQ driver).",
+    "source": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/23/stock-market-today-live-updates.html"
   },
   {
     "n": 5,
-    "text": "Gold miners followed: GDX closed up 1.0% at $76.83 and GDXJ up 1.7% at $94.21.",
-    "source": "Yahoo Finance",
-    "url": "https://finance.yahoo.com/quote/GDXJ/"
+    "text": "Treasury yields slipped about 1 bp in early trading, with the 10-year at about 5.01% and the 2-year at 4.85% (driver for GDX, SLV, QQQ, TQQQ).",
+    "source": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/24/us-treasury-yields-holiday-week.html"
   },
   {
     "n": 6,
-    "text": "November core PCE inflation rose to 3.4%, the highest since 2023, and the 10-year yield edged up to about 5.02–5.03%, keeping a January Fed hike in view (driver for GDX, SLV, QQQ, TQQQ).",
-    "source": "CNBC",
-    "url": "https://www.cnbc.com/2026/12/23/treasury-yields-bonds-fed.html"
+    "text": "The dollar index eased 0.1% to about 106.25 while USD/JPY held near 161.8, still close to the 162 level watched for Japanese intervention.",
+    "source": "Yahoo Finance (Reuters)",
+    "url": "https://finance.yahoo.com/markets/currencies/articles/asian-currencies-gain-dollar-retreats-052655702.html"
   },
   {
     "n": 7,
-    "text": "The dollar index firmed 0.2% to 106.35 and USD/JPY rose to 161.84, close to the 162 level watched for Japanese intervention.",
-    "source": "Babypips",
-    "url": "https://www.babypips.com/news/daily-financial-forex-market-recap-2026-12-23"
-  },
-  {
-    "n": 8,
-    "text": "Bitcoin slipped back to about $46,975 late Wednesday after briefly topping $49,000, with sentiment readings in \"extreme fear\".",
-    "source": "KuCoin",
-    "url": "https://www.kucoin.com/news/articles/crypto-daily-market-report-december-24-2026"
+    "text": "Bitcoin recovered to about $48,200 by 6:30 AM ET from around $47,000 late Wednesday, ahead of a large Christmas Day options expiry.",
+    "source": "Fortune",
+    "url": "https://fortune.com/article/price-of-bitcoin-12-24-2026/"
   }
 ]
