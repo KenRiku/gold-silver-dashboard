@@ -1,19 +1,5 @@
 [
   {
-    "date": "2026-12-24",
-    "when": "Thu Dec 24, stocks close 10 AM PT (1 PM ET)",
-    "event": "Christmas Eve early close (weekly jobless claims at 5:30 AM PT)",
-    "why": "Thin holiday trading can exaggerate moves in the leveraged funds; US markets are closed Friday Dec 25",
-    "url": "https://features.financialjuice.com/2026/12/18/week-ahead-economic-indicators-21st-25th-december-us"
-  },
-  {
-    "date": "2026-12-24",
-    "when": "Thu Dec 24, afternoon PT (Fri morning in Tokyo)",
-    "event": "Tokyo consumer prices (December)",
-    "why": "Japanese inflation feeds expectations for further Bank of Japan hikes, which can move the yen and, through it, QQQ, SLV and AGQ",
-    "url": "https://www.newsquawk.com/headlines/week-in-focus--21st-24th-december-2026-highlights-include-us-pce-chinese-lpr-tokyo-cpi-minutes-from-rba-and-boc"
-  },
-  {
     "date": "2026-12-28",
     "when": "Mon Dec 28, 12:30 PM PT",
     "event": "CFTC Commitments of Traders report (delayed by the Christmas holiday)",
@@ -26,6 +12,13 @@
     "event": "Fed minutes from the Dec 8–9 meeting",
     "why": "Details on how many officials favor further hikes can move yields, the dollar, gold and tech stocks",
     "url": "https://www.federalreserve.gov/newsevents/2026-december.htm"
+  },
+  {
+    "date": "2026-12-31",
+    "when": "Wed Dec 30, evening PT (Thu morning in Beijing)",
+    "event": "China factory activity surveys (PMI) for December",
+    "why": "China is a big buyer of metals and oil, so a weak or strong reading can move silver, Brent and the miners",
+    "url": "https://thriveinmarkets.com/calendar/2026-12-28/"
   },
   {
     "date": "2027-01-01",
