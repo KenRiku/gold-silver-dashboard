@@ -11,7 +11,7 @@
       "chg_1m_pct": 1.29,
       "shown": "$3,636",
       "change_shown": "+0.4%",
-      "note": "Kitco spot after the shortened Christmas Eve session (last reading about 5 PM ET), up from the $3,621.10 recorded Wednesday; the day ranged $3,605.80–$3,663.30. Other reports put the spot close at $3,639.41 (+0.4%). The 1-month change compares with $3,589.49 on Nov 25, 21 trading days earlier in the site's history",
+      "note": "Kitco spot after the shortened Christmas Eve session (last reading about 5 PM ET), up from the $3,621.10 recorded Wednesday; the day ranged $3,605.80–$3,663.30. Other reports put the spot close at $3,639.41 (+0.4%). The 1-month change compares with $3,589.49 on Nov 25, 21 trading days earlier in the site's history. No newer figure: US, London and COMEX markets are closed for Christmas (Fri Dec 25), so this is still the Christmas Eve level.",
       "source": "Kitco",
       "url": "https://www.kitco.com/charts/gold"
     },
@@ -25,7 +25,7 @@
       "chg_1m_pct": null,
       "shown": "$42.49",
       "change_shown": "+1.4%",
-      "note": "Kitco daily close for Dec 24, up from $41.91 recorded Wednesday; Rio Times reported a slightly higher settlement of $42.63 (+1.6%)",
+      "note": "Kitco daily close for Dec 24, up from $41.91 recorded Wednesday; Rio Times reported a slightly higher settlement of $42.63 (+1.6%). No newer figure: US, London and COMEX markets are closed for Christmas (Fri Dec 25), so this is still the Christmas Eve level.",
       "source": "Kitco",
       "url": "https://www.kitco.com/charts/historical/silver"
     },
@@ -39,7 +39,7 @@
       "chg_1m_pct": null,
       "shown": "85.6",
       "change_shown": "−1.0%",
-      "note": "Worked out from Kitco gold ($3,635.80) and silver ($42.49) late-day prices, against Wednesday's 86.4; silver outpaced gold again",
+      "note": "Worked out from Kitco gold ($3,635.80) and silver ($42.49) late-day prices, against Wednesday's 86.4; silver outpaced gold again. No newer figure: US, London and COMEX markets are closed for Christmas (Fri Dec 25), so this is still the Christmas Eve level.",
       "source": "Kitco",
       "url": "https://www.kitco.com/charts/historical/silver"
     },
@@ -53,7 +53,7 @@
       "chg_1m_pct": null,
       "shown": "$77.88",
       "change_shown": "+0.9%",
-      "note": "Morningstar price at 4:30 PM ET after the 1 PM ET early close, up $0.70 from a prior close of $77.18 (the site had recorded $76.83 for Wednesday, so the change here uses Morningstar's figure); Robinhood showed $77.80 within a $77.28–$78.44 range",
+      "note": "Morningstar price at 4:30 PM ET after the 1 PM ET early close, up $0.70 from a prior close of $77.18 (the site had recorded $76.83 for Wednesday, so the change here uses Morningstar's figure); Robinhood showed $77.80 within a $77.28–$78.44 range. No newer figure: US, London and COMEX markets are closed for Christmas (Fri Dec 25), so this is still the Christmas Eve level.",
       "source": "Morningstar",
       "url": "https://www.morningstar.com/etfs/arcx/gdx/quote"
     },
@@ -67,7 +67,7 @@
       "chg_1m_pct": null,
       "shown": "$94.59",
       "change_shown": "+0.4%",
-      "note": "Thursday close, up $0.38; VanEck listed $94.56 for the same day",
+      "note": "Thursday close, up $0.38; VanEck listed $94.56 for the same day. No newer figure: US, London and COMEX markets are closed for Christmas (Fri Dec 25), so this is still the Christmas Eve level.",
       "source": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/GDXJ/"
     },
@@ -81,7 +81,7 @@
       "chg_1m_pct": null,
       "shown": "—",
       "change_shown": "—",
-      "note": "No Dec 24 close found; the latest figures are Dec 23 and two sites disagree ($53.48 vs $53.61)",
+      "note": "No Dec 24 close found; the latest figures are Dec 23 and two sites disagree ($53.48 vs $53.61); markets are closed for Christmas, so no newer figure exists",
       "source": "",
       "url": ""
     },
@@ -95,7 +95,7 @@
       "chg_1m_pct": null,
       "shown": "$38.30",
       "change_shown": "+1.2%",
-      "note": "Thursday close, up $0.44 from $37.86; iShares put the net asset value at $38.24",
+      "note": "Thursday close, up $0.44 from $37.86; iShares put the net asset value at $38.24. No newer figure: US, London and COMEX markets are closed for Christmas (Fri Dec 25), so this is still the Christmas Eve level.",
       "source": "Finviz",
       "url": "https://finviz.com/stock?t=SLV"
     },
@@ -109,7 +109,7 @@
       "chg_1m_pct": null,
       "shown": "$30.60",
       "change_shown": "+2.2%",
-      "note": "Thursday close at the 1 PM ET early finish, up $0.66",
+      "note": "Thursday close at the 1 PM ET early finish, up $0.66. No newer figure: US, London and COMEX markets are closed for Christmas (Fri Dec 25), so this is still the Christmas Eve level.",
       "source": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/AGQ/"
     },
@@ -123,7 +123,7 @@
       "chg_1m_pct": null,
       "shown": "$680.84",
       "change_shown": "+0.5%",
-      "note": "Thursday close at the 1 PM ET early finish; Market Chameleon and MarketAlleys show the same figure, while Yahoo and Investing.com list about $682.2 (+0.7%)",
+      "note": "Thursday close at the 1 PM ET early finish; Market Chameleon and MarketAlleys show the same figure, while Yahoo and Investing.com list about $682.2 (+0.7%). No newer figure: US, London and COMEX markets are closed for Christmas (Fri Dec 25), so this is still the Christmas Eve level.",
       "source": "StockAnalysis",
       "url": "https://stockanalysis.com/etf/qqq/history/"
     },
@@ -137,7 +137,7 @@
       "chg_1m_pct": null,
       "shown": "$54.86",
       "change_shown": "+2.1%",
-      "note": "Thursday close per Yahoo only (no second source found); Yahoo's QQQ close also runs slightly above other sites, so treat as approximate",
+      "note": "Thursday close per Yahoo only (no second source found); Yahoo's QQQ close also runs slightly above other sites, so treat as approximate. No newer figure: US, London and COMEX markets are closed for Christmas (Fri Dec 25), so this is still the Christmas Eve level.",
       "source": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/TQQQ/history/"
     },
@@ -151,7 +151,7 @@
       "chg_1m_pct": null,
       "shown": "—",
       "change_shown": "—",
-      "note": "No Dec 24 close found in any search result",
+      "note": "No Dec 24 close found in any search result; markets are closed for Christmas, so no newer figure exists",
       "source": "",
       "url": ""
     },
@@ -165,7 +165,7 @@
       "chg_1m_pct": null,
       "shown": "—",
       "change_shown": "—",
-      "note": "Only an overnight pre-market trade ($43.99, unchanged) was found; no Dec 24 close",
+      "note": "Only an overnight pre-market trade ($43.99, unchanged) was found; no Dec 24 close; markets are closed for Christmas, so no newer figure exists",
       "source": "",
       "url": ""
     },
@@ -179,7 +179,7 @@
       "chg_1m_pct": null,
       "shown": "5.04%",
       "change_shown": "+1 bp",
-      "note": "Thursday close, up about 1 bp; Trading Economics had 5.03%. FRED could not be reached from this run",
+      "note": "Thursday close, up about 1 bp; Trading Economics had 5.03%. FRED could not be reached from this run. No newer figure: US, London and COMEX markets are closed for Christmas (Fri Dec 25), so this is still the Christmas Eve level.",
       "source": "CEOEconomy",
       "url": "https://ceoeconomy.com/article/nyse-market-close-2026-12-24"
     },
@@ -193,7 +193,7 @@
       "chg_1m_pct": null,
       "shown": "4.85%",
       "change_shown": "−1 bp",
-      "note": "Thursday close, down about 1 bp; Trading Economics had 4.86%. FRED could not be reached from this run",
+      "note": "Thursday close, down about 1 bp; Trading Economics had 4.86%. FRED could not be reached from this run. No newer figure: US, London and COMEX markets are closed for Christmas (Fri Dec 25), so this is still the Christmas Eve level.",
       "source": "CEOEconomy",
       "url": "https://ceoeconomy.com/article/nyse-market-close-2026-12-24"
     },
@@ -207,7 +207,7 @@
       "chg_1m_pct": null,
       "shown": "161.92",
       "change_shown": "+0.1%",
-      "note": "Thursday level, up 0.07%; Macrotrends listed 161.82. Still just under the 162 area watched for Japanese intervention",
+      "note": "Thursday level, up 0.07%; Macrotrends listed 161.82. Still just under the 162 area watched for Japanese intervention. Yen trading on Christmas Day is very thin with London and New York shut, and no reliable fresh quote was found, so this is still Thursday's level",
       "source": "Trading Economics",
       "url": "https://tradingeconomics.com/japan/currency"
     },
@@ -221,7 +221,7 @@
       "chg_1m_pct": null,
       "shown": "106.29",
       "change_shown": "−0.1%",
-      "note": "Thursday level, down 0.07%; DealPlexus listed 106.30",
+      "note": "Thursday level, down 0.07%; DealPlexus listed 106.30. No newer figure: US, London and COMEX markets are closed for Christmas (Fri Dec 25), so this is still the Christmas Eve level.",
       "source": "Trading Economics",
       "url": "https://tradingeconomics.com/united-states/currency"
     },
@@ -235,7 +235,7 @@
       "chg_1m_pct": null,
       "shown": "14.82",
       "change_shown": "−5.5%",
-      "note": "Thursday close, down 0.86 points; TheStreet had 14.83, its lowest close since Sept. 22",
+      "note": "Thursday close, down 0.86 points; TheStreet had 14.83, its lowest close since Sept. 22. No newer figure: US, London and COMEX markets are closed for Christmas (Fri Dec 25), so this is still the Christmas Eve level.",
       "source": "Ad-hoc News",
       "url": "https://www.ad-hoc-news.de/boerse/news/marktberichte/vix-closes-5-48-prozent-lower-at-14-82-amid-holiday-trading/70700429"
     },
@@ -249,7 +249,7 @@
       "chg_1m_pct": null,
       "shown": "—",
       "change_shown": "—",
-      "note": "No price at the 1 PM ET US close found, and sources disagree widely for Thursday (about $47,000 to $49,500 depending on time and provider)",
+      "note": "Bitcoin trades through the holiday and climbed back to around $50,000 on Christmas Day, but Christmas-morning quotes differ by time and provider (about $49,500 to $50,300), and no reliable price at Thursday's 1 PM ET US close was found to measure the change against, so no figure is shown",
       "source": "",
       "url": ""
     },
@@ -263,7 +263,7 @@
       "chg_1m_pct": null,
       "shown": "$90.80",
       "change_shown": "+0.2%",
-      "note": "February futures settlement on Thursday, up from $90.65; Trading Economics showed $90.50 intraday. FRED could not be reached from this run",
+      "note": "February futures settlement on Thursday, up from $90.65; Trading Economics showed $90.50 intraday. FRED could not be reached from this run. No newer figure: US, London and COMEX markets are closed for Christmas (Fri Dec 25), so this is still the Christmas Eve level.",
       "source": "Edge Consultancy",
       "url": "https://edgeconsultancykw.com/oil-update-24-december-2026/"
     },
@@ -277,7 +277,7 @@
       "chg_1m_pct": null,
       "shown": "25,187",
       "change_shown": "+0.6%",
-      "note": "Christmas Eve close, up 158.19 points in the shortened session",
+      "note": "Christmas Eve close, up 158.19 points in the shortened session. No newer figure: US, London and COMEX markets are closed for Christmas (Fri Dec 25), so this is still the Christmas Eve level.",
       "source": "CEOEconomy",
       "url": "https://ceoeconomy.com/article/nyse-market-close-2026-12-24"
     },
@@ -291,7 +291,7 @@
       "chg_1m_pct": null,
       "shown": "7,431",
       "change_shown": "+0.7%",
-      "note": "Christmas Eve close, up 52.49 points; the Dow closed at a record 50,539",
+      "note": "Christmas Eve close, up 52.49 points; the Dow closed at a record 50,539. No newer figure: US, London and COMEX markets are closed for Christmas (Fri Dec 25), so this is still the Christmas Eve level.",
       "source": "CEOEconomy",
       "url": "https://ceoeconomy.com/article/nyse-market-close-2026-12-24"
     }

@@ -1,44 +1,44 @@
 [
   {
     "n": 1,
+    "text": "US stock, bond and metals markets are closed for Christmas Day, so the latest figures for gold, silver, the miners and the funds are still the shortened Christmas Eve close; regular trading resumes Monday, Dec 28 (all tickers).",
+    "source": "CEOEconomy",
+    "url": "https://ceoeconomy.com/article/nyse-market-close-2026-12-24"
+  },
+  {
+    "n": 2,
+    "text": "Bitcoin, which trades every day, climbed back to around $50,000 on Christmas Day after a large options expiry, its highest level since mid-December.",
+    "source": "The Crypto Times",
+    "url": "https://www.cryptotimes.io/2026/12/25/bitcoin-price-today-btc-retakes-50k-on-christmas-day-wiping-out-343m-in-bearish-bets/"
+  },
+  {
+    "n": 3,
     "text": "Gold rose about 0.4% to roughly $3,636 in Christmas Eve trading, after touching $3,663 during the day (GDX, GDXJ, GDXU driver).",
     "source": "Kitco",
     "url": "https://www.kitco.com/charts/gold"
   },
   {
-    "n": 2,
+    "n": 4,
     "text": "Silver gained about 1.4% to $42.49, and the gold/silver ratio eased to about 85.6 from 86.4; SLV rose 1.2% and AGQ 2.2%.",
     "source": "Kitco",
     "url": "https://www.kitco.com/charts/historical/silver"
   },
   {
-    "n": 3,
+    "n": 5,
     "text": "Miners followed the metal higher: GDX up about 0.9% to $77.88 and GDXJ up 0.4% to $94.59.",
     "source": "Morningstar",
     "url": "https://www.morningstar.com/etfs/arcx/gdx/quote"
   },
   {
-    "n": 4,
+    "n": 6,
     "text": "The S&P 500 rose 0.7% to 7,431 and the Nasdaq 0.6% to 25,187 in the shortened session, with the Dow at a record; QQQ closed at $680.84 (QQQ, TQQQ, SQQQ driver).",
     "source": "CEOEconomy",
     "url": "https://ceoeconomy.com/article/nyse-market-close-2026-12-24"
   },
   {
-    "n": 5,
+    "n": 7,
     "text": "The VIX fell 5.5% to 14.82, its lowest close in about three months.",
     "source": "Ad-hoc News",
     "url": "https://www.ad-hoc-news.de/boerse/news/marktberichte/vix-closes-5-48-prozent-lower-at-14-82-amid-holiday-trading/70700429"
-  },
-  {
-    "n": 6,
-    "text": "Brent futures settled 0.2% higher at $90.80, holding just above $90 (NRGU driver).",
-    "source": "Edge Consultancy",
-    "url": "https://edgeconsultancykw.com/oil-update-24-december-2026/"
-  },
-  {
-    "n": 7,
-    "text": "Yields barely moved: the 10-year ended near 5.04% and the 2-year near 4.85%, while USD/JPY held near 161.9.",
-    "source": "CEOEconomy",
-    "url": "https://ceoeconomy.com/article/nyse-market-close-2026-12-24"
   }
 ]
