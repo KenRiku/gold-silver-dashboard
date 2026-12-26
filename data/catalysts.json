@@ -7,6 +7,13 @@
     "url": "https://cftc.gov/MarketReports/CommitmentsofTraders/ReleaseSchedule/index.htm"
   },
   {
+    "date": "2026-12-28",
+    "when": "Mon Dec 28, all day",
+    "event": "London precious-metals market closed for Boxing Day (observed); US markets reopen",
+    "why": "With London shut, gold and silver trade on thinner volume on the first US session after Christmas, which can exaggerate moves in SLV, AGQ and the miners",
+    "url": "https://www.ice.com/publicdocs/Gold_Holiday_Calendar_2026.pdf"
+  },
+  {
     "date": "2026-12-30",
     "when": "Wed Dec 30, 11:00 AM PT",
     "event": "Fed minutes from the Dec 8–9 meeting",
