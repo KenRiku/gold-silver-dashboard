@@ -28,10 +28,31 @@
     "url": "https://thriveinmarkets.com/calendar/2026-12-28/"
   },
   {
+    "date": "2026-12-31",
+    "when": "Thu Dec 31, 5:30 AM PT",
+    "event": "Weekly US jobless claims (forecast about 185,000–189,000, prior 181,000)",
+    "why": "A surprise in layoffs can shift rate expectations, moving yields, the dollar, gold and tech stocks",
+    "url": "https://www.indexbox.io/blog/fed-minutes-and-jobless-claims-in-focus-as-2026-ends/"
+  },
+  {
+    "date": "2026-12-31",
+    "when": "Thu Dec 31, early close",
+    "event": "US bond market closes early for New Year's Eve",
+    "why": "Thin end-of-year trading can make moves in yields, metals and the leveraged funds larger than usual",
+    "url": "https://www.indexbox.io/blog/fed-minutes-and-jobless-claims-in-focus-as-2026-ends/"
+  },
+  {
     "date": "2027-01-01",
     "when": "Fri Jan 1, all day",
     "event": "US markets closed for New Year's Day",
     "why": "Another thin, holiday-shortened week; low volume can exaggerate moves in the leveraged funds",
     "url": "https://thriveinmarkets.com/calendar/2026-12-28/"
+  },
+  {
+    "date": "2027-01-01",
+    "when": "Fri Jan 1 (sources also cite Jan 3)",
+    "event": "China chip export curbs (Export Controls Modernization Act) take effect",
+    "why": "Limits sales of the most advanced AI chips and chipmaking tools to China, which weighs on the chip makers that are large parts of QQQ",
+    "url": "https://stockanalysis.com/news/chip-stocks-fall-premarket-chip-bill-law/"
   }
 ]
