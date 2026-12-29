@@ -1,44 +1,44 @@
 [
   {
     "n": 1,
-    "text": "Gold fell about 1.2% to near $3,592 as the dollar firmed after the US strike on Cuba and traders kept betting on a January Fed rate hike; GDX closed down 1.4% at $76.66 (GDX, GDXJ, GDXU driver).",
-    "source": "Kitco",
-    "url": "https://www.kitco.com/news/article/2026-12-28/gold-hold-below-3600-silver-loses-nearly-2-usd-strengthens-following"
+    "text": "Treasury yields rose before the open: the 10-year climbed about 6 bp to near 5.10% and the 2-year about 3 bp to 4.89% as traders wait for Wednesday's Fed minutes (GDX, GDXU, QQQ, TQQQ, SLV driver).",
+    "source": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/29/treasury-yields-holiday-week.html"
   },
   {
     "n": 2,
-    "text": "Silver dropped about 1.8% to $41.74, faster than gold, so the gold/silver ratio rose to about 86.1 from 85.6; SLV closed down 1.5% at $37.72 (SLV, AGQ driver).",
+    "text": "Gold bounced overnight to about $3,616 on bargain-hunting after Monday's drop, then gave most of it back to about $3,595 by 6 AM ET, roughly flat from Monday afternoon (GDX, GDXJ, GDXU driver).",
     "source": "Yahoo Finance",
-    "url": "https://finance.yahoo.com/quote/SLV/"
+    "url": "https://finance.yahoo.com/markets/commodities/articles/gold-price-today-december-29-110912368.html"
   },
   {
     "n": 3,
-    "text": "Stocks slipped on the first session after Christmas: the S&P 500 fell 0.2% to 7,419 and the Nasdaq 0.4% to 25,091 as big tech and travel shares declined; QQQ closed down 0.3% at $678.67 (QQQ, TQQQ, SQQQ driver).",
-    "source": "Yahoo Finance (AP)",
-    "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-214251417.html"
+    "text": "Silver rose about 1.5% to $42.35, outpacing gold, so the gold/silver ratio eased to about 84.9 from 86.1 (SLV, AGQ driver).",
+    "source": "Yahoo Finance",
+    "url": "https://finance.yahoo.com/markets/commodities/articles/silver-price-today-december-29-110908816.html"
   },
   {
     "n": 4,
-    "text": "Brent spiked about $1 on the Cuba news, then settled 0.7% lower at $90.15 as analysts noted Cuba is not an oil supplier (NRGU, GDX driver).",
-    "source": "CNBC",
-    "url": "https://www.cnbc.com/2026/12/28/oil-futures-stabilize-after-spike-following-us-strike-on-cuba.html"
+    "text": "Brent rose about 1% to near $91 after two tankers were struck near the Strait of Hormuz on Monday (NRGU, GDX, GDXJ driver).",
+    "source": "Invezz",
+    "url": "https://invezz.com/news/2026/12/29/oil-price-today-brent-wti-hormuz-attacks-eia-preview/"
   },
   {
     "n": 5,
-    "text": "The yen weakened to about 162.7 per dollar, its weakest since late July, and the dollar index rose about 0.2% to 106.4 (SLV, AGQ, QQQ driver).",
-    "source": "Babypips",
-    "url": "https://www.babypips.com/news/daily-financial-forex-market-recap-2026-12-28"
+    "text": "Stock futures edged lower, with Nasdaq-100 futures down about 0.3% and QQQ at $676.93 in pre-market trading versus Monday's $678.67 close (QQQ, TQQQ, SQQQ driver).",
+    "source": "Unusual Whales",
+    "url": "https://unusualwhales.com/news/premarket-brief-stock-futures-cuba-yields-chips-2026-12-29"
   },
   {
     "n": 6,
-    "text": "Treasury yields were little changed, with the 10-year near 5.04% and the 2-year near 4.86%.",
-    "source": "Trading Economics",
-    "url": "https://tradingeconomics.com/united-states/2-year-note-yield"
+    "text": "The yen held near 162.7 per dollar, close to its weakest in almost five months, and the dollar index stayed near 106.45 (SLV, AGQ, QQQ driver).",
+    "source": "FXStreet",
+    "url": "https://www.fxstreet.com/news/japanese-yen-trades-vulnerable-against-us-dollar-fomc-minutes-in-focus-202612290649"
   },
   {
     "n": 7,
-    "text": "Bitcoin ended the day near $49,000, down about 2% from its brief move above $50,000 around Christmas.",
-    "source": "Yahoo Finance",
-    "url": "https://finance.yahoo.com/quote/BTC-USD/history/"
+    "text": "Bitcoin climbed back above $49,000 overnight, though a crypto sentiment gauge stayed at 'extreme fear'.",
+    "source": "Crypto Times",
+    "url": "https://www.cryptotimes.io/2026/12/29/bitcoin-price-today-btc-reclaims-49k-after-trumps-cuba-attack-futures-bets-hit-14-month-high/"
   }
 ]
