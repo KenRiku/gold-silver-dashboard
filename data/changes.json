@@ -1,50 +1,44 @@
 [
   {
     "n": 1,
-    "text": "The US carried out a military strike on Cuba on Monday morning; S&P 500 futures fell about 0.6% and Nasdaq-100 futures about 1%, and the VIX jumped about 15% to near 17 (QQQ, TQQQ, SQQQ, GDXU, AGQ driver).",
-    "source": "Investing.com",
-    "url": "https://www.investing.com/news/stock-market-news/airline-cruise-stocks-fall-premarket-after-us-attacks-cuba-5104302"
+    "text": "Gold fell about 1.2% to near $3,592 as the dollar firmed after the US strike on Cuba and traders kept betting on a January Fed rate hike; GDX closed down 1.4% at $76.66 (GDX, GDXJ, GDXU driver).",
+    "source": "Kitco",
+    "url": "https://www.kitco.com/news/article/2026-12-28/gold-hold-below-3600-silver-loses-nearly-2-usd-strengthens-following"
   },
   {
     "n": 2,
-    "text": "Gold fell about 1.1% to near $3,599 as the holiday-shortened week began, after three straight weekly declines; London is closed today for Boxing Day (GDX, GDXJ, GDXU driver).",
-    "source": "Trading Economics",
-    "url": "https://tradingeconomics.com/commodity/gold"
+    "text": "Silver dropped about 1.8% to $41.74, faster than gold, so the gold/silver ratio rose to about 86.1 from 85.6; SLV closed down 1.5% at $37.72 (SLV, AGQ driver).",
+    "source": "Yahoo Finance",
+    "url": "https://finance.yahoo.com/quote/SLV/"
   },
   {
     "n": 3,
-    "text": "Silver dropped about 1.8% to $41.67, faster than gold, so the gold/silver ratio rose back to about 86.4 from 85.6 (SLV, AGQ driver).",
-    "source": "Yahoo Finance",
-    "url": "https://finance.yahoo.com/markets/commodities/articles/silver-price-today-silver-falls-110944920.html"
+    "text": "Stocks slipped on the first session after Christmas: the S&P 500 fell 0.2% to 7,419 and the Nasdaq 0.4% to 25,091 as big tech and travel shares declined; QQQ closed down 0.3% at $678.67 (QQQ, TQQQ, SQQQ driver).",
+    "source": "Yahoo Finance (AP)",
+    "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-214251417.html"
   },
   {
     "n": 4,
-    "text": "Chip stocks slid before the open after President Trump said he will let the China chip export bill become law without his signature; Nvidia, AMD, Micron and Intel were down roughly 2.5–3.5% (QQQ, TQQQ, SQQQ driver).",
-    "source": "StockAnalysis",
-    "url": "https://stockanalysis.com/news/chip-stocks-fall-premarket-chip-bill-law/"
+    "text": "Brent spiked about $1 on the Cuba news, then settled 0.7% lower at $90.15 as analysts noted Cuba is not an oil supplier (NRGU, GDX driver).",
+    "source": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/28/oil-futures-stabilize-after-spike-following-us-strike-on-cuba.html"
   },
   {
     "n": 5,
-    "text": "Brent briefly spiked to about $92 on the Cuba news, then settled back near $90.6, slightly below Thursday's close, as analysts noted Cuba produces no oil (NRGU, GDX driver).",
-    "source": "Business Recorder",
-    "url": "https://www.brecorder.com/news/40455589/oil-futures-stabilise-after-spike-from-us-strike-on-cuba"
+    "text": "The yen weakened to about 162.7 per dollar, its weakest since late July, and the dollar index rose about 0.2% to 106.4 (SLV, AGQ, QQQ driver).",
+    "source": "Babypips",
+    "url": "https://www.babypips.com/news/daily-financial-forex-market-recap-2026-12-28"
   },
   {
     "n": 6,
-    "text": "The yen weakened to about 162.9 per dollar, a more than four-month low for the yen, while the dollar index edged up to about 106.4 (SLV, AGQ, QQQ driver).",
-    "source": "FXStreet",
-    "url": "https://www.fxstreet.com/news/usd-jpy-price-forecast-rally-extends-to-near-16250-as-yen-underperforms-202612280650"
+    "text": "Treasury yields were little changed, with the 10-year near 5.04% and the 2-year near 4.86%.",
+    "source": "Trading Economics",
+    "url": "https://tradingeconomics.com/united-states/2-year-note-yield"
   },
   {
     "n": 7,
-    "text": "Bitcoin fell back to about $48,200 after briefly topping $50,000 around Christmas.",
-    "source": "Fortune",
-    "url": "https://fortune.com/article/price-of-bitcoin-12-28-2026/"
-  },
-  {
-    "n": 8,
-    "text": "Treasury yields edged about 1 bp lower, with the 10-year near 5.02% and the 2-year near 4.84%.",
-    "source": "CNBC",
-    "url": "https://www.cnbc.com/2026/12/28/treasury-yields-holiday-week.html"
+    "text": "Bitcoin ended the day near $49,000, down about 2% from its brief move above $50,000 around Christmas.",
+    "source": "Yahoo Finance",
+    "url": "https://finance.yahoo.com/quote/BTC-USD/history/"
   }
 ]

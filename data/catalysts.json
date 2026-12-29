@@ -1,23 +1,9 @@
 [
   {
-    "date": "2026-12-28",
-    "when": "Mon Dec 28, 12:30 PM PT",
-    "event": "CFTC Commitments of Traders report (delayed by the Christmas holiday)",
-    "why": "Shows how speculators are positioned in gold, silver, oil and Nasdaq futures; crowded positions can unwind fast",
-    "url": "https://cftc.gov/MarketReports/CommitmentsofTraders/ReleaseSchedule/index.htm"
-  },
-  {
-    "date": "2026-12-28",
-    "when": "Mon Dec 28, all day",
-    "event": "London precious-metals market closed for Boxing Day (observed); US markets reopen",
-    "why": "With London shut, gold and silver trade on thinner volume on the first US session after Christmas, which can exaggerate moves in SLV, AGQ and the miners",
-    "url": "https://www.ice.com/publicdocs/Gold_Holiday_Calendar_2026.pdf"
-  },
-  {
     "date": "2026-12-30",
     "when": "Wed Dec 30, 11:00 AM PT",
     "event": "Fed minutes from the Dec 8–9 meeting",
-    "why": "Details on how many officials favor further hikes can move yields, the dollar, gold and tech stocks",
+    "why": "Markets are pricing a high chance of a January hike; details on how many officials favor it can move yields, the dollar, gold and tech stocks",
     "url": "https://www.federalreserve.gov/newsevents/2026-december.htm"
   },
   {
@@ -30,7 +16,7 @@
   {
     "date": "2026-12-31",
     "when": "Thu Dec 31, 5:30 AM PT",
-    "event": "Weekly US jobless claims (forecast about 185,000–189,000, prior 181,000)",
+    "event": "Weekly US jobless claims",
     "why": "A surprise in layoffs can shift rate expectations, moving yields, the dollar, gold and tech stocks",
     "url": "https://www.indexbox.io/blog/fed-minutes-and-jobless-claims-in-focus-as-2026-ends/"
   },
@@ -54,5 +40,33 @@
     "event": "China chip export curbs (Export Controls Modernization Act) take effect",
     "why": "Limits sales of the most advanced AI chips and chipmaking tools to China, which weighs on the chip makers that are large parts of QQQ",
     "url": "https://stockanalysis.com/news/chip-stocks-fall-premarket-chip-bill-law/"
+  },
+  {
+    "date": "2027-01-04",
+    "when": "Mon Jan 4, 12:30 PM PT (delayed by the holiday)",
+    "event": "CFTC Commitments of Traders report",
+    "why": "Shows how speculators are positioned in gold, silver, oil and Nasdaq futures; crowded positions can unwind fast",
+    "url": "https://cftc.gov/MarketReports/CommitmentsofTraders/ReleaseSchedule/index.htm"
+  },
+  {
+    "date": "2027-01-05",
+    "when": "Tue Jan 5, 7:00 AM PT",
+    "event": "ISM manufacturing survey and JOLTS job openings",
+    "why": "Signs of a slowing or overheating economy can shift Fed-hike bets, moving yields, the dollar, gold and tech stocks",
+    "url": "https://admiralmarkets.com/analytics/traders-blog/week-ahead-4-january-2027"
+  },
+  {
+    "date": "2027-01-07",
+    "when": "Thu Jan 7, 7:00 AM PT",
+    "event": "ISM services survey for December",
+    "why": "Services are most of the US economy; a strong reading can add to rate-hike bets and pressure gold and tech stocks",
+    "url": "https://admiralmarkets.com/analytics/traders-blog/week-ahead-4-january-2027"
+  },
+  {
+    "date": "2027-01-08",
+    "when": "Fri Jan 8, 5:30 AM PT",
+    "event": "US jobs report for December",
+    "why": "The main data point before the Jan 26–27 Fed meeting; can move yields, the dollar, gold, the miners and Nasdaq funds sharply",
+    "url": "https://admiralmarkets.com/analytics/traders-blog/week-ahead-4-january-2027"
   }
 ]
