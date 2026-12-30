@@ -1,44 +1,44 @@
 [
   {
     "n": 1,
-    "text": "Treasury yields rose before the open: the 10-year climbed about 6 bp to near 5.10% and the 2-year about 3 bp to 4.89% as traders wait for Wednesday's Fed minutes (GDX, GDXU, QQQ, TQQQ, SLV driver).",
-    "source": "CNBC",
-    "url": "https://www.cnbc.com/2026/12/29/treasury-yields-holiday-week.html"
+    "text": "Gold fell about 1.4% to near $3,542 in late US trading, giving up an overnight bounce as the dollar strengthened and Treasury yields climbed (GDX, GDXJ, GDXU driver).",
+    "source": "Kitco",
+    "url": "https://www.kitco.com/news/article/2026-12-29/gold-falls-toward-3540-silver-surrenders-gains-us-dollar-strengthens"
   },
   {
     "n": 2,
-    "text": "Gold bounced overnight to about $3,616 on bargain-hunting after Monday's drop, then gave most of it back to about $3,595 by 6 AM ET, roughly flat from Monday afternoon (GDX, GDXJ, GDXU driver).",
-    "source": "Yahoo Finance",
-    "url": "https://finance.yahoo.com/markets/commodities/articles/gold-price-today-december-29-110912368.html"
+    "text": "Silver erased an early 1.3% gain and ended about 1.6% lower at $41.07; SLV closed down 1.7% and AGQ down 3.3% (SLV, AGQ driver).",
+    "source": "Kitco",
+    "url": "https://www.kitco.com/news/article/2026-12-29/gold-falls-toward-3540-silver-surrenders-gains-us-dollar-strengthens"
   },
   {
     "n": 3,
-    "text": "Silver rose about 1.5% to $42.35, outpacing gold, so the gold/silver ratio eased to about 84.9 from 86.1 (SLV, AGQ driver).",
-    "source": "Yahoo Finance",
-    "url": "https://finance.yahoo.com/markets/commodities/articles/silver-price-today-december-29-110908816.html"
+    "text": "Gold miners fell more than gold: GDX closed down 1.8% at $75.25 and GDXJ down 2.4% at $90.72 (GDX, GDXJ, GDXU driver).",
+    "source": "etf.com",
+    "url": "https://www.etf.com/GDXJ"
   },
   {
     "n": 4,
-    "text": "Brent rose about 1% to near $91 after two tankers were struck near the Strait of Hormuz on Monday (NRGU, GDX, GDXJ driver).",
-    "source": "Invezz",
-    "url": "https://invezz.com/news/2026/12/29/oil-price-today-brent-wti-hormuz-attacks-eia-preview/"
+    "text": "The dollar index rose about 0.4% to near 106.8, its highest level of the year, on bets the Fed will raise rates again; the yen held near 162.7 per dollar (SLV, AGQ, QQQ driver).",
+    "source": "Babypips",
+    "url": "https://www.babypips.com/news/daily-financial-forex-market-recap-2026-12-29"
   },
   {
     "n": 5,
-    "text": "Stock futures edged lower, with Nasdaq-100 futures down about 0.3% and QQQ at $676.93 in pre-market trading versus Monday's $678.67 close (QQQ, TQQQ, SQQQ driver).",
-    "source": "Unusual Whales",
-    "url": "https://unusualwhales.com/news/premarket-brief-stock-futures-cuba-yields-chips-2026-12-29"
+    "text": "The 10-year Treasury yield edged up to about 5.07% and is on track to end a year above 5% for the first time since 2001 (GDX, GDXU, QQQ, TQQQ driver).",
+    "source": "CoinDesk",
+    "url": "https://www.coindesk.com/markets/2026/12/29/u-s-10-year-yield-is-on-track-to-end-the-year-above-5-for-the-first-time-since-2001"
   },
   {
     "n": 6,
-    "text": "The yen held near 162.7 per dollar, close to its weakest in almost five months, and the dollar index stayed near 106.45 (SLV, AGQ, QQQ driver).",
-    "source": "FXStreet",
-    "url": "https://www.fxstreet.com/news/japanese-yen-trades-vulnerable-against-us-dollar-fomc-minutes-in-focus-202612290649"
+    "text": "Stocks fell for a second day as big tech weighed: the Nasdaq lost 0.6% and the S&P 500 0.3%, with QQQ closing at $674.72 (QQQ, TQQQ, SQQQ driver).",
+    "source": "Yahoo Finance (AP)",
+    "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-213323473.html"
   },
   {
     "n": 7,
-    "text": "Bitcoin climbed back above $49,000 overnight, though a crypto sentiment gauge stayed at 'extreme fear'.",
-    "source": "Crypto Times",
-    "url": "https://www.cryptotimes.io/2026/12/29/bitcoin-price-today-btc-reclaims-49k-after-trumps-cuba-attack-futures-bets-hit-14-month-high/"
+    "text": "Brent settled down 78 cents at $89.37, back below $90 despite tanker attacks in the Gulf (NRGU, GDX, GDXJ driver).",
+    "source": "The Nation (Thailand)",
+    "url": "https://www.nationthailand.com/news/world/40075221"
   }
 ]
