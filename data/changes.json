@@ -1,44 +1,50 @@
 [
   {
     "n": 1,
-    "text": "Gold fell about 1.4% to near $3,542 in late US trading, giving up an overnight bounce as the dollar strengthened and Treasury yields climbed (GDX, GDXJ, GDXU driver).",
-    "source": "Kitco",
-    "url": "https://www.kitco.com/news/article/2026-12-29/gold-falls-toward-3540-silver-surrenders-gains-us-dollar-strengthens"
+    "text": "Gold steadied near $3,545 overnight, up about 0.1%, after dipping to its lowest level since Nov 25 as traders wait for the Fed minutes (GDX, GDXJ, GDXU driver).",
+    "source": "Yahoo Finance (USA Today)",
+    "url": "https://finance.yahoo.com/markets/commodities/articles/gold-price-today-december-30-110857560.html"
   },
   {
     "n": 2,
-    "text": "Silver erased an early 1.3% gain and ended about 1.6% lower at $41.07; SLV closed down 1.7% and AGQ down 3.3% (SLV, AGQ driver).",
-    "source": "Kitco",
-    "url": "https://www.kitco.com/news/article/2026-12-29/gold-falls-toward-3540-silver-surrenders-gains-us-dollar-strengthens"
+    "text": "Gold has lost more than 17% this year and is on track for its biggest yearly fall since 2013; traders see about an 84% chance of a January Fed rate hike (GDX, GDXJ, GDXU driver).",
+    "source": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/30/gold-price-today-federal-reserve-metals.html"
   },
   {
     "n": 3,
-    "text": "Gold miners fell more than gold: GDX closed down 1.8% at $75.25 and GDXJ down 2.4% at $90.72 (GDX, GDXJ, GDXU driver).",
-    "source": "etf.com",
-    "url": "https://www.etf.com/GDXJ"
+    "text": "Silver edged up about 0.4% to $41.22 in early trading, leaving the gold/silver ratio near 86, still above the 80 level the site flags (SLV, AGQ driver).",
+    "source": "Kitco",
+    "url": "https://www.kitco.com/charts/silver"
   },
   {
     "n": 4,
-    "text": "The dollar index rose about 0.4% to near 106.8, its highest level of the year, on bets the Fed will raise rates again; the yen held near 162.7 per dollar (SLV, AGQ, QQQ driver).",
-    "source": "Babypips",
-    "url": "https://www.babypips.com/news/daily-financial-forex-market-recap-2026-12-29"
+    "text": "The yen firmed about 0.3% to near 162.3 per dollar on talk of Japanese intervention, while the dollar index held near 106.8, close to a 22-month high (SLV, AGQ, QQQ, TQQQ, SQQQ driver).",
+    "source": "Yahoo Finance (Reuters)",
+    "url": "https://finance.yahoo.com/markets/currencies/articles/dollar-near-22-month-high-053729001.html"
   },
   {
     "n": 5,
-    "text": "The 10-year Treasury yield edged up to about 5.07% and is on track to end a year above 5% for the first time since 2001 (GDX, GDXU, QQQ, TQQQ driver).",
-    "source": "CoinDesk",
-    "url": "https://www.coindesk.com/markets/2026/12/29/u-s-10-year-yield-is-on-track-to-end-the-year-above-5-for-the-first-time-since-2001"
+    "text": "The 10-year Treasury yield held near 5.07% ahead of the Fed minutes (GDX, GDXU, QQQ, TQQQ driver).",
+    "source": "swissinfo.ch (Bloomberg)",
+    "url": "https://www.swissinfo.ch/eng/treasuries-and-dollar-steady-ahead-of-fed-minutes:-markets-wrap/92612489"
   },
   {
     "n": 6,
-    "text": "Stocks fell for a second day as big tech weighed: the Nasdaq lost 0.6% and the S&P 500 0.3%, with QQQ closing at $674.72 (QQQ, TQQQ, SQQQ driver).",
-    "source": "Yahoo Finance (AP)",
-    "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-213323473.html"
+    "text": "Brent fell about 1.4% to near $88 after an industry report showed a large rise in US crude stocks; the February contract expires today (NRGU, GDX, GDXJ driver).",
+    "source": "Invezz",
+    "url": "https://invezz.com/news/2026/12/30/oil-price-today-brent-wti-fall-api-crude-stock-build/"
   },
   {
     "n": 7,
-    "text": "Brent settled down 78 cents at $89.37, back below $90 despite tanker attacks in the Gulf (NRGU, GDX, GDXJ driver).",
-    "source": "The Nation (Thailand)",
-    "url": "https://www.nationthailand.com/news/world/40075221"
+    "text": "Nasdaq futures rose about 0.3–0.5% before the open as tech tried to rebound from two days of losses (QQQ, TQQQ, SQQQ driver).",
+    "source": "HK MoneyClub",
+    "url": "https://www.hkmoneyclub.com/en/2026/12/30/us-stock-futures-edge-higher-as-markets-await-fed-minutes-for-guidance/"
+  },
+  {
+    "n": 8,
+    "text": "Bitcoin rose about 1.2% to near $48,600 but stayed below $50,000.",
+    "source": "Fortune",
+    "url": "https://fortune.com/article/price-of-bitcoin-12-30-2026/"
   }
 ]
