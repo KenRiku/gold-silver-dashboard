@@ -1,44 +1,50 @@
 [
   {
     "n": 1,
-    "text": "Fed minutes from the Dec 8–9 meeting showed almost all officials expect more rate increases to be appropriate; markets still price about an 85% chance of a January hike (all tickers).",
-    "source": "CoinDesk",
-    "url": "https://www.coindesk.com/markets/2026/12/30/fomc-minutes-show-fed-going-full-hawk-nasdaq-sinks-to-session-low"
+    "text": "The US announced a 15% tariff on refined copper starting Jan 1, rising to 30% in 2028; copper futures in New York surged as much as 18%, pulling silver and gold higher (SLV, AGQ, GDX, GDXJ driver).",
+    "source": "Business Recorder",
+    "url": "https://brecorder.com/news/40456191/copper-surges-on-trump-tariffs-as-more-metal-due-to-move-to-us"
   },
   {
     "n": 2,
-    "text": "Gold fell 0.6% to about $3,522, near a five-week low, and silver dropped 1.8% to $40.32, lifting the gold/silver ratio to about 87 (GDX, GDXJ, GDXU, SLV, AGQ driver).",
+    "text": "Silver rose 3.4% to $41.76 and gold 1.2% to about $3,568, bringing the gold/silver ratio down from 87.4 to about 85.4 (SLV, AGQ, GDX, GDXJ, GDXU driver).",
     "source": "Kitco",
-    "url": "https://www.kitco.com/news/article/2026-12-30/gold-and-silver-extend-losses-hawkish-fed-minutes-sink-wall-street-crude"
+    "url": "https://www.kitco.com/charts/silver"
   },
   {
     "n": 3,
-    "text": "GDX fell 1.6% to $74.08, almost three times gold's drop, and SLV lost 1.8% to $36.42.",
+    "text": "GDX traded at $75.71 overnight, up 2.2% from Wednesday's close, after falling 1.6% the day before.",
     "source": "Yahoo Finance",
     "url": "https://finance.yahoo.com/quote/GDX/"
   },
   {
     "n": 4,
-    "text": "The Nasdaq fell 0.8% to 24,730 and the S&P 500 0.8% to 7,331, a third straight loss led by tech; QQQ closed at $669.63 (QQQ, TQQQ, SQQQ driver).",
-    "source": "Seattle Times (AP)",
-    "url": "https://www.seattletimes.com/business/how-major-us-stock-indexes-fared-wednesday-12-30-2026/"
+    "text": "Brent rose about 4% to $87.89 (March contract) on reports the US is weighing new strikes on Iran, reversing Wednesday's drop (NRGU, GDX, GDXJ, GDXU driver).",
+    "source": "Piqmarkets",
+    "url": "https://piqmarkets.com/story/brent-crude-rises-4-23-to-87-89-on-reports-trump-weighs-new-iran-strikes"
   },
   {
     "n": 5,
-    "text": "The VIX rose 8% to 16.82, still below the 20 level the site watches (GDXU, AGQ, TQQQ, SQQQ driver).",
-    "source": "AD HOC NEWS (Cboe data)",
-    "url": "https://www.ad-hoc-news.de/boerse/news/marktberichte/vix-closes-wednesday-8-17-prozent-higher-at-16-82-as-stocks-weaken/70712943"
+    "text": "The 10-year Treasury yield climbed to about 5.14%, on track for its first year-end above 5.1% since 2000 (QQQ, GDX, GDXU driver).",
+    "source": "ChainCatcher",
+    "url": "https://www.chaincatcher.com/en/article/2316532"
   },
   {
     "n": 6,
-    "text": "Brent fell 2.6% to about $87 as its February contract expired after an unexpected rise in US crude stocks (NRGU, GDX, GDXJ driver).",
-    "source": "Nation Thailand",
-    "url": "https://www.nationthailand.com/news/world/40075254"
+    "text": "Weekly jobless claims rose to 188,000, slightly below the 189,000 expected, and continuing claims edged down to 1.637 million: still a tight job market.",
+    "source": "ActionForex",
+    "url": "https://www.actionforex.com/live-comments/665501-us-initial-jobless-claims-rise-to-188k-but-continuing-claims-extend-decline/"
   },
   {
     "n": 7,
-    "text": "The dollar index rose about 0.2% to near 107, close to a 22-month high, while the yen firmed slightly to 162.4 per dollar (SLV, AGQ, QQQ driver).",
-    "source": "Babypips",
-    "url": "https://www.babypips.com/news/daily-financial-forex-market-recap-2026-12-30"
+    "text": "Nasdaq 100 futures fell about 0.4–0.5% before the open as chip stocks slipped on new China chip curbs and rising yields (QQQ, TQQQ, SQQQ driver).",
+    "source": "Invezz",
+    "url": "https://invezz.com/news/2026/12/31/why-nvidia-amd-and-intel-stocks-are-falling-in-premarket-today"
+  },
+  {
+    "n": 8,
+    "text": "The dollar index rose to about 107.3, its highest since March 2025, while the yen held near 162.4 per dollar (SLV, AGQ, QQQ driver).",
+    "source": "TokenPost",
+    "url": "https://www.tokenpost.com/news/investing/84617"
   }
 ]
