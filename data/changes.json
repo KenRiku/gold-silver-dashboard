@@ -1,50 +1,44 @@
 [
   {
     "n": 1,
-    "text": "Gold steadied near $3,545 overnight, up about 0.1%, after dipping to its lowest level since Nov 25 as traders wait for the Fed minutes (GDX, GDXJ, GDXU driver).",
-    "source": "Yahoo Finance (USA Today)",
-    "url": "https://finance.yahoo.com/markets/commodities/articles/gold-price-today-december-30-110857560.html"
+    "text": "Fed minutes from the Dec 8–9 meeting showed almost all officials expect more rate increases to be appropriate; markets still price about an 85% chance of a January hike (all tickers).",
+    "source": "CoinDesk",
+    "url": "https://www.coindesk.com/markets/2026/12/30/fomc-minutes-show-fed-going-full-hawk-nasdaq-sinks-to-session-low"
   },
   {
     "n": 2,
-    "text": "Gold has lost more than 17% this year and is on track for its biggest yearly fall since 2013; traders see about an 84% chance of a January Fed rate hike (GDX, GDXJ, GDXU driver).",
-    "source": "CNBC",
-    "url": "https://www.cnbc.com/2026/12/30/gold-price-today-federal-reserve-metals.html"
+    "text": "Gold fell 0.6% to about $3,522, near a five-week low, and silver dropped 1.8% to $40.32, lifting the gold/silver ratio to about 87 (GDX, GDXJ, GDXU, SLV, AGQ driver).",
+    "source": "Kitco",
+    "url": "https://www.kitco.com/news/article/2026-12-30/gold-and-silver-extend-losses-hawkish-fed-minutes-sink-wall-street-crude"
   },
   {
     "n": 3,
-    "text": "Silver edged up about 0.4% to $41.22 in early trading, leaving the gold/silver ratio near 86, still above the 80 level the site flags (SLV, AGQ driver).",
-    "source": "Kitco",
-    "url": "https://www.kitco.com/charts/silver"
+    "text": "GDX fell 1.6% to $74.08, almost three times gold's drop, and SLV lost 1.8% to $36.42.",
+    "source": "Yahoo Finance",
+    "url": "https://finance.yahoo.com/quote/GDX/"
   },
   {
     "n": 4,
-    "text": "The yen firmed about 0.3% to near 162.3 per dollar on talk of Japanese intervention, while the dollar index held near 106.8, close to a 22-month high (SLV, AGQ, QQQ, TQQQ, SQQQ driver).",
-    "source": "Yahoo Finance (Reuters)",
-    "url": "https://finance.yahoo.com/markets/currencies/articles/dollar-near-22-month-high-053729001.html"
+    "text": "The Nasdaq fell 0.8% to 24,730 and the S&P 500 0.8% to 7,331, a third straight loss led by tech; QQQ closed at $669.63 (QQQ, TQQQ, SQQQ driver).",
+    "source": "Seattle Times (AP)",
+    "url": "https://www.seattletimes.com/business/how-major-us-stock-indexes-fared-wednesday-12-30-2026/"
   },
   {
     "n": 5,
-    "text": "The 10-year Treasury yield held near 5.07% ahead of the Fed minutes (GDX, GDXU, QQQ, TQQQ driver).",
-    "source": "swissinfo.ch (Bloomberg)",
-    "url": "https://www.swissinfo.ch/eng/treasuries-and-dollar-steady-ahead-of-fed-minutes:-markets-wrap/92612489"
+    "text": "The VIX rose 8% to 16.82, still below the 20 level the site watches (GDXU, AGQ, TQQQ, SQQQ driver).",
+    "source": "AD HOC NEWS (Cboe data)",
+    "url": "https://www.ad-hoc-news.de/boerse/news/marktberichte/vix-closes-wednesday-8-17-prozent-higher-at-16-82-as-stocks-weaken/70712943"
   },
   {
     "n": 6,
-    "text": "Brent fell about 1.4% to near $88 after an industry report showed a large rise in US crude stocks; the February contract expires today (NRGU, GDX, GDXJ driver).",
-    "source": "Invezz",
-    "url": "https://invezz.com/news/2026/12/30/oil-price-today-brent-wti-fall-api-crude-stock-build/"
+    "text": "Brent fell 2.6% to about $87 as its February contract expired after an unexpected rise in US crude stocks (NRGU, GDX, GDXJ driver).",
+    "source": "Nation Thailand",
+    "url": "https://www.nationthailand.com/news/world/40075254"
   },
   {
     "n": 7,
-    "text": "Nasdaq futures rose about 0.3–0.5% before the open as tech tried to rebound from two days of losses (QQQ, TQQQ, SQQQ driver).",
-    "source": "HK MoneyClub",
-    "url": "https://www.hkmoneyclub.com/en/2026/12/30/us-stock-futures-edge-higher-as-markets-await-fed-minutes-for-guidance/"
-  },
-  {
-    "n": 8,
-    "text": "Bitcoin rose about 1.2% to near $48,600 but stayed below $50,000.",
-    "source": "Fortune",
-    "url": "https://fortune.com/article/price-of-bitcoin-12-30-2026/"
+    "text": "The dollar index rose about 0.2% to near 107, close to a 22-month high, while the yen firmed slightly to 162.4 per dollar (SLV, AGQ, QQQ driver).",
+    "source": "Babypips",
+    "url": "https://www.babypips.com/news/daily-financial-forex-market-recap-2026-12-30"
   }
 ]
