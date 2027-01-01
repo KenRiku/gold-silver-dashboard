@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-31T17:00:00-05:00",
+  "asOf": "2027-01-01T05:45:00-08:00",
   "readings": [
     {
       "key": "gold",
@@ -11,7 +11,7 @@
       "chg_1m_pct": -0.83,
       "shown": "$3,575.40",
       "change_shown": "+1.5%",
-      "note": "Spot price at the 5:00 PM ET close, up from $3,522 on Wednesday, snapping three losing days. The 1-month change compares with $3,605.40 on Dec 1 in the site's history (about 21 trading days). Comex futures settled higher at $3,584.70; gold ended 2026 down about 17%, its worst year since 2013.",
+      "note": "Markets are closed for New Year's Day and spot gold has not traded away from Thursday's 5:00 PM ET close: Kitco still showed $3,575.40 at 6:23 AM ET today (a Vietnamese report had $3,576.70). The change shown is Thursday's move from $3,522. The 1-month change compares with $3,605.40 on Dec 1 in the site's history. Gold ended 2026 down about 17%.",
       "source": "Kitco",
       "url": "https://www.kitco.com/charts/gold"
     },
@@ -25,7 +25,7 @@
       "chg_1m_pct": null,
       "shown": "$42.15",
       "change_shown": "+4.5%",
-      "note": "Spot price at the 5:00 PM ET close, up from $40.32 on Wednesday, after a new US copper tariff lifted industrial metals. Comex futures settled at $42.44. Silver ended 2026 down roughly 40%.",
+      "note": "Thursday's 5:00 PM ET close, still the latest level with markets shut for New Year's Day (a Vietnamese report showed silver near $42.15 this morning). The change shown is Thursday's jump from $40.32 after a new US copper tariff. Silver ended 2026 down roughly 40%.",
       "source": "Kitco",
       "url": "https://www.kitco.com/charts/silver"
     },
@@ -39,7 +39,7 @@
       "chg_1m_pct": null,
       "shown": "84.8",
       "change_shown": "−2.9%",
-      "note": "Worked out from Kitco's closing gold ($3,575.40) and silver ($42.15) prices, against 87.35 at Wednesday's close. Still above the 80 level the site flags.",
+      "note": "Worked out from Kitco's gold ($3,575.40) and silver ($42.15) prices, unchanged since Thursday's close because of the holiday, against 87.35 at Wednesday's close. Still above the 80 level the site flags.",
       "source": "Kitco",
       "url": "https://www.kitco.com/charts/silver"
     },
@@ -47,29 +47,29 @@
       "key": "gdx",
       "group": "Miners",
       "label": "GDX",
-      "value": null,
-      "chg_pct": null,
+      "value": 75.06,
+      "chg_pct": 1.32,
       "chg_bp": null,
       "chg_1m_pct": null,
-      "shown": "—",
-      "change_shown": "—",
-      "note": "No confirmed closing price was found. Intraday quotes late Thursday ranged from about $75.40 to $76.05 (Morningstar, Kraken, Robinhood), up roughly 2–3% from Wednesday's $74.08 close, but none was a final print.",
-      "source": "",
-      "url": ""
+      "shown": "$75.06",
+      "change_shown": "+1.3%",
+      "note": "US and most world markets are closed for New Year's Day, so this is the latest price; Thursday's 4:00 PM ET close, up from Wednesday's $74.08. Earlier intraday quotes of $75.40–$76.05 were mid-session prices.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/GDX/"
     },
     {
       "key": "gdxj",
       "group": "Miners",
       "label": "GDXJ",
-      "value": null,
-      "chg_pct": null,
+      "value": 90.48,
+      "chg_pct": 1.77,
       "chg_bp": null,
       "chg_1m_pct": null,
-      "shown": "—",
-      "change_shown": "—",
-      "note": "No confirmed Thursday close was found; one report put the day's gain at about 2.7% without a price.",
-      "source": "",
-      "url": ""
+      "shown": "$90.48",
+      "change_shown": "+1.8%",
+      "note": "US and most world markets are closed for New Year's Day, so this is the latest price; Thursday's 4:00 PM ET close. VanEck's site gave a Dec 31 figure of $90.50, in line.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/GDXJ/"
     },
     {
       "key": "gdxu",
@@ -81,7 +81,7 @@
       "chg_1m_pct": null,
       "shown": "—",
       "change_shown": "—",
-      "note": "Sources disagree on Wednesday's close ($50.21 vs $47.73) and no confirmed Thursday close was found.",
+      "note": "No confirmed Thursday close was found; the latest dated close found was $50.70 on Dec 16, too old to show. US markets are closed today for New Year's Day.",
       "source": "",
       "url": ""
     },
@@ -95,7 +95,7 @@
       "chg_1m_pct": null,
       "shown": "$38.03",
       "change_shown": "+4.4%",
-      "note": "Thursday close, up $1.61 from Wednesday's $36.42, in line with silver's jump.",
+      "note": "US and most world markets are closed for New Year's Day, so this is the latest price: Thursday close, up $1.61 from Wednesday's $36.42, in line with silver's jump.",
       "source": "Morningstar",
       "url": "https://www.morningstar.com/etfs/arcx/slv/quote"
     },
@@ -109,7 +109,7 @@
       "chg_1m_pct": null,
       "shown": "$30.26",
       "change_shown": "+9.2%",
-      "note": "Thursday close, up from $27.71. As a 2x silver fund it moved about twice as much as silver.",
+      "note": "US and most world markets are closed for New Year's Day, so this is the latest price: Thursday close, up from $27.71. As a 2x silver fund it moved about twice as much as silver.",
       "source": "Morningstar",
       "url": "https://www.morningstar.com/etfs/arcx/agq/quote"
     },
@@ -123,7 +123,7 @@
       "chg_1m_pct": null,
       "shown": "$662.52",
       "change_shown": "−1.1%",
-      "note": "Thursday close at 4:00 PM ET, down from $669.63, a fourth straight daily loss.",
+      "note": "US and most world markets are closed for New Year's Day, so this is the latest price: Thursday close at 4:00 PM ET, down from $669.63, a fourth straight daily loss.",
       "source": "StockAnalysis",
       "url": "https://stockanalysis.com/etf/qqq/history/"
     },
@@ -137,7 +137,7 @@
       "chg_1m_pct": null,
       "shown": "$50.05",
       "change_shown": "−3.4%",
-      "note": "Thursday close at 4:00 PM ET.",
+      "note": "US and most world markets are closed for New Year's Day, so this is the latest price: Thursday close at 4:00 PM ET.",
       "source": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/TQQQ/"
     },
@@ -151,7 +151,7 @@
       "chg_1m_pct": null,
       "shown": "$41.38",
       "change_shown": "+3.3%",
-      "note": "Thursday close at 4:00 PM ET; this fund rises when the Nasdaq 100 falls.",
+      "note": "US and most world markets are closed for New Year's Day, so this is the latest price: Thursday close at 4:00 PM ET; this fund rises when the Nasdaq 100 falls.",
       "source": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/SQQQ/"
     },
@@ -165,7 +165,7 @@
       "chg_1m_pct": null,
       "shown": "—",
       "change_shown": "—",
-      "note": "No dated Thursday quote found.",
+      "note": "No dated recent quote found (search results were for an unrelated Canadian fund with the same ticker, or undated). US markets are closed today for New Year's Day.",
       "source": "",
       "url": ""
     },
@@ -179,7 +179,7 @@
       "chg_1m_pct": null,
       "shown": "5.21%",
       "change_shown": "+12 bp",
-      "note": "Thursday close, against the 5.09% Wednesday figure the site uses (AP measured the rise from 5.06%). CNBC had 5.20%. The 10-year ended a year above 5% for the first time since 2001. FRED was not reachable from this run.",
+      "note": "Treasury market closed for New Year's Day; this is Thursday's close, against the 5.09% Wednesday figure the site uses (AP measured the rise from 5.06%). CNBC had 5.20%. The 10-year ended a year above 5% for the first time since 2001. FRED was not reachable from this run either.",
       "source": "Advisor Perspectives",
       "url": "https://www.advisorperspectives.com/dshort/updates/2026/12/31/treasury-yields-snapshot-december-31-2026"
     },
@@ -193,7 +193,7 @@
       "chg_1m_pct": null,
       "shown": "4.98%",
       "change_shown": "+14.5 bp",
-      "note": "Thursday close, the highest since April 2024, against 4.835% on Wednesday in the site's history. Only one source gave a closing figure; Investing.com reported an intraday high of 4.951% earlier in the session. FRED was not reachable from this run.",
+      "note": "Treasury market closed for New Year's Day; this is Thursday's close, the highest since April 2024, against 4.835% on Wednesday in the site's history. Only one source gave a closing figure; Investing.com reported an intraday high of 4.951% earlier in the session. FRED was not reachable from this run either.",
       "source": "Advisor Perspectives",
       "url": "https://www.advisorperspectives.com/dshort/updates/2026/12/31/treasury-yields-snapshot-december-31-2026"
     },
@@ -207,7 +207,7 @@
       "chg_1m_pct": null,
       "shown": "162.97",
       "change_shown": "+0.4%",
-      "note": "Close of the US session, up from 162.39. Another report had 162.87. The pair is near the 163–164 area where traders watch for Japanese intervention.",
+      "note": "Thursday's US-session close; Tokyo, London and New York are all closed for New Year's Day, so no fresher quote was found. Up from 162.39; another report had 162.87. The pair is near the 163–164 area where traders watch for Japanese intervention.",
       "source": "Investing.com",
       "url": "https://in.investing.com/news/stock-market-news/united-states-shares-lower-at-close-of-trade-dow-jones-industrial-average-down-088-5777539"
     },
@@ -221,7 +221,7 @@
       "chg_1m_pct": null,
       "shown": "107.45",
       "change_shown": "+0.4%",
-      "note": "Thursday close, up from 106.99; other reports had 107.44–107.50. The dollar ended 2026 near its highest since early 2025.",
+      "note": "Thursday close, still the latest with currency markets thin and closed for the holiday; up from 106.99, other reports had 107.44–107.50.",
       "source": "Portfolio Terminal",
       "url": "https://portfolio-terminal.com/markets/us-dollar-index"
     },
@@ -235,7 +235,7 @@
       "chg_1m_pct": null,
       "shown": "17.69",
       "change_shown": "+5.2%",
-      "note": "Thursday close, up from 16.82; it touched 19.47 during the day but stayed below the 20 level the site watches.",
+      "note": "US and most world markets are closed for New Year's Day, so this is the latest price: Thursday close, up from 16.82; it touched 19.47 during the day but stayed below the 20 level the site watches.",
       "source": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/%5EVIX/"
     },
@@ -243,15 +243,15 @@
       "key": "btc",
       "group": "Risk",
       "label": "Bitcoin",
-      "value": 49310.01,
+      "value": 49540,
       "chg_pct": null,
       "chg_bp": null,
       "chg_1m_pct": null,
-      "shown": "$49,310",
+      "shown": "$49,540",
       "change_shown": "—",
-      "note": "Year-end close on Coinbase (Coinglass had $49,323). Bitcoin ended 2026 down about 43.6%, its second straight yearly loss. No price at Wednesday's US close was found, so no day change is shown.",
-      "source": "The Defiant",
-      "url": "https://thedefiant.io/news/markets/bitcoin-closes-2026-with-a-second-straight-annual-loss"
+      "note": "New Year's Day morning price (CoinGlass; Bybit/CoinGecko had $49,481), with a 24-hour range of about $48,740–$51,240. Nasdaq put bitcoin at $49,213.78 early Thursday evening, but no price at the exact 4:00 PM ET US close was found, so no day change is shown.",
+      "source": "CoinGlass",
+      "url": "https://www.coinglass.com/currencies/BTC"
     },
     {
       "key": "brent",
@@ -263,7 +263,7 @@
       "chg_1m_pct": null,
       "shown": "$90.33",
       "change_shown": "+7.1%",
-      "note": "March contract settlement, up $6.01 from Wednesday's $84.32 settlement on a report that the US is weighing new strikes on Iran. The site's $87.03 Wednesday figure was the expired February contract. Earlier reports of $87.89 and $89.46 were mid-session prices.",
+      "note": "March contract settlement on Thursday, the latest price; ICE futures do not settle on New Year's Day. Up $6.01 from Wednesday's $84.32 on a report that the US is weighing new strikes on Iran. FRED was not reachable from this run.",
       "source": "Global Oil Shock",
       "url": "https://globaloilshock.com/en/news/brent-crude-price-trump-iran-strikes-red-sea-mines-31-december-2026/"
     },
@@ -277,7 +277,7 @@
       "chg_1m_pct": null,
       "shown": "24,493",
       "change_shown": "−1.0%",
-      "note": "Thursday close, down 236.65 points, a fourth straight loss. The index ended 2026 up about 5.4%.",
+      "note": "US and most world markets are closed for New Year's Day, so this is the latest price: Thursday close, down 236.65 points, a fourth straight loss. The index ended 2026 up about 5.4%.",
       "source": "Yahoo Finance (AP)",
       "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-220624000.html"
     },
@@ -291,7 +291,7 @@
       "chg_1m_pct": null,
       "shown": "7,266",
       "change_shown": "−0.9%",
-      "note": "Thursday close, down 65.83 points. The index ended 2026 up 6.1%, its smallest yearly gain since 2022.",
+      "note": "US and most world markets are closed for New Year's Day, so this is the latest price: Thursday close, down 65.83 points. The index ended 2026 up 6.1%, its smallest yearly gain since 2022.",
       "source": "Yahoo Finance (AP)",
       "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-220624000.html"
     }
