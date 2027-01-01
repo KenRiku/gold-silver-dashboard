@@ -1,12 +1,5 @@
 [
   {
-    "date": "2026-12-31",
-    "when": "Thu Dec 31, early close",
-    "event": "US bond market closes early for New Year's Eve",
-    "why": "Thin end-of-year trading can make moves in yields, metals and the leveraged funds larger than usual",
-    "url": "https://www.indexbox.io/blog/fed-minutes-and-jobless-claims-in-focus-as-2026-ends/"
-  },
-  {
     "date": "2027-01-01",
     "when": "Fri Jan 1, all day",
     "event": "US markets closed for New Year's Day",

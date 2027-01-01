@@ -1,50 +1,50 @@
 [
   {
     "n": 1,
-    "text": "The US announced a 15% tariff on refined copper starting Jan 1, rising to 30% in 2028; copper futures in New York surged as much as 18%, pulling silver and gold higher (SLV, AGQ, GDX, GDXJ driver).",
-    "source": "Business Recorder",
-    "url": "https://brecorder.com/news/40456191/copper-surges-on-trump-tariffs-as-more-metal-due-to-move-to-us"
+    "text": "Brent settled at $90.33, up about 7%, on a report that the US is weighing new strikes on Iran; the White House said no decision had been made (NRGU, GDX, GDXJ, GDXU driver).",
+    "source": "Global Oil Shock",
+    "url": "https://globaloilshock.com/en/news/brent-crude-price-trump-iran-strikes-red-sea-mines-31-december-2026/"
   },
   {
     "n": 2,
-    "text": "Silver rose 3.4% to $41.76 and gold 1.2% to about $3,568, bringing the gold/silver ratio down from 87.4 to about 85.4 (SLV, AGQ, GDX, GDXJ, GDXU driver).",
+    "text": "Gold closed at about $3,575 (+1.5%) and silver at $42.15 (+4.5%) after a new 15% US tariff on refined copper, bringing the gold/silver ratio down from 87.4 to about 84.8 (SLV, AGQ, GDX, GDXJ driver).",
     "source": "Kitco",
     "url": "https://www.kitco.com/charts/silver"
   },
   {
     "n": 3,
-    "text": "GDX traded at $75.71 overnight, up 2.2% from Wednesday's close, after falling 1.6% the day before.",
-    "source": "Yahoo Finance",
-    "url": "https://finance.yahoo.com/quote/GDX/"
+    "text": "SLV closed up 4.4% at $38.03 and AGQ up 9.2% at $30.26.",
+    "source": "Morningstar",
+    "url": "https://www.morningstar.com/etfs/arcx/agq/quote"
   },
   {
     "n": 4,
-    "text": "Brent rose about 4% to $87.89 (March contract) on reports the US is weighing new strikes on Iran, reversing Wednesday's drop (NRGU, GDX, GDXJ, GDXU driver).",
-    "source": "Piqmarkets",
-    "url": "https://piqmarkets.com/story/brent-crude-rises-4-23-to-87-89-on-reports-trump-weighs-new-iran-strikes"
+    "text": "The 10-year Treasury yield rose to 5.21% and the 2-year to about 4.98%, the 10-year's first year-end above 5% since 2001 (QQQ, TQQQ, GDX, SLV driver).",
+    "source": "Advisor Perspectives",
+    "url": "https://www.advisorperspectives.com/dshort/updates/2026/12/31/treasury-yields-snapshot-december-31-2026"
   },
   {
     "n": 5,
-    "text": "The 10-year Treasury yield climbed to about 5.14%, on track for its first year-end above 5.1% since 2000 (QQQ, GDX, GDXU driver).",
-    "source": "ChainCatcher",
-    "url": "https://www.chaincatcher.com/en/article/2316532"
+    "text": "The S&P 500 fell 0.9% and the Nasdaq about 1% in a fourth straight losing day, though both ended 2026 higher for the year (QQQ, TQQQ, SQQQ driver).",
+    "source": "Yahoo Finance (AP)",
+    "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-220624000.html"
   },
   {
     "n": 6,
-    "text": "Weekly jobless claims rose to 188,000, slightly below the 189,000 expected, and continuing claims edged down to 1.637 million: still a tight job market.",
-    "source": "ActionForex",
-    "url": "https://www.actionforex.com/live-comments/665501-us-initial-jobless-claims-rise-to-188k-but-continuing-claims-extend-decline/"
+    "text": "QQQ closed at $662.52 (−1.1%); TQQQ fell 3.4% to $50.05 and SQQQ rose 3.3% to $41.38.",
+    "source": "Yahoo Finance",
+    "url": "https://finance.yahoo.com/quote/TQQQ/"
   },
   {
     "n": 7,
-    "text": "Nasdaq 100 futures fell about 0.4–0.5% before the open as chip stocks slipped on new China chip curbs and rising yields (QQQ, TQQQ, SQQQ driver).",
-    "source": "Invezz",
-    "url": "https://invezz.com/news/2026/12/31/why-nvidia-amd-and-intel-stocks-are-falling-in-premarket-today"
+    "text": "The dollar index rose to about 107.45 and the yen weakened to about 162.97 per dollar (SLV, AGQ, QQQ driver).",
+    "source": "Investing.com",
+    "url": "https://in.investing.com/news/stock-market-news/united-states-shares-lower-at-close-of-trade-dow-jones-industrial-average-down-088-5777539"
   },
   {
     "n": 8,
-    "text": "The dollar index rose to about 107.3, its highest since March 2025, while the yen held near 162.4 per dollar (SLV, AGQ, QQQ driver).",
-    "source": "TokenPost",
-    "url": "https://www.tokenpost.com/news/investing/84617"
+    "text": "Bitcoin ended 2026 near $49,300, down about 43.6% for the year.",
+    "source": "The Defiant",
+    "url": "https://thedefiant.io/news/markets/bitcoin-closes-2026-with-a-second-straight-annual-loss"
   }
 ]
