@@ -1,24 +1,10 @@
 [
   {
-    "date": "2027-01-01",
-    "when": "Fri Jan 1, all day",
-    "event": "US markets closed for New Year's Day",
-    "why": "Another thin, holiday-shortened week; low volume can exaggerate moves in the leveraged funds",
-    "url": "https://thriveinmarkets.com/calendar/2026-12-28/"
-  },
-  {
-    "date": "2027-01-01",
-    "when": "Fri Jan 1 (sources also cite Jan 3)",
-    "event": "China chip export curbs (Export Controls Modernization Act) take effect",
-    "why": "Limits sales of the most advanced AI chips and chipmaking tools to China, which weighs on the chip makers that are large parts of QQQ",
-    "url": "https://stockanalysis.com/news/chip-stocks-fall-premarket-chip-bill-law/"
-  },
-  {
-    "date": "2027-01-01",
-    "when": "Fri Jan 1",
-    "event": "US 15% tariff on refined copper takes effect",
-    "why": "Copper's jump on the news pulled silver higher; how the tariff plays out can keep moving silver, SLV and AGQ",
-    "url": "https://brecorder.com/news/40456191/copper-surges-on-trump-tariffs-as-more-metal-due-to-move-to-us"
+    "date": "2027-01-03",
+    "when": "Sun Jan 3, evening PT",
+    "event": "Futures trading reopens after the holiday, the first regulated session since Friday's strikes on Iran",
+    "why": "Oil, gold and stock-index futures will show the first official reaction to the strikes; big gaps can hit NRGU, the miners and the leveraged funds at Monday's open",
+    "url": "https://www.thenationalnews.com/business/energy/2027/01/02/oil-prices-expected-to-surge-further-after-latest-strikes-on-iran/"
   },
   {
     "date": "2027-01-04",
